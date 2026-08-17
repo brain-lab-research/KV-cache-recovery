@@ -1,0 +1,5 @@
+# ninja log v5
+1	25489	1761741643427800469	/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/build/temp.linux-x86_64-cpython-313/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/csrc/pybind.o	7b689be79d17175b
+0	43003	1761741660921316283	/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/build/temp.linux-x86_64-cpython-313/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/csrc/gemv_cuda.o	9d97275aa142aef
+23	25913	1761743012114132148	/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/build/temp.linux-x86_64-cpython-313/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/csrc/pybind.o	7b689be79d17175b
+23	45121	1761743031307790235	/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/build/temp.linux-x86_64-cpython-313/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/csrc/gemv_cuda.o	9d97275aa142aef

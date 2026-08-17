@@ -1,0 +1,96 @@
+import os
+import sys
+import re
+import time
+from typing import Dict, Any, List
+import numpy as np
+import torch
+import torch.nn as nn
+from torch.utils.data import Dataset
+from transformers import AutoTokenizer, Qwen3Config
+from gsm8k_utils import GSM8KDataset, gsm8k_generation_eval
+from common_utils import untie_weights
+
+current_file = os.path.abspath(__file__)
+current_dir = os.path.dirname(current_file)
+parent_dir = os.path.dirname(current_dir)
+neighbor_dir = os.path.join(parent_dir, 'kivi_models')
+
+if neighbor_dir not in sys.path:
+    sys.path.insert(-1, neighbor_dir)
+
+from datasets import load_dataset
+from qwen3_kivi import Qwen3ForCausalLM_KIVI
+from lora_finetuner import TrainingArgs, GenericCausalLMLoRATrainer
+from transformers import Qwen3ForCausalLM
+
+
+if __name__ == "__main__":
+    config = Qwen3Config.from_pretrained("Qwen/Qwen3-4B-Instruct-2507")
+    generator = torch.Generator(device=torch.device('cuda'))
+
+    config.k_bits = 4
+    config.v_bits = 4
+    config.group_size = 64
+    config.residual_length = 64
+    config.use_flash = True
+    config._flash_attn_2_enabled = True
+    config.use_cache = True
+
+    config.use_flash = False
+    config.use_cache = True
+
+    model = Qwen3ForCausalLM_KIVI.from_pretrained(
+        pretrained_model_name_or_path='Qwen/Qwen3-4B-Instruct-2507',
+        config=config,
+        low_cpu_mem_usage=True,
+        torch_dtype=torch.float16,
+    ).cuda()
+
+    untie_weights(model)
+
+    enc = AutoTokenizer.from_pretrained(
+        'Qwen/Qwen3-4B-Instruct-2507',
+        trust_remote_code=True
+    )
+  
+    for layer_idx in range(len(model.model.layers)):
+        attn = model.model.layers[layer_idx].self_attn
+        attn.use_flash = False
+        attn._attn_implementation = "sdpa"
+
+    raw = load_dataset('gsm8k', 'main')
+    train_hf = raw["train"]
+    test_hf = raw["test"]
+
+    train_ds = GSM8KDataset(train_hf.select(range(250)), enc, max_length=8192)
+    eval_ds = GSM8KDataset(test_hf, enc, max_length=8192)
+
+    args = TrainingArgs(
+           learning_rate=1e-5,
+            weight_decay=0.0,
+            per_device_train_batch_size=1,
+            per_device_eval_batch_size=1,
+            gradient_accumulation_steps=1,
+            num_train_epochs=1,
+            max_grad_norm=1.0,
+            logging_steps=20,
+            output_dir="./qjl_finetuned",
+            save_total_limit=2,
+            warmup_steps=0,
+            eval_samples=3,
+            max_new_tokens=300,
+            num_trainable_layers=4,    
+            lora_r=16,                
+            lora_alpha=16,              
+            lora_dropout=0.0,
+    )
+    trainer = GenericCausalLMLoRATrainer(model=model, tokenizer=enc, args=args)
+
+    trainer.train(
+        train_dataset=train_ds,
+        eval_dataset=eval_ds,
+        train_collate_fn=train_ds.collate_fn,
+        eval_collate_fn=eval_ds.collate_fn,
+        generation_eval_fn=gsm8k_generation_eval,
+    )

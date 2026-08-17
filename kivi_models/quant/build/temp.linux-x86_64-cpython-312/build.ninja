@@ -1,0 +1,38 @@
+ninja_required_version = 1.3
+cxx = c++
+nvcc = /usr/local/cuda/bin/nvcc
+
+cflags = -fno-strict-overflow -Wsign-compare -DNDEBUG -g -O2 -Wall -fPIC -I/app/app_cp/app/llm-compression/.venv/lib/python3.12/site-packages/torch/include -I/app/app_cp/app/llm-compression/.venv/lib/python3.12/site-packages/torch/include/torch/csrc/api/include -I/usr/local/cuda/include -I/app/app_cp/app/llm-compression/.venv/include -I/usr/include/python3.12 -c
+post_cflags = -g -O3 -fopenmp -lgomp -std=c++17 -DENABLE_BF16 -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1016"' -DTORCH_EXTENSION_NAME=kivi_gemv -D_GLIBCXX_USE_CXX11_ABI=1
+cuda_cflags = -I/app/app_cp/app/llm-compression/.venv/lib/python3.12/site-packages/torch/include -I/app/app_cp/app/llm-compression/.venv/lib/python3.12/site-packages/torch/include/torch/csrc/api/include -I/usr/local/cuda/include -I/app/app_cp/app/llm-compression/.venv/include -I/usr/include/python3.12 -c
+cuda_post_cflags = -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -O3 -std=c++17 -DENABLE_BF16 -U__CUDA_NO_HALF_OPERATORS__ -U__CUDA_NO_HALF_CONVERSIONS__ -U__CUDA_NO_BFLOAT16_OPERATORS__ -U__CUDA_NO_BFLOAT16_CONVERSIONS__ -U__CUDA_NO_BFLOAT162_OPERATORS__ -U__CUDA_NO_BFLOAT162_CONVERSIONS__ --expt-relaxed-constexpr --expt-extended-lambda --use_fast_math --threads=8 -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1016"' -DTORCH_EXTENSION_NAME=kivi_gemv -D_GLIBCXX_USE_CXX11_ABI=1 -gencode=arch=compute_100,code=sm_100 -gencode=arch=compute_120,code=compute_120 -gencode=arch=compute_120,code=sm_120 -gencode=arch=compute_75,code=sm_75 -gencode=arch=compute_80,code=sm_80 -gencode=arch=compute_86,code=sm_86 -gencode=arch=compute_90,code=sm_90
+cuda_dlink_post_cflags = 
+sycl_dlink_post_cflags = 
+ldflags = 
+
+rule compile
+  command = $cxx -MMD -MF $out.d $cflags -c $in -o $out $post_cflags
+  depfile = $out.d
+  deps = gcc
+
+rule cuda_compile
+  depfile = $out.d
+  deps = gcc
+  command = $nvcc --generate-dependencies-with-compile --dependency-output $out.d $cuda_cflags -c $in -o $out $cuda_post_cflags
+
+
+
+
+
+
+
+build /app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/build/temp.linux-x86_64-cpython-312/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/csrc/gemv_cuda.o: cuda_compile /app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/csrc/gemv_cuda.cu
+build /app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/build/temp.linux-x86_64-cpython-312/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/csrc/pybind.o: compile /app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/kivi_models/quant/csrc/pybind.cpp
+
+
+
+
+
+
+
+
