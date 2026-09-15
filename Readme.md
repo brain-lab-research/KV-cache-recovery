@@ -1,6 +1,6 @@
-# Surrogate-Gradient Fine-Tuning for Post-Quantization KV Cache Recovery
+# Gradient-Faithful Surrogates for KV-Cache Quantization Recovery
 
-Official implementation of the paper: **"Surrogate-Gradient Fine-Tuning for Post-Quantization KV Cache Recovery"**
+Official implementation of the paper: **"Gradient-Faithful Surrogates for KV-Cache Quantization Recovery"**
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10+-yellow.svg)](https://www.python.org/)
@@ -14,7 +14,7 @@ This repository contains the official implementation of our KV cache quantizatio
 
 - **Unified Framework**: Expresses all recovery methods as fine-tuning through a differentiable surrogate
 - **Theoretical Analysis**: Proves that **value fidelity does NOT guarantee gradient fidelity** (Propositions 2-3)
-- **Two Surrogate Variants**: 
+- **Two Surrogate Variants**:
   - **LSQ Surrogate**: Learnable-scale quantize-dequantize with fixed masked-identity Jacobian
   - **MLP Proxy**: Free-form multilayer perceptron trained to match quantizer outputs
 - **Backward Consistency Probe**: Quantifies gradient drift against a fixed reference (Definition 2, Proposition 4)
@@ -22,17 +22,18 @@ This repository contains the official implementation of our KV cache quantizatio
 
 ### Main Findings
 
-1. **Gradient access beats bypass**: Gradient-based recovery outperforms bypass methods by 2-3 points
-2. **Jacobian control, not value matching**: LSQ tracks reference gradient (cosine 0.94-0.99), free proxy drifts (down to 0.70)
-3. **Bit-width matters**: Learned surrogates gain up to 5.2 points over STE at 2 bits, negligible at 4 bits
-4. **Task-agnostic calibration**: General corpus retains 81-91% of task-specific gain
+1. **Gradient access beats bypass**: at 4 bits the fitted surrogates gain 0.9-1.6 points over the *strongest* bypass baseline in each configuration (2.0-2.7 over the weakest, Simple Train), while STE alone gains 0.0-0.8 and never separates from a well-placed adapter
+2. **Jacobian control, not value matching**: on V projections LSQ stays at cosine 0.863-0.978 to the reference gradient (relative deviation rho = 0.30-0.53), while the free proxy drifts to cosine 0.754-0.789 (rho = 0.70-0.83), i.e. 1.6-2.3x further from the reference in every configuration
+3. **Bit-width matters**: at 2 bits the fitted surrogates gain up to 5.2 points over STE on Llama3 (MLP, N=16, KIVI); at 4 bits the gap never exceeds 1.7 points
+4. **Task-agnostic calibration**: calibrating and fine-tuning on a general corpus (Magpie-Reasoning-150K) retains 81-91% of the task-specific gain
+5. **Cost**: LSQ reaches the same 4-bit accuracy band as the MLP proxy at 21% less training time per epoch
 
 ---
 
 ## Repository Structure
 
 ```
-kv-cache-recovery/
+KV-cache-recovery/
 ├── qjl_models/
 │   ├── llama3_qjl.py
 │   ├── llama3_qjl_collect_data_ste.py
@@ -41,7 +42,7 @@ kv-cache-recovery/
 │   ├── qwen3_qjl_collect_data_ste.py
 │   ├── qjl_kernel/
 │   └── utils_qjl.py
-├── kivi-models/
+├── kivi_models/
 │   ├── llama3_kivi_collect_data.py
 │   ├── llama3_kivi_collect_data_ste.py
 │   ├── qwen3_kivi.py
@@ -94,11 +95,11 @@ kv-cache-recovery/
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/kv-cache-recovery.git
-cd kv-cache-recovery
+git clone https://github.com/brain-lab-research/KV-cache-recovery.git
+cd KV-cache-recovery
 pip install -r requirements.txt
 cd qjl_models && pip install -e . && cd ..
-cd kivi-models && pip install -e . && cd ..
+cd kivi_models && pip install -e . && cd ..
 ```
 
 ---
@@ -114,7 +115,7 @@ python llama3_qjl_collect_data.py
 python qwen3_qjl_collect_data.py
 
 # KIVI quantizer
-cd ../kivi-models
+cd ../kivi_models
 python llama3_kivi_collect_data.py
 python qwen3_kivi_collect_data.py
 ```
@@ -219,23 +220,59 @@ The notebook contains all necessary code for LongBench evaluation with LLM-as-ju
 
 ### GSM8K Accuracy (4-bit)
 
+Mean and standard deviation over ten fine-tuning seeds; N = 4 tuned layers. Full precision is the unquantized model put through the identical fine-tuning recipe, so it is a matched reference and not the released checkpoint. Bold marks the best non-reference method in each configuration.
+
 | Method | Llama3+KIVI | Llama3+QJL | Qwen3+KIVI | Qwen3+QJL |
 |--------|-------------|------------|------------|-----------|
-| No Recovery | 60.3 | 60.5 | 72.6 | 72.9 |
-| Simple Train | 71.8 | 72.1 | 82.0 | 82.3 |
-| One Layer | 73.4 | 73.7 | 82.5 | 82.8 |
-| LoRA | 74.2 | 74.5 | 83.1 | 83.4 |
-| STE | 76.2 | 76.5 | 84.7 | 85.4 |
-| **LSQ (ours)** | **76.8** | **77.1** | **86.4** | **86.3** |
-| **MLP Proxy (ours)** | **77.0** | **77.4** | **86.8** | **86.6** |
-| Full Precision | 77.8 | 77.8 | 87.2 | 87.2 |
+| No Recovery | 60.5 | 60.3 | 72.9 | 72.6 |
+| Simple Train | 74.4 (1.2) | 74.2 (1.4) | 84.8 (1.3) | 84.3 (1.3) |
+| One Layer | 75.4 (1.3) | 75.3 (1.2) | 85.2 (1.1) | 85.2 (1.2) |
+| LoRA | 75.0 (1.0) | 75.5 (1.1) | 85.5 (1.3) | 85.4 (1.2) |
+| STE | 76.2 (1.4) | 76.1 (1.3) | 85.7 (1.2) | 85.4 (1.4) |
+| **LSQ (ours)** | 76.8 (1.1) | 76.8 (1.1) | 86.4 (1.5) | 86.3 (1.2) |
+| **MLP Proxy (ours)** | **77.0** (1.2) | **76.9** (1.3) | **86.7** (1.2) | **86.5** (1.3) |
+| Full Precision | 77.6 (1.3) | 77.6 (1.3) | 87.3 (1.2) | 87.3 (1.2) |
 
-### Backward Consistency (Cosine to Reference)
+The within-group gaps (MLP / LSQ / STE) are smaller than the benchmark noise; no pairing inside the gradient-based group reaches significance. See Table 5 of the paper for the Welch p-values against the strongest bypass baseline.
 
-| Method | K Projection | V Projection |
-|--------|--------------|--------------|
-| LSQ (ours) | 0.945 - 0.989 | 0.863 - 0.978 |
-| MLP Proxy (ours) | 0.919 - 0.980 | 0.754 - 0.789 |
+### GSM8K Accuracy (2-bit, single runs)
+
+At 2 bits recovery keeps improving up to N = 16 tuned layers, and the surrogate choice starts to matter.
+
+| Model | Quantizer | No Recovery | STE (N=16) | LSQ (N=16) | MLP (N=16) |
+|-------|-----------|-------------|------------|------------|------------|
+| Llama3 | KIVI | 46.4 | 65.2 | 68.4 | 70.4 |
+| Llama3 | QJL | 46.4 | 67.4 | 69.9 | 70.9 |
+| Qwen3 | KIVI | 60.2 | 76.4 | 77.1 | 77.9 |
+| Qwen3 | QJL | 60.2 | 77.6 | 76.8 | 78.2 |
+
+### Backward Consistency (mean over the last four layers)
+
+Cosine `c` to the STE reference gradient and relative deviation `rho = sqrt(1 + gamma^2 - 2*gamma*c)`; lower rho is closer to the reference.
+
+| Method | K projection (c) | K projection (rho) | V projection (c) | V projection (rho) |
+|--------|------------------|--------------------|------------------|--------------------|
+| LSQ (ours) | 0.945 - 0.989 | 0.15 - 0.33 | 0.863 - 0.978 | 0.30 - 0.53 |
+| MLP Proxy (ours) | 0.919 - 0.980 | 0.20 - 0.42 | 0.754 - 0.789 | 0.70 - 0.83 |
+
+The two surrogates separate on the value path in every configuration and overlap on the key path.
+
+### Training Cost (per epoch, N = 4, 4 bits, averaged over the four configurations)
+
+| Simple Train | One Layer | LoRA | MLP | STE | LSQ | Full precision |
+|--------------|-----------|------|-----|-----|-----|----------------|
+| 44:21 | 39:52 | 32:27 | 59:22 | 49:44 | 47:07 | 41:12 |
+
+### Released Checkpoints
+
+Recovered weights of the best method in each configuration (MLP proxy, 4 bits, N = 4):
+
+| Model | Quantizer | Hugging Face Repository |
+|-------|-----------|-------------------------|
+| Llama3 | KIVI | `brain-lab/kivi-llama-gradient-faithful` |
+| Llama3 | QJL | `brain-lab/qjl-llama-gradient-faithful` |
+| Qwen3 | KIVI | `brain-lab/kivi-qwen3-gradient-faithful` |
+| Qwen3 | QJL | `brain-lab/qjl-qwen3-gradient-faithful` |
 
 ---
 
@@ -245,14 +282,12 @@ The notebook contains all necessary code for LongBench evaluation with LLM-as-ju
 ## Citation
 
 ```bibtex
-@article{molodtsov2025surrogate,
-  title={Surrogate-Gradient Fine-Tuning for Post-Quantization KV Cache Recovery},
-  author={Molodtsov, Gleb and Beznosikov, Aleksander and Vakhruchev, Vadim and 
-          Bushkov, Nikolay and Moiseev, Stanislav and Popova, Anna and 
-          Vakhruchev, Vadim},
-  journal={arXiv preprint},
-  year={2025},
-  note={Under review}
+@article{vakhrushev2026gradient,
+  title={Gradient-Faithful Surrogates for {KV}-Cache Quantization Recovery},
+  author={Vakhrushev, Vadim and Molodtsov, Gleb and Bushkov, Nikolay and
+          Moiseev, Stanislav and Popova, Nina and Beznosikov, Aleksandr},
+  year={2026},
+  note={Preprint, under review at IEEE Access}
 }
 ```
 
@@ -275,4 +310,4 @@ MIT License
 
 ## Contact
 
-- **Email**: pristmanabern@yandex.ru (Vadim Vakhruchev)
+- **Email**: pristmanabern@yandex.ru (Vadim Vakhrushev)
