@@ -1,0 +1,2 @@
+contrast,estimate,ci_low,ci_high,tasks,paired_examples,bootstrap
+Wfinal_minus_W0_official_task_macro,0.80142810485,0.3145168196653048,1.2142485019019284,21,4750,hierarchical task then example

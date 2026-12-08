@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "config": {
+    "profile": "paper",
+    "quantizer": "kivi",
+    "physical_gpu": "0",
+    "tasks": [
+      "narrativeqa",
+      "qasper",
+      "multifieldqa_en",
+      "multifieldqa_zh",
+      "hotpotqa",
+      "2wikimqa",
+      "musique",
+      "dureader",
+      "gov_report",
+      "qmsum",
+      "multi_news",
+      "vcsum",
+      "trec",
+      "triviaqa",
+      "samsum",
+      "lsht",
+      "passage_count",
+      "passage_retrieval_en",
+      "passage_retrieval_zh",
+      "lcc",
+      "repobench-p"
+    ],
+    "checkpoints": [
+      "W0",
+      "Wfinal"
+    ],
+    "max_total_tokens": 32768,
+    "bootstrap_draws": 10000,
+    "seed": 20261102,
+    "bits": 4,
+    "max_examples_per_task": null
+  },
+  "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "final_revision": "e60b32e1b000c47f888350b73cbe5e79b721cf6f",
+  "official_commit": "2e00731f8d0bff23dc4325161044d0ed8af94c1e",
+  "official_config_sha256": "3d2b9f4af50943dfe17c6fb678410674b2214b67127b9857683333cd753e4704",
+  "notebook_source_sha256": "bb0faaa1a2015739f923a99ed0119510328fbbdb5e53689974c5e19059ff9853",
+  "tokenizer": {
+    "files": [
+      {
+        "path": "generation_config.json",
+        "bytes": 238,
+        "sha256": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48"
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 9377,
+        "sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3"
+      }
+    ],
+    "sha256": "57546259e0185db2d4ae719d56fb32d04a2672cc322da75a5ab3bfdcf7040e91"
+  },
+  "quant_source": {
+    "files": [
+      {
+        "path": "kivi_models/qwen3_kivi_collect_data.py",
+        "bytes": 41712,
+        "sha256": "421b22822f2affc62068882d5ff340d868561db8ff463a05613011e508ef18eb"
+      },
+      {
+        "path": "kivi_models/qwen3_kivi.py",
+        "bytes": 37884,
+        "sha256": "b0b9106f95713cba794c1993a0ed324aef9748553bc9cf07e7353f29fd6e79fc"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/gemv.py",
+        "bytes": 10976,
+        "sha256": "f73d388f83ccd765f41c526a7e6a332f928cbba0f6c0b2b8ca73e341fbd3b76a"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/matmul.py",
+        "bytes": 8713,
+        "sha256": "e212072490b99f3e157a04c985f5bbaae4028fb14581de4e1a5029f212ec22bd"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/new_pack.py",
+        "bytes": 8708,
+        "sha256": "3678af0e34a0ba18e5d80a4128acf11d4070667c800a15540a16d07253a4f75e"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/qmodule.py",
+        "bytes": 5323,
+        "sha256": "b75ea47fdcf08f600d7527a094321fcdb9efaa9241566fd4ca1b748639746181"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/setup.py",
+        "bytes": 1151,
+        "sha256": "07d8d6f7c55e58b37b938fe352965824e978345ccab1ad7efcfdeffdd337674a"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/test.py",
+        "bytes": 10170,
+        "sha256": "a8e2c1b1ff91506cb1f9634236f6e0bc43591614f555906d16eac2b6850dc9db"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/timeit_v2.py",
+        "bytes": 9889,
+        "sha256": "ba3820aa0b0bdc8940e92f305a4a84bdefd40b0250f77c80db800e22848af232"
+      }
+    ],
+    "sha256": "9708c11289b749e42ade3f2f1d149113af8987b0db8d284cdebfe6b9d1ded77e"
+  },
+  "quant_runtime": {
+    "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/kivi_models/quant/dist/kivi_gemv-0.0.0-py3.12-linux-x86_64.egg",
+    "bytes": 2746415,
+    "sha256": "acba0a584d89653fd734756d26115e91d95b5351633a12c0f72feb2050744095"
+  },
+  "runtime": {
+    "python": "3.12.3",
+    "torch": "2.7.0+cu126",
+    "cuda": "12.6",
+    "cudnn": 90501,
+    "transformers": "4.56.2",
+    "datasets": "3.6.0",
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "scipy": "1.16.2",
+    "rouge": "1.0.1",
+    "jieba": "0.42.1",
+    "fuzzywuzzy": "0.18.0",
+    "gpu": "0, GPU-9b18738b-d96e-285d-2345-a55994f1e54b, NVIDIA A100 80GB PCIe, 81920 MiB",
+    "driver": "550.54.15"
+  },
+  "datasets": {
+    "narrativeqa": {
+      "rows": 200,
+      "sha256": "5b4aee0080d56b25401604d138a414e20a85b3d34d033ccb6712d5c064660941",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "qasper": {
+      "rows": 200,
+      "sha256": "7d62c2518c6ff704fbe5704cbbcb32b0b35266a6cc0c9433c914553a01930b47",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "multifieldqa_en": {
+      "rows": 150,
+      "sha256": "8a5a25933236b8cab62955528c0b80e86a263ec671963876d5a030b0e6f3a2d2",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "multifieldqa_zh": {
+      "rows": 200,
+      "sha256": "68f44201ae89c3c916f983a4bb43f3a759ff04e4921e9617a957ddd867057fb3",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "hotpotqa": {
+      "rows": 200,
+      "sha256": "cc41d30a9de9c86bbd7c0a947d892a3771373837dfc3a921a2ee2ab27cd282a3",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "2wikimqa": {
+      "rows": 200,
+      "sha256": "97f88aa92248c544e619f3ec315be083daf7e6b40578926032ee0872ac60d229",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "musique": {
+      "rows": 200,
+      "sha256": "e61a8bb9fb36a3037fd57b3a3c6958e60cdfdb4d4841d35e39bceeaab3fbd2f5",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "dureader": {
+      "rows": 200,
+      "sha256": "d0a4bda1db8994119774ac6215d132e4370dfd08522d760331d88f2bd14d1b41",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "gov_report": {
+      "rows": 200,
+      "sha256": "ab99e22893e9a971d09035959917f6d98405edab16ca6d7106fedbef07f9bae9",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "qmsum": {
+      "rows": 200,
+      "sha256": "26326f616ea6368f5de2b4e2303760850e105d40219be3bec70d32709ba9a638",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "multi_news": {
+      "rows": 200,
+      "sha256": "f246f05c1df78ee4ac63df9e35e32be52ce702fa4bf8ef014d97a68c023047f5",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "vcsum": {
+      "rows": 200,
+      "sha256": "6b7f8ab6702b3fea4766ac0921bc2991384e04486060d02fedbe657a35cd6f23",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "trec": {
+      "rows": 200,
+      "sha256": "b5a59c63fca431db4c49095d6ec8decc894c52e0665d2edc90913f852d6b841f",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "triviaqa": {
+      "rows": 200,
+      "sha256": "c42ba8e5c3e713e56f330a8797bdb4e445f4ec2c35b6959c32835fbc01d5ceec",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "samsum": {
+      "rows": 200,
+      "sha256": "39537adcc778761d9eaa1dbcbed5b90daafb2de177c56b98509bb6dc4bffd942",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "lsht": {
+      "rows": 200,
+      "sha256": "b773d84cadb96560fafdf6f2c87e87dd718de1cc00c4aa984bb74a5f7ba83983",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "passage_count": {
+      "rows": 200,
+      "sha256": "d9e51a306bc7e61d939b23dbc6d67b2e47bd54e01a019c86070d1fb037fdf2ca",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "passage_retrieval_en": {
+      "rows": 200,
+      "sha256": "3a894304ebd7090b5d867c685ad0ecdce69c66b1e6406ba970cc9aef2f3c06aa",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "passage_retrieval_zh": {
+      "rows": 200,
+      "sha256": "93b140a4e6357938361766d54161f405b9f9474cb3170201415ccce42f677e54",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "lcc": {
+      "rows": 500,
+      "sha256": "56f6c8b151978d1f20884578184141c97eb04f38354771dee739f183e51c5d73",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "repobench-p": {
+      "rows": 500,
+      "sha256": "8933dcf17e1dc0dec21e4b90529ce5eeee9e3dc6e8809e7f5d11f8cbc6707d2b",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    }
+  },
+  "model_manifests": {
+    "W0": {
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 727,
+          "sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba"
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 238,
+          "sha256": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48"
+        },
+        {
+          "path": "model-00001-of-00003.safetensors",
+          "bytes": 3957900840,
+          "sha256": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6"
+        },
+        {
+          "path": "model-00002-of-00003.safetensors",
+          "bytes": 3987450520,
+          "sha256": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1"
+        },
+        {
+          "path": "model-00003-of-00003.safetensors",
+          "bytes": 99630640,
+          "sha256": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "bytes": 32819,
+          "sha256": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c"
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 9377,
+          "sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3"
+        },
+        {
+          "path": "vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ],
+      "sha256": "ef7564ac629bab9ef7fcf8166dcac18c759450ed594edf3fe96b1a22a442b5b8"
+    },
+    "Wfinal": {
+      "files": [
+        {
+          "path": "added_tokens.json",
+          "bytes": 707,
+          "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+        },
+        {
+          "path": "config.json",
+          "bytes": 1702,
+          "sha256": "26cff36b286de0099b8a1b803fa47117526143a8a225e572e255964b132e21bb"
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 213,
+          "sha256": "3cc01c90a05f28e747aa0ab3aaf0cf2ac7a93114d6e9835f902f332b0871ee1b"
+        },
+        {
+          "path": "model-00001-of-00002.safetensors",
+          "bytes": 4967215128,
+          "sha256": "ef1fe907ba726913456b8790c55fe062c6466c6d79320c636db0a626e7a2e95d"
+        },
+        {
+          "path": "model-00002-of-00002.safetensors",
+          "bytes": 3855678976,
+          "sha256": "8cdfe94720ac8d5c408a851c0c7f6353f31feb58c374f95494b4fa14c432f5d7"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "bytes": 32913,
+          "sha256": "c32d2016736271264833397e76b6e06baaa57d5756bc4621123d79e84c13af54"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "bytes": 613,
+          "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 5405,
+          "sha256": "4b5f2f80f84faefe8420e1616671adb1dd3d7e632038d34b1f0e3a1363a51059"
+        },
+        {
+          "path": "vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      ],
+      "sha256": "ee1e2f278c04d53605032ef86e73f2872a103b7b53b8c69b0d8c67dfcb21f5d1"
+    }
+  },
+  "sha256": "13056e438d783b59d86c939418e3d4ff8759b766f90761659af2bbd424d8b785"
+}

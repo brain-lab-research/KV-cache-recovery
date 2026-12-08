@@ -1,0 +1,13 @@
+{
+  "bindings_sha256": "d88efa0d47cba7c244d587de9e9c5ba81672b28aa1d7f66d9d5a50648ad28a3d",
+  "config": "llama_qjl",
+  "ended_unix": 1794139351.215387,
+  "free_bytes_after": 112647294976,
+  "package_inventory_status": "PASS",
+  "package_manifest_sha256": "c81f0648a54737a8cccbba891cf01b69bd384663fae2dd1811a807867649d055",
+  "profile": "paper",
+  "runner_returncode": 0,
+  "status": "PASS",
+  "terminal_min_bytes": 26843545600,
+  "validator_returncode": 0
+}

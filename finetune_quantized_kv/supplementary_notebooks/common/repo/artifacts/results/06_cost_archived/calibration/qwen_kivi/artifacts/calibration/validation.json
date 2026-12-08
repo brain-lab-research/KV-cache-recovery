@@ -1,0 +1,202 @@
+{
+  "expected_parts": 50,
+  "fit_seconds_by_method": {
+    "lsq": 1133.8516924344003,
+    "mlp": 12032.420798912644
+  },
+  "identity": {
+    "calibration_indices": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034,
+      1035,
+      1036,
+      1037,
+      1038,
+      1039,
+      1040,
+      1041,
+      1042,
+      1043,
+      1044,
+      1045,
+      1046,
+      1047,
+      1048,
+      1049
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_indices": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1040,
+        1041,
+        1042,
+        1043,
+        1044,
+        1045,
+        1046,
+        1047,
+        1048,
+        1049
+      ],
+      "fit_epochs": 100,
+      "learning_rate": 0.0001,
+      "max_calibration_tokens": 300,
+      "profile": "paper",
+      "reportable": true
+    },
+    "dataset_arrow": {
+      "bytes": 3965528,
+      "path": "datasets/gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866/gsm8k-train.arrow",
+      "sha256": "6146bca074f4c6c5e07de7e96cc968adab3833dbdafeda21830f27558eea3d9b"
+    },
+    "git_commit": "a74ddb9f03cc2ca3f396e83cbb100a1f7f3b6cd6",
+    "native_runtime": {
+      "kivi_gemv": {
+        "basename": "kivi_gemv.cpython-312-x86_64-linux-gnu.so",
+        "bytes": 9956168,
+        "origin": "/app/app_cp/app/llm-compression/.venv/lib/python3.12/site-packages/kivi_gemv-0.0.0-py3.12-linux-x86_64.egg/kivi_gemv.cpython-312-x86_64-linux-gnu.so",
+        "sha256": "f94e4959ebca5b2f6abf2fa8cdabe7bcc0e063262e9b83d6b2eb5653a62be53b"
+      }
+    },
+    "script_sha256": "021455ffd2f7052d9e3a8a8157a82c85d15cf44a592bb0210c9df10275c8cca5",
+    "seed": 20261025,
+    "source_hashes": {
+      "finetune_quantized_kv/approx_finetuner.py": "e77e5acad9c5c3a1d7b6e27be53bfcbe13a526e8b7ae5fa11aae892bf124101c",
+      "finetune_quantized_kv/common_utils.py": "0baaa0675dfedf84d355f7a0edf1ac0cfa1bba4439f8de0c02a29566c733fd1a",
+      "finetune_quantized_kv/gsm8k_utils.py": "d17eaeb22598cedc8a8c546aef452baa6d3f4fbd591a149722cc435988400cff",
+      "finetune_quantized_kv/kivi_linear_qwen3_finetune.py": "90f63e4371fac70ca3ee21a57e87bda25208cc34f5e43e41cda9ae118ab16b0c",
+      "finetune_quantized_kv/kivi_lsq_qwen3_finetune.py": "6097bff1d63c1bf19981f1a4fb83e89a695a5767ffa5b1a66097275ad9ae96ff",
+      "finetune_quantized_kv/simple_finetuner.py": "dcaae86b199bf586eef9243ffb70c343adeafb9beacff54a34d6f7fa53155432",
+      "kivi_models/quant/gemv.py": "f73d388f83ccd765f41c526a7e6a332f928cbba0f6c0b2b8ca73e341fbd3b76a",
+      "kivi_models/quant/matmul.py": "d3f67cc619c2cac089f19722d011fff175f1742b3f4cbb2b9d3e858257914485",
+      "kivi_models/quant/new_pack.py": "4c06fe88519b12a8ab99373bece07dde9fc6216f4aa345bf29cb286ebd845921",
+      "kivi_models/quant/qmodule.py": "b75ea47fdcf08f600d7527a094321fcdb9efaa9241566fd4ca1b748639746181",
+      "kivi_models/qwen3_kivi_collect_data.py": "421b22822f2affc62068882d5ff340d868561db8ff463a05613011e508ef18eb"
+    },
+    "spec": {
+      "attention_dim": 4096,
+      "base_snapshot": "models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554",
+      "bits": 4,
+      "model_family": "qwen",
+      "name": "qwen_kivi",
+      "quantizer": "kivi",
+      "target_layers": [
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    "version": 2
+  },
+  "parts": 50,
+  "status": "PASS",
+  "surrogates": {
+    "lsq_layer_32.pt": {
+      "bytes": 16802237,
+      "sha256": "dda63d342a5d8b69929e9700be531d5fb61ec1b9884878417c3af0cd6ae9a5c2"
+    },
+    "lsq_layer_33.pt": {
+      "bytes": 16802237,
+      "sha256": "fe9b720f1cf5c6bd25ac1b0634591a972da81c78b432cf6b3f8180cc2c248f3b"
+    },
+    "lsq_layer_34.pt": {
+      "bytes": 16802237,
+      "sha256": "982178aa5dce968ed4dd043df661eb0072cf3a16d390dd0c21d03602e19f2c53"
+    },
+    "lsq_layer_35.pt": {
+      "bytes": 16802237,
+      "sha256": "dd3d628287e768f18655b4dda946441ef93d424e0cccb43476e622f9abd444e6"
+    },
+    "mlp_layer_32.pt": {
+      "bytes": 671172989,
+      "sha256": "4632561659d3842aafcd3e79316fdf00e0214f24085237fdb13ce337f762bf01"
+    },
+    "mlp_layer_33.pt": {
+      "bytes": 671172989,
+      "sha256": "a3818702569dfbcbc7b2d05db5fdfa56049bc40e500dfb0baed379486618fef8"
+    },
+    "mlp_layer_34.pt": {
+      "bytes": 671172989,
+      "sha256": "08fd6d77480a9fc284ecd3b279fb32af0e9d2632e91e8feef87bb4b9d5495366"
+    },
+    "mlp_layer_35.pt": {
+      "bytes": 671172989,
+      "sha256": "7e1d13439ce679084540576f7ec13dd245b3f7ed675804b9140ad68143eb8b2c"
+    }
+  },
+  "timing_boundary": "prompt-disjoint tensor assembly + module/optimizer construction + all train/validation epochs + final freeze; excludes evidence I/O/hash/GC"
+}

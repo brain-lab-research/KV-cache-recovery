@@ -1,0 +1,71 @@
+{
+  "run_root": "reviewer_results/08h_remaining_full_grid/20261121T163158Z-010abf86",
+  "artifact": "artifacts/results/08h_remaining_full_grid/20261121T163158Z-010abf86",
+  "controller_pid": 2773628,
+  "controller_log": "reviewer_results/08h_remaining_full_grid/20261121T163158Z-010abf86.controller.log",
+  "package_manifest_sha256": "3644396e7da8acfe85bb9ad669d0c79005a01e5de66a83bbc15d4a5844489392",
+  "gpu": 3,
+  "new_cells": [
+    [
+      "llama_kivi",
+      2
+    ],
+    [
+      "llama_qjl",
+      4
+    ],
+    [
+      "llama_qjl",
+      2
+    ],
+    [
+      "qwen_kivi",
+      4
+    ],
+    [
+      "qwen_kivi",
+      2
+    ],
+    [
+      "qwen_qjl",
+      4
+    ],
+    [
+      "qwen_qjl",
+      2
+    ]
+  ],
+  "reference": "completed NB08e Llama3+KIVI 4-bit; never rerun",
+  "deadline_utc": "2026-11-22T06:25:00Z",
+  "native_import_parts": 63,
+  "smoke_import": "completed PASS Llama3+KIVI2 from v3",
+  "checkpoint_policy": "RAM serialization then verified S3 readback",
+  "model_policy": "release Llama RAM before Qwen",
+  "status": "PASS",
+  "complete_cells": 8,
+  "presentation": "artifacts/results/08h_remaining_full_grid/presentation/20261121T163158Z-010abf86",
+  "independent_audit": "artifacts/results/08h_remaining_full_grid/presentation/20261121T163158Z-010abf86/independent_science_audit.json",
+  "independent_audit_sha256": "3318e2a0e83c2515d2bb3e53f815d8f4ca4913e5b113e25dc3043405024e4178",
+  "terminal_evidence": "artifacts/results/08h_remaining_full_grid/presentation/20261121T163158Z-010abf86/controller_terminal.json",
+  "notebook": "artifacts/notebooks/08h_complete_remaining_2_4bit_calibration_gpu3.ipynb",
+  "notebook_validation_pending": false,
+  "published_utc": "2026-11-22T02:20:17.365956+00:00",
+  "notebook_sha256": "b7567ec0b0b5d96bf081fff3b74ed9e063cad634523560992eeb4b7d99e87e12",
+  "finalized_utc": "2026-11-22T02:28:00.963878+00:00",
+  "notebook_validation": {
+    "default": {
+      "path": ".runtime/nb08h_final_default_20261122T0224/validation.json",
+      "sha256": "825d4c3e97fb9faa24636caed593df84c1ee3da90887797dda4f933c0066d25a"
+    },
+    "standalone_viewer": {
+      "path": ".runtime/nb08h_final_viewer_20261122T0225/validation.json",
+      "sha256": "0118c5d1f6c798d058b696f2a5ea36d7b2b114d4ec65df826abf722b1263cc32"
+    },
+    "cpu_rebuild": {
+      "path": ".runtime/nb08h_final_rebuild_20261122T0225/validation.json",
+      "sha256": "c1e263b0b29747b084959694de0066b0b6c7377a8a43c0f208e843f00644b296"
+    }
+  },
+  "layout_validation": "artifacts/results/08h_remaining_full_grid/presentation/20261121T163158Z-010abf86/layout/layout_validation.json",
+  "delivery": "artifacts/results/08h_remaining_full_grid/DELIVERY.json"
+}

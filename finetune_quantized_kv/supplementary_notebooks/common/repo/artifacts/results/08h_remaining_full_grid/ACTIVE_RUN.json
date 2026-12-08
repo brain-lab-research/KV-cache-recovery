@@ -1,0 +1,44 @@
+{
+  "run_root": "reviewer_results/08h_remaining_full_grid/20261121T163158Z-010abf86",
+  "artifact": "artifacts/results/08h_remaining_full_grid/20261121T163158Z-010abf86",
+  "controller_pid": 2773628,
+  "controller_log": "reviewer_results/08h_remaining_full_grid/20261121T163158Z-010abf86.controller.log",
+  "package_manifest_sha256": "3644396e7da8acfe85bb9ad669d0c79005a01e5de66a83bbc15d4a5844489392",
+  "gpu": 3,
+  "new_cells": [
+    [
+      "llama_kivi",
+      2
+    ],
+    [
+      "llama_qjl",
+      4
+    ],
+    [
+      "llama_qjl",
+      2
+    ],
+    [
+      "qwen_kivi",
+      4
+    ],
+    [
+      "qwen_kivi",
+      2
+    ],
+    [
+      "qwen_qjl",
+      4
+    ],
+    [
+      "qwen_qjl",
+      2
+    ]
+  ],
+  "reference": "completed NB08e Llama3+KIVI 4-bit; never rerun",
+  "deadline_utc": "2026-11-22T06:25:00Z",
+  "native_import_parts": 63,
+  "smoke_import": "completed PASS Llama3+KIVI2 from v3",
+  "checkpoint_policy": "RAM serialization then verified S3 readback",
+  "model_policy": "release Llama RAM before Qwen"
+}

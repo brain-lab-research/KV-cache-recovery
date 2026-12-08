@@ -1,0 +1,201 @@
+{
+  "bindings": {
+    "additional_native_eggs": {
+      "kivi_models/quant/dist/quant-0.1.0-py3.12-linux-x86_64.egg": {
+        "bytes": 2703833,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/kivi_models/quant/dist/quant-0.1.0-py3.12-linux-x86_64.egg",
+        "sha256": "1e0b12fce0559eaf19def8a3febd2f34156f996f0811d7ac71ba0d33d87e6634"
+      }
+    },
+    "data": {
+      "bytes": 3965528,
+      "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/datasets/gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866/gsm8k-train.arrow",
+      "sha256": "6146bca074f4c6c5e07de7e96cc968adab3833dbdafeda21830f27558eea3d9b"
+    },
+    "model": {
+      "config.json": {
+        "bytes": 727,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554/config.json",
+        "sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba"
+      },
+      "generation_config.json": {
+        "bytes": 238,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554/generation_config.json",
+        "sha256": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48"
+      },
+      "merges.txt": {
+        "bytes": 1671839,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554/merges.txt",
+        "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+      },
+      "model-00001-of-00003.safetensors": {
+        "bytes": 3957900840,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554/model-00001-of-00003.safetensors",
+        "sha256": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6"
+      },
+      "model-00002-of-00003.safetensors": {
+        "bytes": 3987450520,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554/model-00002-of-00003.safetensors",
+        "sha256": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1"
+      },
+      "model-00003-of-00003.safetensors": {
+        "bytes": 99630640,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554/model-00003-of-00003.safetensors",
+        "sha256": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+      },
+      "model.safetensors.index.json": {
+        "bytes": 32819,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554/model.safetensors.index.json",
+        "sha256": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c"
+      },
+      "tokenizer.json": {
+        "bytes": 11422654,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554/tokenizer.json",
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      },
+      "tokenizer_config.json": {
+        "bytes": 9377,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554/tokenizer_config.json",
+        "sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3"
+      },
+      "vocab.json": {
+        "bytes": 2776833,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554/vocab.json",
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "native_egg": {
+      "bytes": 2746415,
+      "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/kivi_models/quant/dist/kivi_gemv-0.0.0-py3.12-linux-x86_64.egg",
+      "sha256": "acba0a584d89653fd734756d26115e91d95b5351633a12c0f72feb2050744095"
+    },
+    "native_members": {
+      "kivi_gemv.cpython-312-x86_64-linux-gnu.so": {
+        "bytes": 9956168,
+        "member": "kivi_gemv.cpython-312-x86_64-linux-gnu.so",
+        "sha256": "f94e4959ebca5b2f6abf2fa8cdabe7bcc0e063262e9b83d6b2eb5653a62be53b"
+      }
+    },
+    "runtime": {
+      "datasets": "3.6.0",
+      "python_version": "3.12.3",
+      "resolved_python": "/usr/bin/python3.12",
+      "resolved_python_sha256": "6bcd758cce71c048f2a5f69cf36a6af6f3038211807f2d5509bad71abaa5dbfe",
+      "torch": "2.7.0+cu126",
+      "transformers": "4.56.2"
+    },
+    "snapshot": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554",
+    "source": {
+      "finetune_quantized_kv/approx_finetuner.py": {
+        "bytes": 8653,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/finetune_quantized_kv/approx_finetuner.py",
+        "sha256": "e77e5acad9c5c3a1d7b6e27be53bfcbe13a526e8b7ae5fa11aae892bf124101c"
+      },
+      "finetune_quantized_kv/common_utils.py": {
+        "bytes": 1243,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/finetune_quantized_kv/common_utils.py",
+        "sha256": "0baaa0675dfedf84d355f7a0edf1ac0cfa1bba4439f8de0c02a29566c733fd1a"
+      },
+      "finetune_quantized_kv/gsm8k_utils.py": {
+        "bytes": 5277,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/finetune_quantized_kv/gsm8k_utils.py",
+        "sha256": "d17eaeb22598cedc8a8c546aef452baa6d3f4fbd591a149722cc435988400cff"
+      },
+      "finetune_quantized_kv/kivi_linear_qwen3_finetune.py": {
+        "bytes": 3950,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/finetune_quantized_kv/kivi_linear_qwen3_finetune.py",
+        "sha256": "90f63e4371fac70ca3ee21a57e87bda25208cc34f5e43e41cda9ae118ab16b0c"
+      },
+      "finetune_quantized_kv/kivi_lsq_qwen3_finetune.py": {
+        "bytes": 8375,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/finetune_quantized_kv/kivi_lsq_qwen3_finetune.py",
+        "sha256": "6097bff1d63c1bf19981f1a4fb83e89a695a5767ffa5b1a66097275ad9ae96ff"
+      },
+      "finetune_quantized_kv/qjl_linear_llama_finetune.py": {
+        "bytes": 4213,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/finetune_quantized_kv/qjl_linear_llama_finetune.py",
+        "sha256": "610f5df5fc77e46e3d10b49a06b8b23a2a990f1d5ea1e027ff64bd865ab77d35"
+      },
+      "finetune_quantized_kv/qjl_lsq_llama_finetune.py": {
+        "bytes": 8628,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/finetune_quantized_kv/qjl_lsq_llama_finetune.py",
+        "sha256": "c993b452d3427fb92ea3d6ed81f5d53014bb750e24aa61d2ede0f45e70d4fd5c"
+      },
+      "finetune_quantized_kv/simple_finetuner.py": {
+        "bytes": 16891,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/finetune_quantized_kv/simple_finetuner.py",
+        "sha256": "dcaae86b199bf586eef9243ffb70c343adeafb9beacff54a34d6f7fa53155432"
+      },
+      "kivi_models/quant/gemv.py": {
+        "bytes": 10976,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/kivi_models/quant/gemv.py",
+        "sha256": "f73d388f83ccd765f41c526a7e6a332f928cbba0f6c0b2b8ca73e341fbd3b76a"
+      },
+      "kivi_models/quant/matmul.py": {
+        "bytes": 8712,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/kivi_models/quant/matmul.py",
+        "sha256": "d3f67cc619c2cac089f19722d011fff175f1742b3f4cbb2b9d3e858257914485"
+      },
+      "kivi_models/quant/new_pack.py": {
+        "bytes": 6094,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/kivi_models/quant/new_pack.py",
+        "sha256": "4c06fe88519b12a8ab99373bece07dde9fc6216f4aa345bf29cb286ebd845921"
+      },
+      "kivi_models/quant/qmodule.py": {
+        "bytes": 5323,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/kivi_models/quant/qmodule.py",
+        "sha256": "b75ea47fdcf08f600d7527a094321fcdb9efaa9241566fd4ca1b748639746181"
+      },
+      "kivi_models/qwen3_kivi_collect_data.py": {
+        "bytes": 41712,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/kivi_models/qwen3_kivi_collect_data.py",
+        "sha256": "421b22822f2affc62068882d5ff340d868561db8ff463a05613011e508ef18eb"
+      },
+      "qjl_models/llama_qjl_collect_data.py": {
+        "bytes": 41148,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/qjl_models/llama_qjl_collect_data.py",
+        "sha256": "420013f8d97f88a743e76248862239150970db5afa7007fda9f4b621d907980d"
+      },
+      "qjl_models/qjl_kernel/matmul.py": {
+        "bytes": 1678,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/qjl_models/qjl_kernel/matmul.py",
+        "sha256": "7f6365897c6b6d8889af6e6e549d2f14700ec21f8fcf238f07cdebe849d265fe"
+      },
+      "qjl_models/qjl_kernel/new_pack.py": {
+        "bytes": 3169,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/qjl_models/qjl_kernel/new_pack.py",
+        "sha256": "f619f16b5d15ef74685f74e4c699c89e99affa648395080172cc40ce569f12a8"
+      },
+      "qjl_models/qjl_kernel/qjl_kernel.py": {
+        "bytes": 4378,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/qjl_models/qjl_kernel/qjl_kernel.py",
+        "sha256": "37f947ae5920856870cabc0630c435ebcfdffb0eed292cd3cdb0dc1731c7319e"
+      },
+      "qjl_models/qwen3_qjl_collect_data.py": {
+        "bytes": 40532,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/qjl_models/qwen3_qjl_collect_data.py",
+        "sha256": "ce1215fd558bd1d5426903fa8db1708a72ea8e7e89ef2370c41be4e5bb796ce9"
+      },
+      "qjl_models/utils_qjl.py": {
+        "bytes": 24148,
+        "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/qjl_models/utils_qjl.py",
+        "sha256": "454daef1b57c84d673057a1ad671ff47bd63f2169204f5a217dcad3536742b60"
+      }
+    }
+  },
+  "bindings_sha256": "71d6c9d88c7e1647dc44c0970cff2113aff1a13ec2d83bc0aeeb95f726b10f37",
+  "config": "qwen_kivi",
+  "controller_pid": 98628,
+  "free_bytes": 117360893952,
+  "gpu": 1,
+  "package_manifest_sha256": "c81f0648a54737a8cccbba891cf01b69bd384663fae2dd1811a807867649d055",
+  "profile": "paper",
+  "result_root": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi",
+  "smoke_pass_binding": {
+    "controller_exit_sha256": "88d3836e3de446eb907a30d8dcaf7f9cef6421d4c51b93c434a2ff938dc78c80",
+    "root": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/61_n4_calibration_4bit_grid_v1/smoke/qwen_kivi",
+    "validator_report_sha256": "cc61f14e8899d095c5663086a00f2faeb95885a69d53f2da9977bea7219eb0d4"
+  },
+  "status": "QUEUED",
+  "time_unix": 1794133736.980444
+}

@@ -1,0 +1,644 @@
+{
+  "bits": [
+    4,
+    2
+  ],
+  "cells": {
+    "qwen_kivi": {
+      "depth4": "reviewer_results/17_backward_consistency_4bit_kvo_depth_w0_v2/paper512/qwen_kivi",
+      "evidence": [
+        {
+          "bytes": 8985,
+          "is_symlink": false,
+          "path": "reviewer_results/17_backward_consistency_4bit_kvo_depth_w0_v2/paper512/qwen_kivi/validation.json",
+          "sha256": "7ac6505b5b556870d68717e0b7beaf7b808014bad7b37b005b6dc9ee33ad1559"
+        },
+        {
+          "bytes": 16235,
+          "is_symlink": false,
+          "path": "reviewer_results/17_backward_consistency_4bit_kvo_depth_w0_v2/paper512/qwen_kivi/provenance.json",
+          "sha256": "dd413c5f4852c1cbd6309399d9a482921311bdbebfc3d4d2c840e058126a4896"
+        },
+        {
+          "bytes": 4880,
+          "is_symlink": false,
+          "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/qwen_kivi/calibration/validation.json",
+          "sha256": "b3cb1af3485f62a1cef09ecc03f8c2af0cd21517b4d035d83641d75e27800268"
+        },
+        {
+          "bytes": 4652,
+          "is_symlink": false,
+          "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/qwen_kivi/calibration/provenance.json",
+          "sha256": "21f01734110d4cae69b633651427797a3c37f008e2538e54a7843bfaefa5a65a"
+        },
+        {
+          "bytes": 4613,
+          "is_symlink": false,
+          "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/validation.json",
+          "sha256": "a4eb6b560651d46804f2cbb983a847b20d3d3904e9ff172e8ed604e562a84b9d"
+        },
+        {
+          "bytes": 137143,
+          "is_symlink": false,
+          "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/provenance.json",
+          "sha256": "ef0b299a696844cc1df8b7848722b4457682bcbb419ee4b46431ea6a126c4674"
+        },
+        {
+          "bytes": 121063,
+          "is_symlink": false,
+          "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/probe_contract.json",
+          "sha256": "f5753aadac7717f610305ec72eedd61036ef5c147c47f66624b6fcfb7c9a1c8c"
+        },
+        {
+          "bytes": 25024,
+          "is_symlink": false,
+          "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/validation.json",
+          "sha256": "8429782f58d86c70aa1b4244bd6d5f53b3b57a1ff83a77f98a4e39fceb8a2698"
+        },
+        {
+          "bytes": 31371,
+          "is_symlink": false,
+          "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/provenance.json",
+          "sha256": "ab6ea2ea9927a104ae10c6b4887a6cd9b6459a9fbb543b4690f71837681f9419"
+        },
+        {
+          "bytes": 653198,
+          "is_symlink": false,
+          "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/source_manifest.json",
+          "sha256": "9982d78370bb09c168e4022cd858e52d97fedb4057bd4848db1de6de4dfc9b32"
+        },
+        {
+          "bytes": 10532,
+          "is_symlink": false,
+          "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/surrogate_manifest.json",
+          "sha256": "3fc4e12f74f9926ccc9aecee3b72804bddba9ef62e0b62bec8b21ea2c5c1823a"
+        },
+        {
+          "bytes": 247,
+          "is_symlink": false,
+          "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/projection_manifest.json",
+          "sha256": "45f7b3b1eaa85c88e35af86c4838163139169149eb9d07de0be51cfc051760c3"
+        }
+      ],
+      "family": "qwen",
+      "four_bit_qjl_projection_binding": "not_applicable",
+      "layers": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "projection_artifacts": [],
+      "projection_manifest": {
+        "bytes": 247,
+        "is_symlink": false,
+        "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/projection_manifest.json",
+        "sha256": "45f7b3b1eaa85c88e35af86c4838163139169149eb9d07de0be51cfc051760c3"
+      },
+      "prompt_contract": {
+        "bytes": 5851,
+        "combined_sha256": "926564618121acf44ac7750602fc6577e0c5cde8204823ba80bad5b52b4671fe",
+        "path": "prompt_contract_qwen_kivi.json",
+        "sha256": "c103ded8868fcefd591f38a25ea1f8a5ba85edb62776541d40d31a633cffce52"
+      },
+      "quantizer": "kivi",
+      "root2": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi",
+      "root4": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/qwen_kivi",
+      "seed": 20261105,
+      "snapshot": "models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554",
+      "snapshot_fingerprint": {
+        "files": [
+          {
+            "bytes": 1570,
+            "is_symlink": true,
+            "path": ".gitattributes",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/52373fe24473b1aa44333d318f578ae6bf04b49b",
+            "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930"
+          },
+          {
+            "bytes": 11343,
+            "is_symlink": true,
+            "path": "LICENSE",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/6634c8cc3133b3848ec74b9f275acaaa1ea618ab",
+            "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+          },
+          {
+            "bytes": 8168,
+            "is_symlink": true,
+            "path": "README.md",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/b85879f8e465b5b02bd7ea13dd7ffaf22816bf59",
+            "sha256": "8e3dd0c3b5b11897cc71092ccfe517bb7a9783479baa3665aad73c8d1a2041cd"
+          },
+          {
+            "bytes": 727,
+            "is_symlink": true,
+            "path": "config.json",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/6988f134db143052042f2bd6e0c897bc6a605189",
+            "sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba"
+          },
+          {
+            "bytes": 238,
+            "is_symlink": true,
+            "path": "generation_config.json",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/432531a002c181a19de338313d2375e9d7494d7e",
+            "sha256": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48"
+          },
+          {
+            "bytes": 1671839,
+            "is_symlink": true,
+            "path": "merges.txt",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+            "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+          },
+          {
+            "bytes": 3957900840,
+            "is_symlink": true,
+            "path": "model-00001-of-00003.safetensors",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+            "sha256": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6"
+          },
+          {
+            "bytes": 3987450520,
+            "is_symlink": true,
+            "path": "model-00002-of-00003.safetensors",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+            "sha256": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1"
+          },
+          {
+            "bytes": 99630640,
+            "is_symlink": true,
+            "path": "model-00003-of-00003.safetensors",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+            "sha256": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d"
+          },
+          {
+            "bytes": 32819,
+            "is_symlink": true,
+            "path": "model.safetensors.index.json",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/4747b0297d3109f14db49886972e3369c9a00b2a",
+            "sha256": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c"
+          },
+          {
+            "bytes": 11422654,
+            "is_symlink": true,
+            "path": "tokenizer.json",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+            "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          {
+            "bytes": 9377,
+            "is_symlink": true,
+            "path": "tokenizer_config.json",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/51c1be0d9192e7f6e6596de71d0f07d58fbc32ac",
+            "sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3"
+          },
+          {
+            "bytes": 2776833,
+            "is_symlink": true,
+            "path": "vocab.json",
+            "resolved_path": "models--Qwen--Qwen3-4B-Instruct-2507/blobs/4783fe10ac3adce15ac8f358ef5462739852c569",
+            "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+          }
+        ],
+        "sha256": "1d617c070b37503667aeed9ca735b7df76536bede9e3c2e6b5b3b0943a1efffa"
+      },
+      "snapshot_root": "models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554",
+      "source": "kivi_models/qwen3_kivi_collect_data.py",
+      "sources": [
+        {
+          "bytes": 41712,
+          "is_symlink": false,
+          "path": "kivi_models/qwen3_kivi_collect_data.py",
+          "sha256": "421b22822f2affc62068882d5ff340d868561db8ff463a05613011e508ef18eb"
+        },
+        {
+          "bytes": 1243,
+          "is_symlink": false,
+          "path": "finetune_quantized_kv/common_utils.py",
+          "sha256": "0baaa0675dfedf84d355f7a0edf1ac0cfa1bba4439f8de0c02a29566c733fd1a"
+        },
+        {
+          "bytes": 5277,
+          "is_symlink": false,
+          "path": "finetune_quantized_kv/gsm8k_utils.py",
+          "sha256": "d17eaeb22598cedc8a8c546aef452baa6d3f4fbd591a149722cc435988400cff"
+        },
+        {
+          "bytes": 0,
+          "is_symlink": false,
+          "path": "kivi_models/quant/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "bytes": 24935,
+          "is_symlink": false,
+          "path": "kivi_models/quant/csrc/gemv_cuda-Copy1.cu",
+          "sha256": "850b9a33b1e320b3d77dab61a423cea6c73473ab7f33b064dd2e34a682dfef63"
+        },
+        {
+          "bytes": 19390,
+          "is_symlink": false,
+          "path": "kivi_models/quant/csrc/gemv_cuda.cu",
+          "sha256": "ac1ace04a9ca85474c114fc3985b7d3ecd3975bcfc0bd00db48afaed043adbc6"
+        },
+        {
+          "bytes": 487,
+          "is_symlink": false,
+          "path": "kivi_models/quant/csrc/gemv_cuda.h",
+          "sha256": "ac3d744b26a9d40e5bc08a3a20927656af2144d00a9c43cb7f7576580636fa99"
+        },
+        {
+          "bytes": 14439,
+          "is_symlink": false,
+          "path": "kivi_models/quant/csrc/gemv_cuda_backup.cu",
+          "sha256": "bf90b7ee23d54cad470ce443185400b81ca7319eff9f75db6a2fdf80d3fe24ae"
+        },
+        {
+          "bytes": 248,
+          "is_symlink": false,
+          "path": "kivi_models/quant/csrc/pybind.cpp",
+          "sha256": "75e7837bcd9a6aac8156ceba986a6efd9b64d0d88a60da0a799723b8ae1bfaff"
+        },
+        {
+          "bytes": 2746415,
+          "is_symlink": false,
+          "path": "kivi_models/quant/dist/kivi_gemv-0.0.0-py3.12-linux-x86_64.egg",
+          "sha256": "acba0a584d89653fd734756d26115e91d95b5351633a12c0f72feb2050744095"
+        },
+        {
+          "bytes": 2703833,
+          "is_symlink": false,
+          "path": "kivi_models/quant/dist/quant-0.1.0-py3.12-linux-x86_64.egg",
+          "sha256": "1e0b12fce0559eaf19def8a3febd2f34156f996f0811d7ac71ba0d33d87e6634"
+        },
+        {
+          "bytes": 10976,
+          "is_symlink": false,
+          "path": "kivi_models/quant/gemv.py",
+          "sha256": "f73d388f83ccd765f41c526a7e6a332f928cbba0f6c0b2b8ca73e341fbd3b76a"
+        },
+        {
+          "bytes": 8712,
+          "is_symlink": false,
+          "path": "kivi_models/quant/matmul-Copy1.py",
+          "sha256": "68fcbf45a8e84e1ccecc0cdbd66a9dbc90619a20fb49f03e4bc5e57e04eb89a3"
+        },
+        {
+          "bytes": 8402,
+          "is_symlink": false,
+          "path": "kivi_models/quant/matmul-Copy2.py",
+          "sha256": "7baf95db29feaa0766894cbe334c283de7bdb84ad2875e79b771ef234898bdbe"
+        },
+        {
+          "bytes": 8712,
+          "is_symlink": false,
+          "path": "kivi_models/quant/matmul.py",
+          "sha256": "d3f67cc619c2cac089f19722d011fff175f1742b3f4cbb2b9d3e858257914485"
+        },
+        {
+          "bytes": 8705,
+          "is_symlink": false,
+          "path": "kivi_models/quant/new_pack-Copy1.py",
+          "sha256": "2efc830501569795934cad37bc51e0093994392291c575dff463a0a0939fe908"
+        },
+        {
+          "bytes": 9013,
+          "is_symlink": false,
+          "path": "kivi_models/quant/new_pack-Copy3.py",
+          "sha256": "5509a57deaba6dd26b669befb98a38a934079695da374804d5e9ca299113d831"
+        },
+        {
+          "bytes": 6094,
+          "is_symlink": false,
+          "path": "kivi_models/quant/new_pack.py",
+          "sha256": "4c06fe88519b12a8ab99373bece07dde9fc6216f4aa345bf29cb286ebd845921"
+        },
+        {
+          "bytes": 5323,
+          "is_symlink": false,
+          "path": "kivi_models/quant/qmodule.py",
+          "sha256": "b75ea47fdcf08f600d7527a094321fcdb9efaa9241566fd4ca1b748639746181"
+        },
+        {
+          "bytes": 1315,
+          "is_symlink": false,
+          "path": "kivi_models/quant/setup.py",
+          "sha256": "0d5d33cc1554589068939694ff026e2d18a27a0defc31314f8f7520227d4826c"
+        },
+        {
+          "bytes": 10170,
+          "is_symlink": false,
+          "path": "kivi_models/quant/test.py",
+          "sha256": "a8e2c1b1ff91506cb1f9634236f6e0bc43591614f555906d16eac2b6850dc9db"
+        },
+        {
+          "bytes": 9889,
+          "is_symlink": false,
+          "path": "kivi_models/quant/timeit_v2.py",
+          "sha256": "ba3820aa0b0bdc8940e92f305a4a84bdefd40b0250f77c80db800e22848af232"
+        }
+      ],
+      "surrogates": {
+        "2": {
+          "lsq": {
+            "32": {
+              "bytes": 33603069,
+              "is_symlink": false,
+              "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/surrogates/lsq_layer_32.pt",
+              "sha256": "2f72fc8df0307dac30e55ac2ce45bec1798ce10cf61a270c5db2fa9eb6d03b8d"
+            },
+            "33": {
+              "bytes": 33603069,
+              "is_symlink": false,
+              "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/surrogates/lsq_layer_33.pt",
+              "sha256": "e15cbaa57f9a4701ad6f1c569fcc0111e24db2381f4ed0a7dfd0ee8be7653cc7"
+            },
+            "34": {
+              "bytes": 33603069,
+              "is_symlink": false,
+              "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/surrogates/lsq_layer_34.pt",
+              "sha256": "911a349644bb1b4d8158c1bef93f5b205831113ff5b7a7d3c5ecf359c7c1f51c"
+            },
+            "35": {
+              "bytes": 33603069,
+              "is_symlink": false,
+              "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/surrogates/lsq_layer_35.pt",
+              "sha256": "33c8cc5a1312cc4acf32775dcfa77d695133d82123f6fb368131716f682cf518"
+            }
+          },
+          "mlp": {
+            "32": {
+              "bytes": 1342344701,
+              "is_symlink": false,
+              "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/surrogates/mlp_layer_32.pt",
+              "sha256": "8200b657e2a2f370f553c174900da80e30eee3889b07e1840f205ca5f2365bf2"
+            },
+            "33": {
+              "bytes": 1342344701,
+              "is_symlink": false,
+              "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/surrogates/mlp_layer_33.pt",
+              "sha256": "5c998deebef80306a9988dd3125d0f5332e5ee5d6f846bb0e1f65bc28f2d8175"
+            },
+            "34": {
+              "bytes": 1342344701,
+              "is_symlink": false,
+              "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/surrogates/mlp_layer_34.pt",
+              "sha256": "472ea52e2dd4a035ec06c6b7ff2a2937a5cd170fde7723076ef4c185f8bae465"
+            },
+            "35": {
+              "bytes": 1342344701,
+              "is_symlink": false,
+              "path": "reviewer_results/28_backward_consistency_2bit_kvo_w0_only_v12/paper/qwen_kivi/calibration/surrogates/mlp_layer_35.pt",
+              "sha256": "18de56b0ed8c72db39e69cd7bf4cc87e8f3be8849e0bde2a6d2176a966540f08"
+            }
+          }
+        },
+        "4": {
+          "lsq": {
+            "32": {
+              "bytes": 33592509,
+              "is_symlink": false,
+              "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/qwen_kivi/calibration/surrogates/lsq_layer_32.pt",
+              "sha256": "a50fa110fa382663efb5f32b5db223c8a35ab0c10171bf60a91f4077eb0280de"
+            },
+            "33": {
+              "bytes": 33592509,
+              "is_symlink": false,
+              "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/qwen_kivi/calibration/surrogates/lsq_layer_33.pt",
+              "sha256": "27b5c205fc9ba48ba7edd2e42f2365dcf95d83d08c4a2eb1c77a0b8d3ee304c6"
+            },
+            "34": {
+              "bytes": 33592509,
+              "is_symlink": false,
+              "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/qwen_kivi/calibration/surrogates/lsq_layer_34.pt",
+              "sha256": "ce3081deb3082d4e78c102bbc63372eb7601a764cd4da823ec6874cabc9c76f6"
+            },
+            "35": {
+              "bytes": 33592509,
+              "is_symlink": false,
+              "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/qwen_kivi/calibration/surrogates/lsq_layer_35.pt",
+              "sha256": "6515704d11c04308a72cacaa52674610286df96002fe62acaa4853fd77ea5b0f"
+            }
+          },
+          "mlp": {
+            "32": {
+              "bytes": 1342334141,
+              "is_symlink": false,
+              "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/qwen_kivi/calibration/surrogates/mlp_layer_32.pt",
+              "sha256": "11bb2bf9c892fd0ee2f6302144599f28740877efb4a31fdfd00088234337c01c"
+            },
+            "33": {
+              "bytes": 1342334141,
+              "is_symlink": false,
+              "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/qwen_kivi/calibration/surrogates/mlp_layer_33.pt",
+              "sha256": "545b2c05f05603b55f9bf7f4c80b5b6b9f05b9ab35cb725007978a5a0396f940"
+            },
+            "34": {
+              "bytes": 1342334141,
+              "is_symlink": false,
+              "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/qwen_kivi/calibration/surrogates/mlp_layer_34.pt",
+              "sha256": "37f04368a94866c3930d14e2ce5095a2151d63db9ddc9e658b26dbb25c5d5346"
+            },
+            "35": {
+              "bytes": 1342334141,
+              "is_symlink": false,
+              "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/qwen_kivi/calibration/surrogates/mlp_layer_35.pt",
+              "sha256": "38f2ebdf49be2e0a610e2f0f7c6ecc0d69ec8d4336bc721c8d80ab8b4a8776d7"
+            }
+          }
+        }
+      },
+      "two_bit_executable_fingerprint": {
+        "files": [
+          {
+            "bytes": 1243,
+            "is_symlink": false,
+            "path": "finetune_quantized_kv/common_utils.py",
+            "resolved_path": null,
+            "sha256": "0baaa0675dfedf84d355f7a0edf1ac0cfa1bba4439f8de0c02a29566c733fd1a"
+          },
+          {
+            "bytes": 5277,
+            "is_symlink": false,
+            "path": "finetune_quantized_kv/gsm8k_utils.py",
+            "resolved_path": null,
+            "sha256": "d17eaeb22598cedc8a8c546aef452baa6d3f4fbd591a149722cc435988400cff"
+          },
+          {
+            "bytes": 0,
+            "is_symlink": false,
+            "path": "kivi_models/quant/__init__.py",
+            "resolved_path": null,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "bytes": 24935,
+            "is_symlink": false,
+            "path": "kivi_models/quant/csrc/gemv_cuda-Copy1.cu",
+            "resolved_path": null,
+            "sha256": "850b9a33b1e320b3d77dab61a423cea6c73473ab7f33b064dd2e34a682dfef63"
+          },
+          {
+            "bytes": 19390,
+            "is_symlink": false,
+            "path": "kivi_models/quant/csrc/gemv_cuda.cu",
+            "resolved_path": null,
+            "sha256": "ac1ace04a9ca85474c114fc3985b7d3ecd3975bcfc0bd00db48afaed043adbc6"
+          },
+          {
+            "bytes": 487,
+            "is_symlink": false,
+            "path": "kivi_models/quant/csrc/gemv_cuda.h",
+            "resolved_path": null,
+            "sha256": "ac3d744b26a9d40e5bc08a3a20927656af2144d00a9c43cb7f7576580636fa99"
+          },
+          {
+            "bytes": 14439,
+            "is_symlink": false,
+            "path": "kivi_models/quant/csrc/gemv_cuda_backup.cu",
+            "resolved_path": null,
+            "sha256": "bf90b7ee23d54cad470ce443185400b81ca7319eff9f75db6a2fdf80d3fe24ae"
+          },
+          {
+            "bytes": 248,
+            "is_symlink": false,
+            "path": "kivi_models/quant/csrc/pybind.cpp",
+            "resolved_path": null,
+            "sha256": "75e7837bcd9a6aac8156ceba986a6efd9b64d0d88a60da0a799723b8ae1bfaff"
+          },
+          {
+            "bytes": 2746415,
+            "is_symlink": false,
+            "path": "kivi_models/quant/dist/kivi_gemv-0.0.0-py3.12-linux-x86_64.egg",
+            "resolved_path": null,
+            "sha256": "acba0a584d89653fd734756d26115e91d95b5351633a12c0f72feb2050744095"
+          },
+          {
+            "bytes": 2703833,
+            "is_symlink": false,
+            "path": "kivi_models/quant/dist/quant-0.1.0-py3.12-linux-x86_64.egg",
+            "resolved_path": null,
+            "sha256": "1e0b12fce0559eaf19def8a3febd2f34156f996f0811d7ac71ba0d33d87e6634"
+          },
+          {
+            "bytes": 10976,
+            "is_symlink": false,
+            "path": "kivi_models/quant/gemv.py",
+            "resolved_path": null,
+            "sha256": "f73d388f83ccd765f41c526a7e6a332f928cbba0f6c0b2b8ca73e341fbd3b76a"
+          },
+          {
+            "bytes": 8712,
+            "is_symlink": false,
+            "path": "kivi_models/quant/matmul-Copy1.py",
+            "resolved_path": null,
+            "sha256": "68fcbf45a8e84e1ccecc0cdbd66a9dbc90619a20fb49f03e4bc5e57e04eb89a3"
+          },
+          {
+            "bytes": 8402,
+            "is_symlink": false,
+            "path": "kivi_models/quant/matmul-Copy2.py",
+            "resolved_path": null,
+            "sha256": "7baf95db29feaa0766894cbe334c283de7bdb84ad2875e79b771ef234898bdbe"
+          },
+          {
+            "bytes": 8712,
+            "is_symlink": false,
+            "path": "kivi_models/quant/matmul.py",
+            "resolved_path": null,
+            "sha256": "d3f67cc619c2cac089f19722d011fff175f1742b3f4cbb2b9d3e858257914485"
+          },
+          {
+            "bytes": 8705,
+            "is_symlink": false,
+            "path": "kivi_models/quant/new_pack-Copy1.py",
+            "resolved_path": null,
+            "sha256": "2efc830501569795934cad37bc51e0093994392291c575dff463a0a0939fe908"
+          },
+          {
+            "bytes": 9013,
+            "is_symlink": false,
+            "path": "kivi_models/quant/new_pack-Copy3.py",
+            "resolved_path": null,
+            "sha256": "5509a57deaba6dd26b669befb98a38a934079695da374804d5e9ca299113d831"
+          },
+          {
+            "bytes": 6094,
+            "is_symlink": false,
+            "path": "kivi_models/quant/new_pack.py",
+            "resolved_path": null,
+            "sha256": "4c06fe88519b12a8ab99373bece07dde9fc6216f4aa345bf29cb286ebd845921"
+          },
+          {
+            "bytes": 5323,
+            "is_symlink": false,
+            "path": "kivi_models/quant/qmodule.py",
+            "resolved_path": null,
+            "sha256": "b75ea47fdcf08f600d7527a094321fcdb9efaa9241566fd4ca1b748639746181"
+          },
+          {
+            "bytes": 1315,
+            "is_symlink": false,
+            "path": "kivi_models/quant/setup.py",
+            "resolved_path": null,
+            "sha256": "0d5d33cc1554589068939694ff026e2d18a27a0defc31314f8f7520227d4826c"
+          },
+          {
+            "bytes": 10170,
+            "is_symlink": false,
+            "path": "kivi_models/quant/test.py",
+            "resolved_path": null,
+            "sha256": "a8e2c1b1ff91506cb1f9634236f6e0bc43591614f555906d16eac2b6850dc9db"
+          },
+          {
+            "bytes": 9889,
+            "is_symlink": false,
+            "path": "kivi_models/quant/timeit_v2.py",
+            "resolved_path": null,
+            "sha256": "ba3820aa0b0bdc8940e92f305a4a84bdefd40b0250f77c80db800e22848af232"
+          },
+          {
+            "bytes": 41712,
+            "is_symlink": false,
+            "path": "kivi_models/qwen3_kivi_collect_data.py",
+            "resolved_path": null,
+            "sha256": "421b22822f2affc62068882d5ff340d868561db8ff463a05613011e508ef18eb"
+          }
+        ],
+        "sha256": "8d3fc5f6138f452e3b103a95abc7fac9201dc733ccf8ecb77d18977ed244567e"
+      },
+      "two_bit_native_extension_fingerprint": {
+        "mapped_workspace": "/app/app_cp",
+        "records": [
+          {
+            "bytes": 9784848,
+            "filename": "kivi_gemv.cpython-312-x86_64-linux-gnu.so",
+            "module": "kivi_gemv",
+            "sha256": "f800a15d761e0132d4930d4c5e0ceff7b0af798de889943bc60a2ecde76107b7"
+          }
+        ],
+        "sha256": "b668a9fe7df03ef312fbd5f3257bf8c840913a2bb73f3613a5ce772b6ab24410"
+      }
+    }
+  },
+  "checkpoint": "W0",
+  "combined_sha256": "d9102b4223b0c35321d45e40b56cbeea452c7d3e9b1135787e2d39bcacb11392",
+  "common_summary": {
+    "qwen_kivi": {
+      "model_source_sha256": "421b22822f2affc62068882d5ff340d868561db8ff463a05613011e508ef18eb",
+      "snapshot_manifest_sha256": "1d617c070b37503667aeed9ca735b7df76536bede9e3c2e6b5b3b0943a1efffa"
+    }
+  },
+  "methods": [
+    "mlp",
+    "lsq"
+  ],
+  "metric_contract": {
+    "bootstrap": "prompt bootstrap 95% CI, 2000 draws, seed 20261105",
+    "cosine": "pooled dot / sqrt(pooled energies)",
+    "nmse": "sum squared error / sum squared deployed/native output norm",
+    "primary_estimand": "frozen_surrogate(z_fp) vs deployed/native cached attention output z_quant"
+  },
+  "status": "SEALED",
+  "version": 1
+}

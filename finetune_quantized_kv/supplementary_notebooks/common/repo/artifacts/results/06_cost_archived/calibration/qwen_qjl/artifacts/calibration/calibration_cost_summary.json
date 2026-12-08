@@ -1,0 +1,37 @@
+{
+  "calibration_prompts": 50,
+  "config": "qwen_qjl",
+  "estimand": "paper-profile surrogate calibration only",
+  "excluded": [
+    "recovery",
+    "delta serialization",
+    "deployment validation"
+  ],
+  "fit_epochs_per_layer": 100,
+  "formula": "shared activation collection + standalone method-specific fit",
+  "max_new_tokens": 300,
+  "method_totals": {
+    "lsq": {
+      "activation_collection_seconds": 674.750618217513,
+      "calibration_gpu_hours": 0.47178261647880493,
+      "calibration_wall_seconds": 1698.4174193236977,
+      "surrogate_fit_seconds": 1023.6668011061847
+    },
+    "mlp": {
+      "activation_collection_seconds": 674.750618217513,
+      "calibration_gpu_hours": 3.183062338362862,
+      "calibration_wall_seconds": 11459.024418106303,
+      "surrogate_fit_seconds": 10784.27379988879
+    }
+  },
+  "profile": "paper",
+  "script_sha256": "021455ffd2f7052d9e3a8a8157a82c85d15cf44a592bb0210c9df10275c8cca5",
+  "seed": 20261025,
+  "status": "PASS",
+  "target_layers": [
+    32,
+    33,
+    34,
+    35
+  ]
+}

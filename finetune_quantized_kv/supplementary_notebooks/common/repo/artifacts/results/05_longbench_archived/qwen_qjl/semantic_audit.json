@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "version": 1,
+  "checked": 9500,
+  "expected": 9500,
+  "task_checkpoint_cells": 42,
+  "ordered_part_file_sha256": "42e8825ee3ad89928cb85bd69f0ffdd47b63a1db8615263da3e4cd6d660be2da",
+  "official_metrics_recomputed": true,
+  "cached_dataset_payload_verified": true,
+  "all_classes_contract": {
+    "classification_tasks": [
+      "lsht",
+      "trec"
+    ],
+    "classification": "nonempty string list",
+    "other_tasks": "null"
+  },
+  "runtime_model_identity_sha256": {
+    "W0": "df3ec059af3c79bae457d2169ae064fdde6b7b693d39fc9214f336e44ac717c5",
+    "Wfinal": "2bd6bba04c1fad7f87801fd70f0c40768f1b0b882417f7bd8c61dd67a5b986b6"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "experiment": "crossed_forward_backward_full_w0",
+  "checkpoint": "W0",
+  "configuration_count": 4,
+  "bit_widths": [
+    2,
+    4
+  ],
+  "models": [
+    "Llama3",
+    "Qwen3"
+  ],
+  "quantizers": [
+    "KIVI",
+    "QJL"
+  ],
+  "held_out_prompts": 12,
+  "context_windows": [
+    512,
+    4096
+  ],
+  "cells_per_prompt": 6,
+  "source_run": "reviewer_results/03_crossed_w0_full_grid/20261117T195109Z-51386a8e",
+  "source_summary_sha256": "136d48af9f1f2cc0f8bfbba3749601e4bcc74f1adaa5a5888baa0b0bd853cebf",
+  "summary_rows": 96,
+  "part_files": 192,
+  "effects_summary_sha256": "b2a2f9da1c357ae4726aa2787c14ebddb7e00aa6c53b8343915af1fabb464cc0",
+  "interaction_summary_sha256": "caf4ee8249bf61d1864e6dae1147a97c4b41889a320bd02df8833bd372acd96d",
+  "effect_rows": 80,
+  "interaction_rows": 16
+}

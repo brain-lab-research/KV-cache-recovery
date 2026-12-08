@@ -1,0 +1,16 @@
+{
+  "method": "mlp",
+  "identity_sha256": "d3bef405d5d2328976dbe7990136daf9c0ece6aa9d0017ab5d0a720b54b66c2f",
+  "calibration_wall_seconds": 4260.437434831634,
+  "recovery_epoch_wall_seconds": 1249.8287277966738,
+  "validation_wall_seconds": 12278.891234826297,
+  "end_to_end_wall_seconds": 17817.956984948367,
+  "end_to_end_gpu_hours": 4.949432495818991,
+  "peak_allocated_bytes": 51615892992,
+  "peak_reserved_bytes": 57027854336,
+  "delta_bytes": 2369801433,
+  "validation_examples": 1319,
+  "validation_accuracy": 0.4579226686884003,
+  "validation_output_tokens": 228348,
+  "surrogate_present_at_deployment": false
+}

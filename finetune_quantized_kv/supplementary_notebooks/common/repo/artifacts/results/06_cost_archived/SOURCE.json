@@ -1,0 +1,467 @@
+{
+  "description": "Completed NB06 lifecycle stage records and completed calibration-only grid results.",
+  "files": [
+    {
+      "path": "e2e/cost_breakdown.csv",
+      "bytes": 5868,
+      "sha256": "b1fa43368f49ee229a2ad62270f2a9a343b3f4b4f49954f429df0f71c62350c8",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/cost_breakdown.csv"
+    },
+    {
+      "path": "e2e/cost_totals.csv",
+      "bytes": 762,
+      "sha256": "b1ae3fe9395e0b3dc44a7477d9b793eb3247b59e963ba6478c4b1410cd524aa9",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/cost_totals.csv"
+    },
+    {
+      "path": "e2e/expected_denominators.csv",
+      "bytes": 202,
+      "sha256": "23caed0d22898c00da6fec056313a42880bf3069e1226e66e0543c9b05fcb8ab",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/expected_denominators.csv"
+    },
+    {
+      "path": "e2e/methods/lsq/activation_manifest.json",
+      "bytes": 953,
+      "sha256": "a3f2059a85520b11ca22fe37c7ca32e21549e14161607242e5081c9815cd11b7",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/activation_manifest.json"
+    },
+    {
+      "path": "e2e/methods/lsq/deployment_cache_probe.json",
+      "bytes": 3564,
+      "sha256": "a6449696a89e01fdd8a4f2da2a956b034864bb210f6c83ea67e87fe75b108224",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/deployment_cache_probe.json"
+    },
+    {
+      "path": "e2e/methods/lsq/deployment_predictions.jsonl.gz",
+      "bytes": 187377,
+      "sha256": "f889e8de825651b6ec208b9fc99c8fd50ad569f5127462062a99e95bd03bd76d",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/deployment_predictions.jsonl.gz"
+    },
+    {
+      "path": "e2e/methods/lsq/deployment_validation_summary.json",
+      "bytes": 384,
+      "sha256": "9b0f7110b24472a4a2d24a257a7c411a36365446d4f8793f1151ac643b7c2441",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/deployment_validation_summary.json"
+    },
+    {
+      "path": "e2e/methods/lsq/end_to_end_summary.json",
+      "bytes": 618,
+      "sha256": "29fe51b8b8920a16c893f1a2ce0b3d09465392eb6180810a839c378b6270d167",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/end_to_end_summary.json"
+    },
+    {
+      "path": "e2e/methods/lsq/method_identity.json",
+      "bytes": 457,
+      "sha256": "52060affe57338704891ef18bfd0dc9b91a67e6f54249a3a72155f0cf2bb80bc",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/method_identity.json"
+    },
+    {
+      "path": "e2e/methods/lsq/recovered_delta_manifest.json",
+      "bytes": 533,
+      "sha256": "08f0130adc1248fe86b54dc2f17726a53b2939766353eb78d96b26f54a9a9070",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/recovered_delta_manifest.json"
+    },
+    {
+      "path": "e2e/methods/lsq/recovery_progress.json",
+      "bytes": 196,
+      "sha256": "884776aaa667513dc00166ba03b621f3710e43ee7cc9238c40c86657d51cbf3c",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/recovery_progress.json"
+    },
+    {
+      "path": "e2e/methods/lsq/stages/activation_collection.json",
+      "bytes": 819,
+      "sha256": "b453858d2343f464b8f10c6e9a60a6b88d1bf3522b3ff34bbfcedd2b7028147d",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/stages/activation_collection.json"
+    },
+    {
+      "path": "e2e/methods/lsq/stages/deployable_delta_serialization.json",
+      "bytes": 1101,
+      "sha256": "528ad96e17aa4f8bdf564a54a4dce55a5402356ac9f64dc742645dca65058a18",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/stages/deployable_delta_serialization.json"
+    },
+    {
+      "path": "e2e/methods/lsq/stages/deployment_validation.json",
+      "bytes": 939,
+      "sha256": "52a2723cb0c80eaac4b4a134bf99f05bc666dea81cda07a7e4e4734f48c86f60",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/stages/deployment_validation.json"
+    },
+    {
+      "path": "e2e/methods/lsq/stages/model_load_and_trainer_setup.json",
+      "bytes": 1041,
+      "sha256": "a6984ab046316c2527191d892290e9330056f8ad21aa81565cc14d1468cec92d",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/stages/model_load_and_trainer_setup.json"
+    },
+    {
+      "path": "e2e/methods/lsq/stages/recovery_epoch.json",
+      "bytes": 945,
+      "sha256": "3984d04e710557c8bd60cc6cb9edc42fd6bd3769db012cdd83f2b8d4e0025489",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/stages/recovery_epoch.json"
+    },
+    {
+      "path": "e2e/methods/lsq/stages/surrogate_fit.json",
+      "bytes": 863,
+      "sha256": "65bfd57ca506222ab767193fc419c7d65340e440f827b0431efd40d28efe56cf",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/stages/surrogate_fit.json"
+    },
+    {
+      "path": "e2e/methods/lsq/validation_progress.json",
+      "bytes": 166,
+      "sha256": "34cc898f837ae5e0b59a66cc6ad7fba436c49b513217354d189189ef07fad060",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/lsq/validation_progress.json"
+    },
+    {
+      "path": "e2e/methods/mlp/activation_manifest.json",
+      "bytes": 953,
+      "sha256": "53ccc760e88589f32c68819411ebfe3adea762ccd3251dccef8a7ed8ca090a40",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/activation_manifest.json"
+    },
+    {
+      "path": "e2e/methods/mlp/deployment_cache_probe.json",
+      "bytes": 3564,
+      "sha256": "6e2ea6d6820a6cb10ed722184c272fce98115de836dcf993c3ae2eb375dd8687",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/deployment_cache_probe.json"
+    },
+    {
+      "path": "e2e/methods/mlp/deployment_predictions.jsonl.gz",
+      "bytes": 186273,
+      "sha256": "81321a70ebcdb7f7262135d77820868aebec6bbd352dc43c775b0191c9282791",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/deployment_predictions.jsonl.gz"
+    },
+    {
+      "path": "e2e/methods/mlp/deployment_validation_summary.json",
+      "bytes": 383,
+      "sha256": "11dae77ecba8f84d46b0774cdeac5114b1797a4a23b10034bbc3131f49139404",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/deployment_validation_summary.json"
+    },
+    {
+      "path": "e2e/methods/mlp/end_to_end_summary.json",
+      "bytes": 619,
+      "sha256": "666eeb74c5eb5215a991def16c3a3331895e6b24f71bc11ef44152bb2d32d8af",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/end_to_end_summary.json"
+    },
+    {
+      "path": "e2e/methods/mlp/method_identity.json",
+      "bytes": 455,
+      "sha256": "2b07450fd5cd7bed91c0aa0fcd23be359fc0e570cbbbef8f718cdb6dfe7fd5a4",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/method_identity.json"
+    },
+    {
+      "path": "e2e/methods/mlp/recovered_delta_manifest.json",
+      "bytes": 533,
+      "sha256": "1477722e1db65512ace95d85660b1d77f85a108ea71fd94424d0520fd054b50c",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/recovered_delta_manifest.json"
+    },
+    {
+      "path": "e2e/methods/mlp/recovery_progress.json",
+      "bytes": 196,
+      "sha256": "d81faf8c2ef3e5ac1da797d80a5fb8797155172c3ac403410027bd82fcb45969",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/recovery_progress.json"
+    },
+    {
+      "path": "e2e/methods/mlp/stages/activation_collection.json",
+      "bytes": 819,
+      "sha256": "a304bba65cd51d4c4e1317ae5bb3bc72dd6a2f46a78035ea7a7f6f42b119abc4",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/stages/activation_collection.json"
+    },
+    {
+      "path": "e2e/methods/mlp/stages/deployable_delta_serialization.json",
+      "bytes": 1101,
+      "sha256": "9d30f23b9db2fe156d7b202e9a7931dded8601179bdd58c98adb97c0f05fec70",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/stages/deployable_delta_serialization.json"
+    },
+    {
+      "path": "e2e/methods/mlp/stages/deployment_validation.json",
+      "bytes": 941,
+      "sha256": "0d5bb46d173ea333ce641097e07fd4d9d19f78d63ec88701ec5ab9959831ddec",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/stages/deployment_validation.json"
+    },
+    {
+      "path": "e2e/methods/mlp/stages/model_load_and_trainer_setup.json",
+      "bytes": 1015,
+      "sha256": "6c1abb9a5011ce06feec160a67ab6a79025b7cda2f5a97ab72ba312512c2d824",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/stages/model_load_and_trainer_setup.json"
+    },
+    {
+      "path": "e2e/methods/mlp/stages/recovery_epoch.json",
+      "bytes": 943,
+      "sha256": "ebd1629e0d3658110f6f87d18f7eb212f13a9bd9d8ea38f5e50060e2e5f104c5",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/stages/recovery_epoch.json"
+    },
+    {
+      "path": "e2e/methods/mlp/stages/surrogate_fit.json",
+      "bytes": 866,
+      "sha256": "67df0500b39d8cf0285d6ba8c056381a94b7c8fafcc8f8cfd7792fba910bde2a",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/stages/surrogate_fit.json"
+    },
+    {
+      "path": "e2e/methods/mlp/validation_progress.json",
+      "bytes": 166,
+      "sha256": "619fd3def646a1b5a6d79c4c5a119c7dc9b71583b327a11aab8f39d184afa1d2",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/methods/mlp/validation_progress.json"
+    },
+    {
+      "path": "e2e/published_table8_epoch_times_transcribed.csv",
+      "bytes": 3549,
+      "sha256": "324a611c072e4b54336749045dc971511af3ff4a417b8a54cb8f56d9b37ff022",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/published_table8_epoch_times_transcribed.csv"
+    },
+    {
+      "path": "e2e/qjl_effective_storage.csv",
+      "bytes": 737,
+      "sha256": "32891a767b72ff4b784357e875c841a775a7332a491dd2200a38b16c63854664",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/qjl_effective_storage.csv"
+    },
+    {
+      "path": "e2e/qjl_exact_specification.json",
+      "bytes": 1694,
+      "sha256": "40587bd91c8e892a472f727ce9ea6cbf1a86ce6d99a74ee6547d0b773f209a2b",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/qjl_exact_specification.json"
+    },
+    {
+      "path": "e2e/run_identity.json",
+      "bytes": 27392,
+      "sha256": "48eba5594da717577752eea75487efdcc6b07e1274ff048e1e9e46c985a40528",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/run_identity.json"
+    },
+    {
+      "path": "e2e/supported_vs_published_scope_comparison.csv",
+      "bytes": 1570,
+      "sha256": "d4409779380097ea8a09dfe279eadad60b10f19e41d0aa1a3f2c5800bd8a06f8",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/supported_vs_published_scope_comparison.csv"
+    },
+    {
+      "path": "e2e/validation.json",
+      "bytes": 3486,
+      "sha256": "e03cb23dc29799c1f6ec0ddd1074cad862cd0adae9f636100b18132f4963530f",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/06_end_to_end_cost/paper/validation.json"
+    },
+    {
+      "path": "calibration/llama_qjl/artifacts/calibration/calibration_cost_summary.json",
+      "bytes": 1035,
+      "sha256": "bed4d1b325f1e98ef71f3eb2d7921d2051e7ae431c986b76756ec7b18fb93d08",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/artifacts/calibration/calibration_cost_summary.json"
+    },
+    {
+      "path": "calibration/llama_qjl/artifacts/calibration/prompt_disjoint_split.json",
+      "bytes": 2542,
+      "sha256": "cd2997641775e715b1c47f162dd45550268a021e573c4884ff4c9034c2508076",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/artifacts/calibration/prompt_disjoint_split.json"
+    },
+    {
+      "path": "calibration/llama_qjl/artifacts/calibration/provenance.json",
+      "bytes": 15180,
+      "sha256": "0a86e30d5a091a959c128e7d795810f961fcf2f84b02084e96ac36884ed6659d",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/artifacts/calibration/provenance.json"
+    },
+    {
+      "path": "calibration/llama_qjl/artifacts/calibration/qjl_projection_manifest.json",
+      "bytes": 52074,
+      "sha256": "81eeff48a2efb749b812c05b1c252e8b087f8655af43834908f9eca442c645cc",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/artifacts/calibration/qjl_projection_manifest.json"
+    },
+    {
+      "path": "calibration/llama_qjl/artifacts/calibration/validation.json",
+      "bytes": 6782,
+      "sha256": "96e76b27a8a245498174ba087862288ccf85092d20b5628e02054600bb5af344",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/artifacts/calibration/validation.json"
+    },
+    {
+      "path": "calibration/llama_qjl/artifacts/controller_authority.json",
+      "bytes": 285,
+      "sha256": "472651b9b296be1cb822a0564396b8a4c2ee839da667b8dcc189289c466b8fed",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/artifacts/controller_authority.json"
+    },
+    {
+      "path": "calibration/llama_qjl/artifacts/exit.json",
+      "bytes": 286,
+      "sha256": "01d01e5b04f1cff14135ca737bbd1e1ebe9da4710f0e2b5fd651664eab91cd3d",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/artifacts/exit.json"
+    },
+    {
+      "path": "calibration/llama_qjl/control/controller_exit.json",
+      "bytes": 457,
+      "sha256": "c6448c65954c4e66ea9cd3e13dc4dbfd4c5da016e45b4b17edeec1dd5a735729",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/control/controller_exit.json"
+    },
+    {
+      "path": "calibration/llama_qjl/control/launch.json",
+      "bytes": 1178,
+      "sha256": "54fa770d52486a564f0104fdb9cd9e6fb50329c5cc662ca5c70f98c3f0fa68a1",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/control/launch.json"
+    },
+    {
+      "path": "calibration/llama_qjl/control/queued.json",
+      "bytes": 12155,
+      "sha256": "436246b9d71e8d52f2b95e3652bc7fcb61e7bbeb6587216ef72921ae6ab81dc6",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/control/queued.json"
+    },
+    {
+      "path": "calibration/llama_qjl/control/runner_exit.json",
+      "bytes": 55,
+      "sha256": "1b4a8d66ebf7361f1c51ca876f8e5daff91ddbbeb9a791cd421cd95caf5e0346",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/control/runner_exit.json"
+    },
+    {
+      "path": "calibration/llama_qjl/control/runner_launch.json",
+      "bytes": 1711,
+      "sha256": "76cd31ab27f5049f8d63f7bffe03afc6496ed0d96b88f4e5efabd85e1f397925",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/control/runner_launch.json"
+    },
+    {
+      "path": "calibration/llama_qjl/validator_report.json",
+      "bytes": 1000,
+      "sha256": "eb63dcfd179f9e871ae6a7c462b65a7e616f8bb2b86cb0ef1ac8c49d02c35898",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/llama_qjl/validator_report.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/artifacts/calibration/calibration_cost_summary.json",
+      "bytes": 1034,
+      "sha256": "1f2d252367d784aca429a611c55770f0e9ea9927182970f6a7022dd1984052c2",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/artifacts/calibration/calibration_cost_summary.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/artifacts/calibration/prompt_disjoint_split.json",
+      "bytes": 2542,
+      "sha256": "66bb4f337f074e3dd9e10f8778ebca32835edeabfffe9ebd80f0262fbf10dd8b",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/artifacts/calibration/prompt_disjoint_split.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/artifacts/calibration/provenance.json",
+      "bytes": 13893,
+      "sha256": "b950fd020810fb8c4f2505327233d11384bc9eb6453ea2731a3adb72525eadd1",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/artifacts/calibration/provenance.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/artifacts/calibration/validation.json",
+      "bytes": 5519,
+      "sha256": "0211851695553d43b773e5bd2c7383a33c460d332b006ca45845307e1a66c522",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/artifacts/calibration/validation.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/artifacts/controller_authority.json",
+      "bytes": 285,
+      "sha256": "01d7c21ace0e4a2af35d893ee1771fb8e13811e09b54681d121758daf7c91372",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/artifacts/controller_authority.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/artifacts/exit.json",
+      "bytes": 287,
+      "sha256": "3e6f6ff5991a7452d910b4cff3573e80d146a45249f4a64791437fac5f1df6ff",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/artifacts/exit.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/control/controller_exit.json",
+      "bytes": 458,
+      "sha256": "6f255c2b813e4712748f4306acdfab20740816ad03d59f7160bd14824e381679",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/control/controller_exit.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/control/launch.json",
+      "bytes": 1179,
+      "sha256": "5e61f13cf69235ee7cbd8714e42c9eacb18f3bcae5ffe5bb154728d3e81bef83",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/control/launch.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/control/queued.json",
+      "bytes": 12002,
+      "sha256": "4dfb84fe68d137d9f5ccfbb7915fabf5a071bb86b0f3a92b4fa484dbcf88f39c",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/control/queued.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/control/runner_exit.json",
+      "bytes": 58,
+      "sha256": "b419ff33d0e9c9620cc8300da3269a03f523fa1432d1f330c855788497a7ff99",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/control/runner_exit.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/control/runner_launch.json",
+      "bytes": 1712,
+      "sha256": "0c1685a297481122f5c331a54bc2ace6a287ff2bc48c0eb29fa375ecc08d3155",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/control/runner_launch.json"
+    },
+    {
+      "path": "calibration/qwen_kivi/validator_report.json",
+      "bytes": 999,
+      "sha256": "a2ff82171c282d516f76cc662f71e3af33a28dc42f674de3467a9e9c54179fad",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/validator_report.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/artifacts/calibration/calibration_cost_summary.json",
+      "bytes": 1033,
+      "sha256": "8c4ce632efdde7b80688d3483df952a472203b77b4eacb0ad207e80999dd3b46",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/artifacts/calibration/calibration_cost_summary.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/artifacts/calibration/prompt_disjoint_split.json",
+      "bytes": 2538,
+      "sha256": "9acd13060b63660470150627b0f54c4c59b33870098337cd1379376c0991fbee",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/artifacts/calibration/prompt_disjoint_split.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/artifacts/calibration/provenance.json",
+      "bytes": 15179,
+      "sha256": "4374ebb7c4097334302450c1f6843bfed893bc1d2a5bfaaf9455bb7a241b1640",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/artifacts/calibration/provenance.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/artifacts/calibration/qjl_projection_manifest.json",
+      "bytes": 58565,
+      "sha256": "f1e0d0021538b06dc6a5a611067633d42882a1636547f711d9fca060899fd3ed",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/artifacts/calibration/qjl_projection_manifest.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/artifacts/calibration/validation.json",
+      "bytes": 6779,
+      "sha256": "f9d326fec16189e56c1e78262818833a289214b6369ae07c3efbcafca52ae962",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/artifacts/calibration/validation.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/artifacts/controller_authority.json",
+      "bytes": 285,
+      "sha256": "58f8319bb060589730391cfbc61360ae60547cff0c68482c2bc6ae31ca37bf81",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/artifacts/controller_authority.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/artifacts/exit.json",
+      "bytes": 286,
+      "sha256": "83067a7bbe5b75d7591030f910011486e487630ab91dca3610351bace6226e11",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/artifacts/exit.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/control/controller_exit.json",
+      "bytes": 457,
+      "sha256": "6a20cd49b55a43d721ae89058887cd3cd37571e4432878fc8144c92aed08e049",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/control/controller_exit.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/control/launch.json",
+      "bytes": 1177,
+      "sha256": "95828e8fbf22956cdd86676cefb20b6744c9f90432c97b3a14ae680f53776015",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/control/launch.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/control/queued.json",
+      "bytes": 12414,
+      "sha256": "077ecd7958334db717b0ffdc173866eff47cce74fd7702c688d7e5ea5a05456f",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/control/queued.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/control/runner_exit.json",
+      "bytes": 58,
+      "sha256": "cc1900c85db0bd668038f77e5822b729c0212db185f4d543a1df7b2ef35c8197",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/control/runner_exit.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/control/runner_launch.json",
+      "bytes": 1708,
+      "sha256": "4a4aae1f4cd22e7a37079415449d56be9a119394b444b6550f8aeff87590a36d",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/control/runner_launch.json"
+    },
+    {
+      "path": "calibration/qwen_qjl/validator_report.json",
+      "bytes": 998,
+      "sha256": "48363434c141fd1d1b606429bf0b95c2eb7698d32aa26c01c5fd84bfbd9c725e",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/61_n4_calibration_4bit_grid_v1/paper/qwen_qjl/validator_report.json"
+    }
+  ]
+}

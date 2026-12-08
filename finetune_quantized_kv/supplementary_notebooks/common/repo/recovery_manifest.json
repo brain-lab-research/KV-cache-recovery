@@ -1,0 +1,109 @@
+{
+  "copied_files": [
+    {
+      "path": "artifacts/results/05_longbench_archived/SOURCE.json",
+      "bytes": 19508,
+      "sha256": "b3d9cc72a5958ffe5983ed4f451f982ed9d4c85cf4e8967c41cc96bd015160fa"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/llama_kivi/longbench_official_macro.csv",
+      "bytes": 200,
+      "sha256": "0af0aa07ff5b1162ec961f6f4c664ef15de8d062dd3897013bebe2a8c1055f13"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/llama_kivi/longbench_paired_contrasts.csv",
+      "bytes": 186,
+      "sha256": "668276aff910db42d2c4017f15b2db6035f15dcdcb63d1fafd1145432f40435e"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/llama_kivi/longbench_predictions.jsonl.gz",
+      "bytes": 6489830,
+      "sha256": "b61d9b5bf72297000d41ac4119849d87dda00c75bf77b350c56007680b9d5716"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/llama_kivi/longbench_task_level_official.csv",
+      "bytes": 4217,
+      "sha256": "43d0f03cc4e585b0e5e7c89706cd45c0f1e3faf5762055950e7d53824556c920"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/llama_kivi/run_identity.json",
+      "bytes": 18860,
+      "sha256": "458d9e9e14b8d5672a6d7dbabb615344e7a0ec8c0ceeb22c6d971c69c4dbaa11"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/llama_qjl/longbench_official_macro.csv",
+      "bytes": 203,
+      "sha256": "2b70223f5f42f6f946ecdeb3c403b8b4b5cd9b412fd17f7f2b1c779deed8ea06"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/llama_qjl/longbench_paired_contrasts.csv",
+      "bytes": 192,
+      "sha256": "1e6ff1208134a8d7395218a1dc23b1b19c2f9ce24e017f5cc0ad4fe5255979d1"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/llama_qjl/longbench_predictions.jsonl.gz",
+      "bytes": 6633379,
+      "sha256": "8b1f85cd9517b611f6be2de36e2debec9a628854c86bc774af4b18c8270ad922"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/llama_qjl/longbench_task_level_official.csv",
+      "bytes": 4196,
+      "sha256": "52c195b7f9b477309271e2ca9d97f7050aa0447aa90757561bfa4bfd865c4af8"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/llama_qjl/run_identity.json",
+      "bytes": 18607,
+      "sha256": "86fab05ce17a726562b9ac5d7f5e5a74d9c65e009a76d6aab9847e185c69dda2"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/qwen_kivi/longbench_official_macro.csv",
+      "bytes": 201,
+      "sha256": "63a6523e1e39b1820fc53017c8d2881ecb485c791826c1273be60bccd41f9a6f"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/qwen_kivi/longbench_paired_contrasts.csv",
+      "bytes": 191,
+      "sha256": "f33686047264d79d6ed0c70f67d5c45c592bbe8da26c27612b54ad57c99f1c2f"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/qwen_kivi/longbench_predictions.jsonl.gz",
+      "bytes": 6850698,
+      "sha256": "98f04ecab9081f5c6df3fa8d76b5b60fa00ff74ed8a437d4b2a99977c567e670"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/qwen_kivi/longbench_task_level_official.csv",
+      "bytes": 4206,
+      "sha256": "af21d5bdf3e5d071fd180bd8c9ac17a9cd1c88d6cbff1146ece9b3b60c0dd943"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/qwen_kivi/run_identity.json",
+      "bytes": 18568,
+      "sha256": "6cdfd0f8f063b411b1c4222cf87bdcac6c6274bb1dcbad21eb2713042afa94f4"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/qwen_qjl/longbench_official_macro.csv",
+      "bytes": 202,
+      "sha256": "da28a6c14023b49f316b7070f030896a584edc9b3b0be5cf35d9e38e618b2bfb"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/qwen_qjl/longbench_paired_contrasts.csv",
+      "bytes": 192,
+      "sha256": "9ae90e46bf5047a9d8de71779ee204f3447691cc935f8dc5f4ee8f7fb369a1a0"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/qwen_qjl/longbench_predictions.jsonl.gz",
+      "bytes": 6938996,
+      "sha256": "c660204711a3961f1803199513627dce0663512b21c0e4d3db3d31d5f0f6a1d6"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/qwen_qjl/longbench_task_level_official.csv",
+      "bytes": 4184,
+      "sha256": "c19e328f08397fcdb08c52e54cb29d204455f0377af1c528b030f56ed01e862b"
+    },
+    {
+      "path": "artifacts/results/05_longbench_archived/qwen_qjl/run_identity.json",
+      "bytes": 18185,
+      "sha256": "121cfed1f2468b89163f696ce3a7d469d2ac22943943ff11ef271b0f6323193e"
+    }
+  ]
+}

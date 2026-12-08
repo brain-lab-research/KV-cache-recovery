@@ -1,0 +1,374 @@
+{
+  "records": [
+    {
+      "label": "4b_v17_validation",
+      "path": "reviewer_results/17_backward_consistency_4bit_kvo_depth_w0_v2/paper512/llama_kivi/validation.json",
+      "sha256": "0274fecf8570ed091dfd7a848e3630bb4a7c2f41bffc6e0ba2a5c9280af83206"
+    },
+    {
+      "label": "4b_v17_provenance",
+      "path": "reviewer_results/17_backward_consistency_4bit_kvo_depth_w0_v2/paper512/llama_kivi/provenance.json",
+      "sha256": "67d016f06a414d4d77804cbd03a204701a30d72780e6f8a5dcfe18a8ea82eb4c"
+    },
+    {
+      "label": "4b_v17_prompts",
+      "path": "reviewer_results/17_backward_consistency_4bit_kvo_depth_w0_v2/paper512/llama_kivi/prompt_manifest.json",
+      "sha256": "e043d07bfe24e57fafd25ab31bb82c6e889d691ce135770d86a9ffe8a4a6db20"
+    },
+    {
+      "label": "4b_v11_calibration_validation",
+      "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/llama_kivi/calibration/validation.json",
+      "sha256": "5460c17458142e981ef25332750c8ded3cdd37f3942538209d89c6fad4a24b8f"
+    },
+    {
+      "label": "4b_v11_calibration_provenance",
+      "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/llama_kivi/calibration/provenance.json",
+      "sha256": "5360c0ab6dae61013d0ec08cb1eb7029e6c0a774c2084431d7917faa72328c23"
+    },
+    {
+      "label": "2b_v25_validation",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/validation.json",
+      "sha256": "d95a4dbf287b52e98f78bcd2b1020489dcb3b941aa1203c860ad6b32d5c50351"
+    },
+    {
+      "label": "2b_v25_provenance",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/provenance.json",
+      "sha256": "5061b37a8043ec02cc8e5efb45590b1bce4e0a85721185e16ee132b680a45c17"
+    },
+    {
+      "label": "2b_v25_contract",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/probe_contract.json",
+      "sha256": "e33073b91e9225a8a98bf68b43ba70d758617ae24e8e941e3a837e27846292a9"
+    },
+    {
+      "label": "2b_v25_calibration_validation",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/validation.json",
+      "sha256": "e5b96f2f5cd1f1133ef1b4f613a4d01b23553932f6a0b96ba6e5489188f06096"
+    },
+    {
+      "label": "2b_v25_calibration_provenance",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/provenance.json",
+      "sha256": "e26997ecaf8df5ba9a217ea553de0b860311ebfad4f41ed9361336897ec867ff"
+    },
+    {
+      "label": "2b_v25_source_manifest",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/source_manifest.json",
+      "sha256": "3e8f6670bc46f1e71e7558bd354c08171cff80a0cc192be4cccdf27a2e91a968"
+    },
+    {
+      "label": "2b_v25_surrogate_manifest",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/surrogate_manifest.json",
+      "sha256": "24d4e37c30b22d6a2d52ada0aabc81260eacb22b8cc8c0fa40e16cf5777117f4"
+    },
+    {
+      "label": "2b_v25_import_attestation",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/import_attestation.json",
+      "sha256": "c8f36d83e77fb3526b8f8d861b201d32cad2aed1609ab00a76d9630a0a4288f5"
+    },
+    {
+      "bytes": 1243,
+      "label": "runtime_finetune_quantized_kv/common_utils.py",
+      "path": "finetune_quantized_kv/common_utils.py",
+      "sha256": "0baaa0675dfedf84d355f7a0edf1ac0cfa1bba4439f8de0c02a29566c733fd1a"
+    },
+    {
+      "bytes": 5277,
+      "label": "runtime_finetune_quantized_kv/gsm8k_utils.py",
+      "path": "finetune_quantized_kv/gsm8k_utils.py",
+      "sha256": "d17eaeb22598cedc8a8c546aef452baa6d3f4fbd591a149722cc435988400cff"
+    },
+    {
+      "bytes": 43626,
+      "label": "runtime_kivi_models/llama3_kivi_collect_data.py",
+      "path": "kivi_models/llama3_kivi_collect_data.py",
+      "sha256": "c60b4a4f2860339c65f97667e1b0c2380dbfb5eb2019e5601d2f1bfe06c91d65"
+    },
+    {
+      "bytes": 0,
+      "label": "runtime_kivi_models/quant/__init__.py",
+      "path": "kivi_models/quant/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 24935,
+      "label": "runtime_kivi_models/quant/csrc/gemv_cuda-Copy1.cu",
+      "path": "kivi_models/quant/csrc/gemv_cuda-Copy1.cu",
+      "sha256": "850b9a33b1e320b3d77dab61a423cea6c73473ab7f33b064dd2e34a682dfef63"
+    },
+    {
+      "bytes": 19390,
+      "label": "runtime_kivi_models/quant/csrc/gemv_cuda.cu",
+      "path": "kivi_models/quant/csrc/gemv_cuda.cu",
+      "sha256": "ac1ace04a9ca85474c114fc3985b7d3ecd3975bcfc0bd00db48afaed043adbc6"
+    },
+    {
+      "bytes": 487,
+      "label": "runtime_kivi_models/quant/csrc/gemv_cuda.h",
+      "path": "kivi_models/quant/csrc/gemv_cuda.h",
+      "sha256": "ac3d744b26a9d40e5bc08a3a20927656af2144d00a9c43cb7f7576580636fa99"
+    },
+    {
+      "bytes": 14439,
+      "label": "runtime_kivi_models/quant/csrc/gemv_cuda_backup.cu",
+      "path": "kivi_models/quant/csrc/gemv_cuda_backup.cu",
+      "sha256": "bf90b7ee23d54cad470ce443185400b81ca7319eff9f75db6a2fdf80d3fe24ae"
+    },
+    {
+      "bytes": 248,
+      "label": "runtime_kivi_models/quant/csrc/pybind.cpp",
+      "path": "kivi_models/quant/csrc/pybind.cpp",
+      "sha256": "75e7837bcd9a6aac8156ceba986a6efd9b64d0d88a60da0a799723b8ae1bfaff"
+    },
+    {
+      "bytes": 2746415,
+      "label": "runtime_kivi_models/quant/dist/kivi_gemv-0.0.0-py3.12-linux-x86_64.egg",
+      "path": "kivi_models/quant/dist/kivi_gemv-0.0.0-py3.12-linux-x86_64.egg",
+      "sha256": "acba0a584d89653fd734756d26115e91d95b5351633a12c0f72feb2050744095"
+    },
+    {
+      "bytes": 2703833,
+      "label": "runtime_kivi_models/quant/dist/quant-0.1.0-py3.12-linux-x86_64.egg",
+      "path": "kivi_models/quant/dist/quant-0.1.0-py3.12-linux-x86_64.egg",
+      "sha256": "1e0b12fce0559eaf19def8a3febd2f34156f996f0811d7ac71ba0d33d87e6634"
+    },
+    {
+      "bytes": 10976,
+      "label": "runtime_kivi_models/quant/gemv.py",
+      "path": "kivi_models/quant/gemv.py",
+      "sha256": "f73d388f83ccd765f41c526a7e6a332f928cbba0f6c0b2b8ca73e341fbd3b76a"
+    },
+    {
+      "bytes": 8712,
+      "label": "runtime_kivi_models/quant/matmul-Copy1.py",
+      "path": "kivi_models/quant/matmul-Copy1.py",
+      "sha256": "68fcbf45a8e84e1ccecc0cdbd66a9dbc90619a20fb49f03e4bc5e57e04eb89a3"
+    },
+    {
+      "bytes": 8402,
+      "label": "runtime_kivi_models/quant/matmul-Copy2.py",
+      "path": "kivi_models/quant/matmul-Copy2.py",
+      "sha256": "7baf95db29feaa0766894cbe334c283de7bdb84ad2875e79b771ef234898bdbe"
+    },
+    {
+      "bytes": 8712,
+      "label": "runtime_kivi_models/quant/matmul.py",
+      "path": "kivi_models/quant/matmul.py",
+      "sha256": "d3f67cc619c2cac089f19722d011fff175f1742b3f4cbb2b9d3e858257914485"
+    },
+    {
+      "bytes": 8705,
+      "label": "runtime_kivi_models/quant/new_pack-Copy1.py",
+      "path": "kivi_models/quant/new_pack-Copy1.py",
+      "sha256": "2efc830501569795934cad37bc51e0093994392291c575dff463a0a0939fe908"
+    },
+    {
+      "bytes": 9013,
+      "label": "runtime_kivi_models/quant/new_pack-Copy3.py",
+      "path": "kivi_models/quant/new_pack-Copy3.py",
+      "sha256": "5509a57deaba6dd26b669befb98a38a934079695da374804d5e9ca299113d831"
+    },
+    {
+      "bytes": 6094,
+      "label": "runtime_kivi_models/quant/new_pack.py",
+      "path": "kivi_models/quant/new_pack.py",
+      "sha256": "4c06fe88519b12a8ab99373bece07dde9fc6216f4aa345bf29cb286ebd845921"
+    },
+    {
+      "bytes": 5323,
+      "label": "runtime_kivi_models/quant/qmodule.py",
+      "path": "kivi_models/quant/qmodule.py",
+      "sha256": "b75ea47fdcf08f600d7527a094321fcdb9efaa9241566fd4ca1b748639746181"
+    },
+    {
+      "bytes": 1315,
+      "label": "runtime_kivi_models/quant/setup.py",
+      "path": "kivi_models/quant/setup.py",
+      "sha256": "0d5d33cc1554589068939694ff026e2d18a27a0defc31314f8f7520227d4826c"
+    },
+    {
+      "bytes": 10170,
+      "label": "runtime_kivi_models/quant/test.py",
+      "path": "kivi_models/quant/test.py",
+      "sha256": "a8e2c1b1ff91506cb1f9634236f6e0bc43591614f555906d16eac2b6850dc9db"
+    },
+    {
+      "bytes": 9889,
+      "label": "runtime_kivi_models/quant/timeit_v2.py",
+      "path": "kivi_models/quant/timeit_v2.py",
+      "sha256": "ba3820aa0b0bdc8940e92f305a4a84bdefd40b0250f77c80db800e22848af232"
+    },
+    {
+      "bytes": 1570,
+      "label": "snapshot_.gitattributes",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/.gitattributes",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/52373fe24473b1aa44333d318f578ae6bf04b49b",
+      "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930"
+    },
+    {
+      "bytes": 44060,
+      "label": "snapshot_README.md",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/README.md",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/3199323841b459ae378e30eb64969488f1e83a6e",
+      "sha256": "6a2a526894faa8c05756d0d51aa1b7224feaff0548e5270ac9b986b88c113acb"
+    },
+    {
+      "bytes": 4614,
+      "label": "snapshot_chat_template.jinja",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/chat_template.jinja",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/33089ace1be88f22a10fe861ad49718d5d886090",
+      "sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65"
+    },
+    {
+      "bytes": 896,
+      "label": "snapshot_config.json",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/config.json",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/d6de0368686348c266f987990a410e60f4738724",
+      "sha256": "ad98082c6bc4ea7078915219241814762be259de16d6ca5f170ba02820b3928b"
+    },
+    {
+      "bytes": 239,
+      "label": "snapshot_generation_config.json",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/generation_config.json",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/d3af262e14cd9f678b04201e6a04ca36ba4ebb48",
+      "sha256": "6d4f979915331212d7672c68b22a4ddad9e21ed8126cf2bd1ea6b2b88f595c1c"
+    },
+    {
+      "bytes": 4976698672,
+      "label": "snapshot_model-00001-of-00004.safetensors",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/model-00001-of-00004.safetensors",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+      "sha256": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668"
+    },
+    {
+      "bytes": 4999802720,
+      "label": "snapshot_model-00002-of-00004.safetensors",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/model-00002-of-00004.safetensors",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+      "sha256": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15"
+    },
+    {
+      "bytes": 4915916176,
+      "label": "snapshot_model-00003-of-00004.safetensors",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/model-00003-of-00004.safetensors",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+      "sha256": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa"
+    },
+    {
+      "bytes": 1168138808,
+      "label": "snapshot_model-00004-of-00004.safetensors",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/model-00004-of-00004.safetensors",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b",
+      "sha256": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b"
+    },
+    {
+      "bytes": 23950,
+      "label": "snapshot_model.safetensors.index.json",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/model.safetensors.index.json",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/0fd8120f1c6acddc268ebc2583058efaf699a771",
+      "sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b"
+    },
+    {
+      "bytes": 454,
+      "label": "snapshot_special_tokens_map.json",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/special_tokens_map.json",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/3c1d04911c269b925af977a3151c9704e990e4d0",
+      "sha256": "94e708c3f5e64acf85bbe5ad01467a1248faadb73e83b41793087ecced586e8f"
+    },
+    {
+      "bytes": 17209920,
+      "label": "snapshot_tokenizer.json",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/tokenizer.json",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+      "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
+    },
+    {
+      "bytes": 55492,
+      "label": "snapshot_tokenizer_config.json",
+      "path": "models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5/tokenizer_config.json",
+      "resolved_path": "models--unsloth--Llama-3.1-8B-Instruct/blobs/c363e4a8f27281356aed0aa5a0c397d41993d98f",
+      "sha256": "671ecdff1a4241f7d3e0ad21d347ada7d90f673810906727c124972e3ce03465"
+    },
+    {
+      "label": "4b_mlp_28",
+      "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/llama_kivi/calibration/surrogates/mlp_layer_28.pt",
+      "sha256": "e0912b366a36342f6799696026b5a5daa86677538b225dc6aa6b009bf45c2ee2"
+    },
+    {
+      "label": "4b_mlp_29",
+      "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/llama_kivi/calibration/surrogates/mlp_layer_29.pt",
+      "sha256": "8893039faabc71432288070bd6462b263e3f75c5c950661a60b2f5656297adc4"
+    },
+    {
+      "label": "4b_mlp_30",
+      "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/llama_kivi/calibration/surrogates/mlp_layer_30.pt",
+      "sha256": "dc5833216eebe386d04d66a772237aa5772173dec26aea1dcdf9f5f46b9c19e6"
+    },
+    {
+      "label": "4b_mlp_31",
+      "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/llama_kivi/calibration/surrogates/mlp_layer_31.pt",
+      "sha256": "522ffcb16ce6686beddd4cc2b34da0c0b47c1d13ac04b2756900e15df6993030"
+    },
+    {
+      "label": "4b_lsq_28",
+      "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/llama_kivi/calibration/surrogates/lsq_layer_28.pt",
+      "sha256": "6210ecb507a9901da6232c3b14a0ba09eb1fed86296f853ca09295e67e088dac"
+    },
+    {
+      "label": "4b_lsq_29",
+      "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/llama_kivi/calibration/surrogates/lsq_layer_29.pt",
+      "sha256": "9429b6e376180d54675223e2660b0d2cdf21332a1f2e7432ace5e29b37582472"
+    },
+    {
+      "label": "4b_lsq_30",
+      "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/llama_kivi/calibration/surrogates/lsq_layer_30.pt",
+      "sha256": "aafd0d138dbba614da6f04073d3559fa8ee1dbd392dc1f3fc3cc195caa73bdf6"
+    },
+    {
+      "label": "4b_lsq_31",
+      "path": "reviewer_results/11_backward_consistency_4bit_o_v1/paper/llama_kivi/calibration/surrogates/lsq_layer_31.pt",
+      "sha256": "df5314372cc644e5ba1b1338f696df0703d6646b2d56a6346792ddac3ff376ec"
+    },
+    {
+      "label": "2b_mlp_28",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/surrogates/mlp_layer_28.pt",
+      "sha256": "b10993a5805199f4933d75ea993456b5f14e8e0b22f3cc590bfac1cd2d38de48"
+    },
+    {
+      "label": "2b_mlp_29",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/surrogates/mlp_layer_29.pt",
+      "sha256": "f6c38010d6784be148db5f26069c0b5271affd11fe01ce27ae3cc1ca768cd5a5"
+    },
+    {
+      "label": "2b_mlp_30",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/surrogates/mlp_layer_30.pt",
+      "sha256": "8e5feb96d4e3232f43c1fcbd33e774861f55e0b19fab9b1c7470e5fa87ab4047"
+    },
+    {
+      "label": "2b_mlp_31",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/surrogates/mlp_layer_31.pt",
+      "sha256": "58565f851eec0222a3b1c12ffd2daf236b8f0f738cd41f8973d4dc9dc4ccb6c8"
+    },
+    {
+      "label": "2b_lsq_28",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/surrogates/lsq_layer_28.pt",
+      "sha256": "2e5291fe66eb5e15d486fab41a9e15056e5bc09a8d4089f4bdd3a6ee5ab1cd31"
+    },
+    {
+      "label": "2b_lsq_29",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/surrogates/lsq_layer_29.pt",
+      "sha256": "ded2ffae58c02947d00c6d3f41d2ce54cd7cf6e66282359f985fce2b530612de"
+    },
+    {
+      "label": "2b_lsq_30",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/surrogates/lsq_layer_30.pt",
+      "sha256": "d3efc21a10630845012d5e44ba647ca51de57adcb2b26acd6598ae06dcf1a433"
+    },
+    {
+      "label": "2b_lsq_31",
+      "path": "reviewer_results/25_backward_consistency_2bit_kvo_w0_only_v10/paper/llama_kivi/calibration/surrogates/lsq_layer_31.pt",
+      "sha256": "98b73b600fa0195d4ced9d4e3b42a727debe93887e4d0fdf6ce1108f8e3e8886"
+    }
+  ],
+  "records_sha256": "1a42703d98c4a1dbf12c7357832c1a186fd366579427d4b91f73a95e43930371",
+  "version": 1
+}

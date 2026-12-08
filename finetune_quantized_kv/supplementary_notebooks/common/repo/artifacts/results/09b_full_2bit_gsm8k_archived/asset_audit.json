@@ -1,0 +1,2087 @@
+{
+  "scope": "full 250-train / 1319-test repeated 2-bit GSM8K generation; best-validation surrogates",
+  "config": {
+    "profile": "paper",
+    "reportable_as_full_repeated_evaluation": true,
+    "bits": 2,
+    "group_size": 64,
+    "residual_length": 64,
+    "n_layers": 16,
+    "calibration_examples": 50,
+    "calibration_max_new_tokens": 300,
+    "calibration_epochs": 100,
+    "calibration_batch_size": 8,
+    "train_examples": 250,
+    "eval_examples": 1319,
+    "recovery_global_batch_size": 8,
+    "generation_max_new_tokens": 300,
+    "recovery_learning_rate": 1e-05,
+    "calibration_learning_rate": 0.0001,
+    "seeds": [
+      11,
+      17,
+      23,
+      31,
+      43,
+      59,
+      71,
+      83,
+      97,
+      109
+    ],
+    "bootstrap_draws": 10000
+  },
+  "methods": [
+    "matched_bypass",
+    "ste",
+    "lsq",
+    "mlp"
+  ],
+  "method_fingerprint": {
+    "protocol_revision": 4,
+    "notebook_source_sha256": "02abdccbf31fcc2d5fa7b5cda7628cb76d47dc5ed519c1954ee84b779ddf048d",
+    "kivi_source_sha256": "40b7e89a73a6b8b2d86c8c3be05a927730e02d25924d7b30131e5ef65bf46b2b",
+    "lsq_definition_sha256": "0310ea1e64f1d8a31ec6dc47e5e7c601b58a2a1d252b62a8dc4952971d8e16b3",
+    "kivi_runtime_sha256": "137d7bc428ca45df1606ef87cb7d4ecde89efa007c12e3cf2152766d2f75258e",
+    "runtime_local_gsm8k_arrow_sha256": "90290714870b3881928188b750d7a8274f73e25cbbf9c6522d46c8528314c8f7"
+  },
+  "snapshot_fingerprint": {
+    "files": [
+      {
+        "path": "model-00001-of-00004.safetensors",
+        "bytes": 4976698672,
+        "sha256": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668"
+      },
+      {
+        "path": "model-00002-of-00004.safetensors",
+        "bytes": 4999802720,
+        "sha256": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15"
+      },
+      {
+        "path": "model-00003-of-00004.safetensors",
+        "bytes": 4915916176,
+        "sha256": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa"
+      },
+      {
+        "path": "model-00004-of-00004.safetensors",
+        "bytes": 1168138808,
+        "sha256": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b"
+      }
+    ],
+    "sha256": "c23638b7b861bf4c27a0904e4b757fb7a089f928ad8cae56136be303a273cb4a"
+  },
+  "gsm8k_arrow_fingerprint": {
+    "files": [
+      {
+        "path": "gsm8k/main/0.0.0/cc7b047b6e5bb11b4f1af84efc572db110a51b3c/gsm8k-test.arrow",
+        "bytes": 714584,
+        "sha256": "45965b000311d1550e5619b60b5bf31cf76edebfd8b8eddc62a876fbf8c9be95"
+      },
+      {
+        "path": "gsm8k/main/0.0.0/cc7b047b6e5bb11b4f1af84efc572db110a51b3c/gsm8k-train.arrow",
+        "bytes": 3965528,
+        "sha256": "6146bca074f4c6c5e07de7e96cc968adab3833dbdafeda21830f27558eea3d9b"
+      }
+    ],
+    "sha256": "90290714870b3881928188b750d7a8274f73e25cbbf9c6522d46c8528314c8f7"
+  },
+  "kivi_runtime_fingerprint": {
+    "files": [
+      {
+        "path": "kivi_gemv-0.0.0-py3.12-linux-x86_64.egg",
+        "bytes": 2746415,
+        "sha256": "acba0a584d89653fd734756d26115e91d95b5351633a12c0f72feb2050744095"
+      },
+      {
+        "path": "quant-0.1.0-py3.12-linux-x86_64.egg",
+        "bytes": 2703833,
+        "sha256": "1e0b12fce0559eaf19def8a3febd2f34156f996f0811d7ac71ba0d33d87e6634"
+      }
+    ],
+    "sha256": "137d7bc428ca45df1606ef87cb7d4ecde89efa007c12e3cf2152766d2f75258e"
+  },
+  "kivi_source_fingerprint": {
+    "files": [
+      {
+        "path": "kivi_models/llama3_kivi_collect_data.py",
+        "bytes": 43626,
+        "sha256": "c60b4a4f2860339c65f97667e1b0c2380dbfb5eb2019e5601d2f1bfe06c91d65"
+      },
+      {
+        "path": "kivi_models/quant/.venv/bin/activate_this.py",
+        "bytes": 2388,
+        "sha256": "9e4910501fb9d7c9cf2c6e20b019b17170fb855cf6d11637c334ba2592fbd81b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/_distutils_hack/__init__.py",
+        "bytes": 6755,
+        "sha256": "df81e6bcba34ee3e3952f776551fb669143b9490fdd6c4caeb32609f97e985b4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/_distutils_hack/override.py",
+        "bytes": 44,
+        "sha256": "12efecf8d17a5486780aa774b5b6c0e70b56932d8864f35df1eb7a18bb759b3a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/_virtualenv.py",
+        "bytes": 4342,
+        "sha256": "6cf30c56faf2a55228914dbbd17f8088ed371ebb08f5e7fa6fd931f913fcaf1d"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/pkg_resources/__init__.py",
+        "bytes": 126219,
+        "sha256": "bb1ad698a177971b06e2aea88c796ee2d07c8fc2b0f63ab1fd234cc8328fe6ae"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/pkg_resources/tests/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/pkg_resources/tests/data/my-test-package-source/setup.py",
+        "bytes": 105,
+        "sha256": "d55a1b84065b31beccf667e16ff344f0fc03b2fba4a162ecf5a5004b4a5885ef"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/pkg_resources/tests/test_find_distributions.py",
+        "bytes": 1972,
+        "sha256": "53dd5ca2fe4bd423802162cdab75f2e29954eff327384d56b5732eea2576c1a3"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/pkg_resources/tests/test_integration_zope_interface.py",
+        "bytes": 1652,
+        "sha256": "9f35682b9e7b29940dd15dc3210d6c55e6823a0b782a997e08e0c05ac3bba667"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/pkg_resources/tests/test_markers.py",
+        "bytes": 241,
+        "sha256": "d28aca83b50c0dfedf9ee350bd130e73e105f4400ffc94d09e4e26b4681b5b9d"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/pkg_resources/tests/test_pkg_resources.py",
+        "bytes": 17111,
+        "sha256": "e4cb786c94212c22fc8fc702e3a52fdf6369d977354d3c4b19ac087c44f9e459"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/pkg_resources/tests/test_resources.py",
+        "bytes": 31252,
+        "sha256": "2b42ea300506a5143da546fd2b4bf223b19eb2fb6542f4c7d3be26f84d95425a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/pkg_resources/tests/test_working_set.py",
+        "bytes": 8602,
+        "sha256": "951b46256222c52c123126e31e047178911088b3115dccf7c7324bdaa2fb7976"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/__init__.py",
+        "bytes": 9004,
+        "sha256": "eddb9a7016889b1ceb51ad0e821233f25560689d5f230efeb8bdafd7abd8fd21"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_core_metadata.py",
+        "bytes": 11978,
+        "sha256": "4fb4e3a7e592a0df3cd5a75ebf7475c335c23e79031ea6c2d8c83294dd728d2f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_discovery.py",
+        "bytes": 836,
+        "sha256": "1f112981843ccd468b38e4a9f09200e32d8c76f9fdcac571b293d3fa9a5fccce"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/__init__.py",
+        "bytes": 359,
+        "sha256": "c4662e856c0b1b4ec9d10e3d0559c48cfcbac320dc77abde24c0c95fb9639723"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/_log.py",
+        "bytes": 42,
+        "sha256": "8be94d4d37174bc4e65884c9e833831afb56e73e6d31ab6d250efa87cad9c505"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/_macos_compat.py",
+        "bytes": 239,
+        "sha256": "273506845e04e722084c76d468fa1b6445a318776badc355eb7cfce92e118c17"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/_modified.py",
+        "bytes": 3211,
+        "sha256": "445d67d427b1c83615de5bc66de5d2d2cf9708955ba0338851b03cc0442a6136"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/_msvccompiler.py",
+        "bytes": 335,
+        "sha256": "f4f49f487c6f2671e740be92ab3e17733ee2681213eb6a7a061790cc6b12970a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/archive_util.py",
+        "bytes": 8884,
+        "sha256": "430db3f8fb7e355f2535442bce3b375c31960961cc3e7a872f2b7c4e20f65c40"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/ccompiler.py",
+        "bytes": 524,
+        "sha256": "14a563ab3189edcf85b68b8d8e12e268c3e6e4b28c6471c0aee5dff0b536d7a7"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/cmd.py",
+        "bytes": 22186,
+        "sha256": "857b5a45a1fb4019df34e22a12f0ade3b8b06730fd315bc176185d41cb47b313"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/__init__.py",
+        "bytes": 386,
+        "sha256": "19f140cdb06a935ab1487e0175a2a2a0a4b88514670f8e01026c0437ce42e2ef"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/_framework_compat.py",
+        "bytes": 1609,
+        "sha256": "d2265d4896331915820afcd10ca13e474fbfc9a018bc531dd729576f67985ee8"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/bdist.py",
+        "bytes": 5854,
+        "sha256": "8d6b64eb547b7d635450dc49574b614d9cd4e67f342f7032d7069288ff6488b0"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/bdist_dumb.py",
+        "bytes": 4631,
+        "sha256": "1f1d6302aa19371608cb83794cbcd4a7a2797e2f0bb35f29cbb5252cd1613b61"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/bdist_rpm.py",
+        "bytes": 21785,
+        "sha256": "9f17175efe5aec1fb59ed5aee036c6982b444b810120dac968141c44d0180892"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/build.py",
+        "bytes": 5923,
+        "sha256": "4a91e56a07f488d68a572221c437e13c567c5f5f8b0163824000b2fb2b762b4c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/build_clib.py",
+        "bytes": 7777,
+        "sha256": "68ca997147c26ce02eff1afe03d896f90f58647ce90c62d14decce80c4099924"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/build_ext.py",
+        "bytes": 32710,
+        "sha256": "cebaecbbd1d79f357a6d761b26e6422b84b05593232a7978a46d68ddb35cc6d7"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/build_py.py",
+        "bytes": 16696,
+        "sha256": "55fabe20d7a6a0c6e0e9fd34dc14f2fd47e9f1b8ce661985221a4a31c7d72e0b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/build_scripts.py",
+        "bytes": 5135,
+        "sha256": "7a630438e36434b3c2f803232b2e39524b14958d70934e9eb0e193869c227483"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/check.py",
+        "bytes": 4946,
+        "sha256": "ca835ed8c3d8e0971333baf0a0841d7d9ef9ab9462d39f08d9ca22f86abd0a33"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/clean.py",
+        "bytes": 2644,
+        "sha256": "75001a70e69bc015d4f49a19fb5185bacab778596d0da7972454989dca866ef1"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/config.py",
+        "bytes": 12724,
+        "sha256": "aabadfcfa34440e4666ea898d9796f08359886c6cbcb165726c51129f60dfe4c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/install.py",
+        "bytes": 30072,
+        "sha256": "f897a707e9ae6b885cd9123ff96f05f4f9cffc9f8e6853bb1343c918ac4ba35a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/install_data.py",
+        "bytes": 2875,
+        "sha256": "1b306551658ab9b4d82653fe2f46ae52b8aaf5c2fee5128e728c874edb4a8f44"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/install_egg_info.py",
+        "bytes": 2868,
+        "sha256": "7df88ba14d62bd027cab6fd62fb6728196d470eb207452ca2fba2d1082565a42"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/install_headers.py",
+        "bytes": 1272,
+        "sha256": "e5c88a0a3f1cdd72ac60d29d91d32f9f2a5a50229ca1608379e6628f77c3f99e"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/install_lib.py",
+        "bytes": 8588,
+        "sha256": "dacf7e9b9f9bd6a2a6e75176f250792f7f59eafbff187325bfd74d052ba9a24d"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/install_scripts.py",
+        "bytes": 2002,
+        "sha256": "334a4f7626aa07b4c69aa4ccba3a4619e88bd08abf0937868cc16dae60e6c333"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/command/sdist.py",
+        "bytes": 19151,
+        "sha256": "711205e87b75849e9ac8e38557270c14150dc63a3de1efeb1583f1e078bc0217"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compat/__init__.py",
+        "bytes": 522,
+        "sha256": "276d1a5c68c9f3a460e35c452c85a57160a067d79d31d27dbef74d110f3bbcf4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compat/numpy.py",
+        "bytes": 167,
+        "sha256": "505827799c3dc3dee0e1cfb21a80083b22f150e590f9f3d122185f32ceff3ae7"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compat/py39.py",
+        "bytes": 1964,
+        "sha256": "84eb03ea5c192ea66832769c349dcfea7500f8b250844a55b584f3547d28f7a3"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compilers/C/base.py",
+        "bytes": 54876,
+        "sha256": "5d1d6b0424ad0aabaa9bb40e6170f8d7e2dfbec15c3e91b1af0c5e5f32729ffc"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compilers/C/cygwin.py",
+        "bytes": 11844,
+        "sha256": "0d49704126f9e5a8fb39d72671d76b98299512311ac48889e611d43b71813cdb"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compilers/C/errors.py",
+        "bytes": 573,
+        "sha256": "b0a395cc96a331498d75fcb0a3d50cfd0406b0a15c7250e1b48e5394289730b7"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compilers/C/msvc.py",
+        "bytes": 21404,
+        "sha256": "7a5cc6f2ff63379432b4b3302c2754752b99dde67747df1552f9e6f58d8f0420"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compilers/C/tests/test_base.py",
+        "bytes": 2706,
+        "sha256": "add847739e9b857b66e4d9cdf41487c2be9cebd52accc22d650ce5c3602c74c7"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compilers/C/tests/test_cygwin.py",
+        "bytes": 2701,
+        "sha256": "5205765605178f756e95c6c373450159f132243c78dad812c12e0bcc78b1de66"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compilers/C/tests/test_mingw.py",
+        "bytes": 1900,
+        "sha256": "8429b0cb2c084a9468c8ec926c51c12f84e9ad6455d265160ca98e2cef170571"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compilers/C/tests/test_msvc.py",
+        "bytes": 4151,
+        "sha256": "0e51a3999d660523172209a5bbcd0129ced5f8424e66e62e730270161e5d9f6f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compilers/C/tests/test_unix.py",
+        "bytes": 14642,
+        "sha256": "03269d5b0d5f47e51e0e5d93bc86d807338954792913fa11450dc94c95aa6840"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compilers/C/unix.py",
+        "bytes": 16531,
+        "sha256": "607fb2f60fe98c1163689c8725090310143bab80f6d08dbe71624d760c3e621a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/compilers/C/zos.py",
+        "bytes": 6586,
+        "sha256": "be735e58b45991d224759f98c819cbf2275351f7023a7d2d2cc5b938127449c5"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/core.py",
+        "bytes": 9364,
+        "sha256": "1841ca6850b8f13de8fbf4a61f8f3ae06bcacb1d4881b542e884883d5971edae"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/cygwinccompiler.py",
+        "bytes": 594,
+        "sha256": "986fdc53c4956786a60ff56d179bc7e815cfd3e920846b033db0d25eb43deb77"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/debug.py",
+        "bytes": 139,
+        "sha256": "37a32b4c0a8aea5f52564ead5b0791d74f0f33c3a5eea3657f257e9c770b86c6"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/dep_util.py",
+        "bytes": 349,
+        "sha256": "c4def9a7a6691e13221c473eae92f65e29494329c79c336269f1ed79a678b635"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/dir_util.py",
+        "bytes": 7236,
+        "sha256": "0d73d495f5551ac83d07e26083802dfe3f53eef33ad0e8303579101ea4e8efe2"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/dist.py",
+        "bytes": 55794,
+        "sha256": "816e7df1413458c9335d0437d4dafef0becc3f0d2820ecf9392491cd8665c2b3"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/errors.py",
+        "bytes": 3092,
+        "sha256": "3cf136a03461e72f50d5b78a2bdae176f0da0b34218b81c25ece0a72a7ea8196"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/extension.py",
+        "bytes": 11155,
+        "sha256": "168caee2050b70faa6d7f53dceb6181f1364e0daa0957bf5adbb0e93f42b49db"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/fancy_getopt.py",
+        "bytes": 17895,
+        "sha256": "3e374ef9b5825b48a657f50df8c184c3d47618fd8e884f291e32138264c06374"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/file_util.py",
+        "bytes": 7978,
+        "sha256": "60540bfe90f784bb8447d208fc7ebe8430bf608184a2891d778c1e74bba24d6d"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/filelist.py",
+        "bytes": 15337,
+        "sha256": "30179244998f70a983bfca28660494e018903d9d0a870bfc97f8e10f9d17c9c2"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/log.py",
+        "bytes": 1200,
+        "sha256": "57206ce63ef3e3e2ba5d310405385473d1f2329a0f2c6b50a4446a6f3e72970c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/spawn.py",
+        "bytes": 4086,
+        "sha256": "cec78287db0489fca9d08e5583bd7d24d2004a544e2767a15ea4271e5a6df3d4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/sysconfig.py",
+        "bytes": 19728,
+        "sha256": "29e23c3876ccb84cc727c4347017b3f4a667cbc891cba67a634024333d6396c5"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/__init__.py",
+        "bytes": 1485,
+        "sha256": "8fe2283d912d42fdc438fbaa353c1a96be862f2463cc20be38e68dbd9ce61ec2"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/compat/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/compat/py39.py",
+        "bytes": 1026,
+        "sha256": "b741814ccfb7d235fef7309f93094d045b73cda6de9b1eb4eb9989d1df7f551c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/support.py",
+        "bytes": 4099,
+        "sha256": "b63b18b32c6fa532b836b902b1e876ba3bc320657431ffdbe522397cfd93d323"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_archive_util.py",
+        "bytes": 11787,
+        "sha256": "8e8ce2992c0f045f89a097cdfef0da895199a7ae8135c5991a1df81655b9ec34"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_bdist.py",
+        "bytes": 1396,
+        "sha256": "c4d1f152c2e51ec6504709332dbfe2483db8b3ef4c93e357d9f7c15b03b23f27"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_bdist_dumb.py",
+        "bytes": 2247,
+        "sha256": "405d393073613ce759ca1f3c5e9c3c2ac3bae2cee9445925f0a2fe4685785cad"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_bdist_rpm.py",
+        "bytes": 3932,
+        "sha256": "1dd9bea705a0c9aa067466c470665af1c461194e39cbc8072bcba639a9d38e29"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_build.py",
+        "bytes": 1742,
+        "sha256": "2496395e9399728db9658d29b2dc65fa223c987b163f4ba37f9a3c68eb6e6586"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_build_clib.py",
+        "bytes": 4331,
+        "sha256": "328d5915be02d555c160e1af9da965c0ded80a74edaf6e1a90b0cef198b80ac6"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_build_ext.py",
+        "bytes": 22545,
+        "sha256": "4053bda98561596749bb5ec75dce31f513272d99619349401e2f47569a5bb97e"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_build_py.py",
+        "bytes": 6882,
+        "sha256": "36c7e646ba2338705734ca9647f9a9e60e0f2d3823843ee264551f7c664521dc"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_build_scripts.py",
+        "bytes": 2880,
+        "sha256": "703f85472fa85f9e6c5d15f9133e7140269e1eb59a8f229ce17bb0bf67dee3cc"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_check.py",
+        "bytes": 6226,
+        "sha256": "847495d3ba9fed8a12c46b136dbb1443db6cb19cf945135d6eb635b364b06852"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_clean.py",
+        "bytes": 1240,
+        "sha256": "84f1fa8df22918552bbd66c5d6dc6488d55235a031b76c2ae578d5e3df733b81"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_cmd.py",
+        "bytes": 3254,
+        "sha256": "6e0441efd9a2b6838a4753a2c991e70a882f1b1b77a56931793a880b4e254164"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_config_cmd.py",
+        "bytes": 2664,
+        "sha256": "66ce965f421fc43be6b82d7d5f3b953676029d3afd63e865ef74c09834813786"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_core.py",
+        "bytes": 3829,
+        "sha256": "2fb5ca540c5af8c1a8019780368a67b8af5f44a9de621912429830f1742f705f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_dir_util.py",
+        "bytes": 4500,
+        "sha256": "13ce250be938ae2554c1447259a43426ac76ba2dbe8a8fb446e25adcceea909b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_dist.py",
+        "bytes": 18793,
+        "sha256": "6bac257397d025de6a43a1ce9ddcdcba93618d3c6f8fafbf24bb69b98bda3f53"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_extension.py",
+        "bytes": 3670,
+        "sha256": "f987a32e0642bb2705ace05deb8a551f426fc0c73d3708731ef431bef8d71ea9"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_file_util.py",
+        "bytes": 3522,
+        "sha256": "962be39e5dc592295096b076ac574542af67be3115647ca73726b46dfceffdbe"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_filelist.py",
+        "bytes": 10766,
+        "sha256": "ac9c24a8251f9060e05a50f6d93a33b13f3271bba930707c0d7a93873c13d53e"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_install.py",
+        "bytes": 8618,
+        "sha256": "4df081d32921231c9d202d90e12b93019cd21efb5e30782b04bf708684a02bd4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_install_data.py",
+        "bytes": 2464,
+        "sha256": "bcaab72bdee4d210409ce837f279b011d7fb7040d5afdad357209e2689606f80"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_install_headers.py",
+        "bytes": 936,
+        "sha256": "3d5018a68fed625f7cd107fae033ce9a64afc9e7c81dd534e9fed5b09799ca41"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_install_lib.py",
+        "bytes": 3612,
+        "sha256": "aab8ba465fa668d4d0acd0d5f036de5cd974863b1f4482a2238adf64bae65812"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_install_scripts.py",
+        "bytes": 1600,
+        "sha256": "284defd1c0e4156fbdd083880fe3a665918cda6872f99904bae5bb5174b6487c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_log.py",
+        "bytes": 323,
+        "sha256": "8ac16d3ae7e5a02c84759690395edc554af8e86c2d755323e37986041e571fb9"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_modified.py",
+        "bytes": 4221,
+        "sha256": "875fbe6ce5a6b49a356e9555eae4617674bd6ebef508188d0ccd4c0f0486a6e8"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_sdist.py",
+        "bytes": 15062,
+        "sha256": "71fcd4865080e35f3ed6f1fdb5adc806cdba73f8d405b909a0538ae469c0c8d9"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_spawn.py",
+        "bytes": 4803,
+        "sha256": "792f30f43edb4f1c852d2c916a12567ae87c29cd45f11596898fdd486e41e417"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_sysconfig.py",
+        "bytes": 11986,
+        "sha256": "97133c2ec522d53a268c35781e860af2ee6752806478d2fad14abc3d8d437305"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_text_file.py",
+        "bytes": 3460,
+        "sha256": "59059207901f7410d968c03c045822a493e7b096ffd9228c7cbf747d291156dc"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_util.py",
+        "bytes": 7988,
+        "sha256": "1fdce5678cf8561e137e33580c1b313fbc20b902e9c427c963239c9b5c995377"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_version.py",
+        "bytes": 2750,
+        "sha256": "6a17e0fe63fcc11cb5b20c18fbf3f1e61ae381febfba94c8a670a0a51e325919"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/test_versionpredicate.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/tests/unix_compat.py",
+        "bytes": 386,
+        "sha256": "cfea29e82da255d5f56aae4120147b72a3b18a3284f7b6a537026a1cd74ba682"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/text_file.py",
+        "bytes": 12101,
+        "sha256": "cf876438906bf41a362c6d1336a9bcb03eb72c411a29248fd09d1b581ac51b77"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/unixccompiler.py",
+        "bytes": 212,
+        "sha256": "d5b5c9587e1f8aefc0d967eb887cdff3cc639654135e79e352465d44ab3d7165"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/util.py",
+        "bytes": 18094,
+        "sha256": "3637e7aa4eb4ccc7648808d19c6713597dede3dfa86c76a93a56cdbf2225d362"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/version.py",
+        "bytes": 12619,
+        "sha256": "bc8993e7e1025e4436d6828bd17605893a8ae8dc8cd3d729cc136803fdf80905"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/versionpredicate.py",
+        "bytes": 5205,
+        "sha256": "a81590eb04e3d76383cada13988c9d79f218da36f8b98d6c75b81bb8b9fe2093"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_distutils/zosccompiler.py",
+        "bytes": 58,
+        "sha256": "b2f7625d9da475cc0aac929f8548626f4df2f20cfb68664aba45c7dc8ed89017"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_entry_points.py",
+        "bytes": 2468,
+        "sha256": "d744e36f37c676a5861f4ea542e3cf1830dc8be3a75e8233adfa4859b6b9019c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_imp.py",
+        "bytes": 2435,
+        "sha256": "618d448d910dfb4cd8722d5cc4ed7407f69d0043abee2f1e2bc26809cf487ab7"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_importlib.py",
+        "bytes": 223,
+        "sha256": "68a22370ad07297373d83f974ebc5a8b11a7fe3b9390e3709aeddd72178c385d"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_itertools.py",
+        "bytes": 657,
+        "sha256": "8d645fb08ae90bb9b2a28cf78435118fd1adbe9b3065e2978361da926121363a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_normalization.py",
+        "bytes": 5747,
+        "sha256": "f92c5d862b16dd6d492b3a8a6317775de1f2463223dc9f4455192ddda2fc9ca6"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_path.py",
+        "bytes": 2976,
+        "sha256": "d81bf5abdfc7adde288b32b0707de9bffd3961547a99ea2f404e99b720f8e722"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_reqs.py",
+        "bytes": 1380,
+        "sha256": "4515fea98b33fdfcba2bae97721087708b332b76d202d53a68ed6cdd968b575e"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_scripts.py",
+        "bytes": 11247,
+        "sha256": "e53ac858354eb8eddc45c7f371901404a3d11fb2b8b2f4117502d928a883d5b4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_shutil.py",
+        "bytes": 1578,
+        "sha256": "21043581c3d7e17ff03e29581891b10a1c8c0aa1b8dd539e8e84194c8ac24d8f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_static.py",
+        "bytes": 4855,
+        "sha256": "19347bf60112175fc968ae2dacb9290eb12e09e12d3e5c105b4311bfb54d417e"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/autocommand/__init__.py",
+        "bytes": 1037,
+        "sha256": "ce4a39467be896f6fe5178c2c7fd80acf4c6056c142b9418e0b21020a611ec0b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/autocommand/autoasync.py",
+        "bytes": 5680,
+        "sha256": "00c772af1352e29a9625f3ffc6ea0e70898e1d60fea93ef1d3ac2628dd55a7e5"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/autocommand/autocommand.py",
+        "bytes": 2505,
+        "sha256": "866904990ef61ed2f9e609d44558c33a7b1f62519de652d76ef4f8286e3de90c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/autocommand/automain.py",
+        "bytes": 2076,
+        "sha256": "0366fc8bbe7833173f0e353d585afabea6035a5873d1c9fc9a2bbc77c12cc55f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/autocommand/autoparse.py",
+        "bytes": 11642,
+        "sha256": "5955a66493dc6f350a5cfe34ada430ff41c3f2a3c9d95f551b57851669a7171c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/autocommand/errors.py",
+        "bytes": 886,
+        "sha256": "eda6b7ae887d1deaddea720aa501cd584b25584f28abb1a21d8554b91a8e4670"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/backports/__init__.py",
+        "bytes": 81,
+        "sha256": "88e10cc2794e4567b374ef3edafc4120f491dfb0fb2468e5b99f1fe79bf3c65b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/backports/tarfile/__init__.py",
+        "bytes": 108491,
+        "sha256": "3f07f6a9421f0744a89493c229cc77bf3dd412efda89db38838b007f1cbde2a8"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/backports/tarfile/__main__.py",
+        "bytes": 59,
+        "sha256": "630da8193d5a7ebcf6781b24cdd3d82fc45e07fde5880a6684590dd846c399ce"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/backports/tarfile/compat/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/backports/tarfile/compat/py38.py",
+        "bytes": 568,
+        "sha256": "898932b7f82f5a32f31944c90fd4ee4df30c8ce93e7abb17666465bd060ddaa1"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/__init__.py",
+        "bytes": 33798,
+        "sha256": "b59341fb6de1f018b18bdb82ad0aa3f587f469e0bef89a2c772dc8651210781d"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/_adapters.py",
+        "bytes": 2317,
+        "sha256": "ac88564f006f600d5b57b8bee457d55f7f2a1170d35c5792e5c6f9c49b4fde4b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/_collections.py",
+        "bytes": 743,
+        "sha256": "089d0e4c21c88d6034648552e2fa0e440b27d91e11d9c40112d3ec6442690126"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/_compat.py",
+        "bytes": 1314,
+        "sha256": "ef740aacdf4a368699ce16d7e723c20996be15a00bc177bc4cf94347bd898015"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/_functools.py",
+        "bytes": 2895,
+        "sha256": "3ec636fb8aeb297e1155e442d681a9d65075a660bd78a37cf3f7fe6c3f6e3a80"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/_itertools.py",
+        "bytes": 2068,
+        "sha256": "72faffdaff0145bc5c225e71e6575fa9d1e3848f188bcb3cca4e741bf9e6ea34"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/_meta.py",
+        "bytes": 1801,
+        "sha256": "9f167b0bc19595c04500a5b254e9ff767ee8b7fb7005c6e6d4d9af8c87ad0472"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/_text.py",
+        "bytes": 2166,
+        "sha256": "1c2b0592c66924b7933f734493f9e0ac079755146d4ebb7287d78e001a113f80"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/compat/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/compat/py311.py",
+        "bytes": 608,
+        "sha256": "baa9be2beba88728f5d38d931f86bd12bfc8e68efaebb0efba5703fa00bf7d20"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/compat/py39.py",
+        "bytes": 1102,
+        "sha256": "70f90cbfafb48a52bed09c3f4e49f4c586ce28965ce1624a407a30d1cd93e38c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/importlib_metadata/diagnose.py",
+        "bytes": 379,
+        "sha256": "9e4491322a309669212d884a86f0a0f60966b7fd750a8c7e1262f311ba984daf"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/inflect/__init__.py",
+        "bytes": 103796,
+        "sha256": "271cb51c95d9899f3990778b021926bf3e84313745a817be76ebeddf847a20e7"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/inflect/compat/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/inflect/compat/py38.py",
+        "bytes": 160,
+        "sha256": "a0e6d57d59d65fdfcea673ae1099f59856c9c55870c91e5ea5b8933570c36aca"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/jaraco/collections/__init__.py",
+        "bytes": 26640,
+        "sha256": "3dcd7e4aa8d69bcd5a7753f4f86b6da64c0efcb5a59da63a814abc81c2a1dafd"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/jaraco/context.py",
+        "bytes": 9552,
+        "sha256": "444a0b2310e43b931f118a30b7f5a8ba9342468c414b9bfb617d8f6d6f2521cb"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/jaraco/functools/__init__.py",
+        "bytes": 16642,
+        "sha256": "844009692dae49946e17f258e02c421c8621efd669c5a3e9f4e887cabf44275c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/jaraco/text/__init__.py",
+        "bytes": 16250,
+        "sha256": "636614a9747fa2b5280da6384a43d17ba65985be4750707f021f5108db15ca1a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/jaraco/text/layouts.py",
+        "bytes": 643,
+        "sha256": "1d30bc6924cb67bb978a9c8e5daa51302d79f23b9e7232ba455c22b5f999f7fc"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/jaraco/text/show-newlines.py",
+        "bytes": 904,
+        "sha256": "58641aeb97bc97285bf762d438ba959fa29a0ada1e560570b3a5ad49198b93ac"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/jaraco/text/strip-prefix.py",
+        "bytes": 412,
+        "sha256": "35f55757c255368ea7a9cb980127cc57bff2e04a3cccc42a942386bc09d1215c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/jaraco/text/to-dvorak.py",
+        "bytes": 119,
+        "sha256": "d5235c6d2b2f212a575e0f8b9f26c81c763e45414e42bdfacdc1e4635a5616ac"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/jaraco/text/to-qwerty.py",
+        "bytes": 119,
+        "sha256": "b3850c4149cfc059ff741e6e642dbb06eac7390718a277417f322954be69133c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/more_itertools/__init__.py",
+        "bytes": 149,
+        "sha256": "76d01b1a34c39a7fe08625396177e1c83cb4a610255d576de649590397d46be4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/more_itertools/more.py",
+        "bytes": 148370,
+        "sha256": "d44e64cc59dc44a4c3c34718bf5c915cc80376e9ecb4b41dd504ad7272fa53dd"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/more_itertools/recipes.py",
+        "bytes": 28591,
+        "sha256": "59e76185f846560aface28bc7c86c62559914f0d1929188b2a76010c626fe276"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/__init__.py",
+        "bytes": 494,
+        "sha256": "764e136bfbe67552716070dc7f286f40dc3c5773e0481a2628d5ea83e0f62436"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/_elffile.py",
+        "bytes": 3306,
+        "sha256": "71f940400904db9b738589aafda0a2ef641f6d3fed9fcf75b4fcdfa5b7873b01"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/_manylinux.py",
+        "bytes": 9612,
+        "sha256": "be5e4e0a8cf8931f341f9af05ca7975a397d58d2121a6af86604e94cff6553d7"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/_musllinux.py",
+        "bytes": 2694,
+        "sha256": "a7d66a35888e22d19e7bc29c64578717f61c76157018774aeabfbc9608b1bc64"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/_parser.py",
+        "bytes": 10236,
+        "sha256": "b3f4ef4ef0cd2b436b336401dd529385d58533835cd0fe899e439b925dcc8e93"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/_structures.py",
+        "bytes": 1431,
+        "sha256": "ab77953666d62461bf4b40e2b7f4b7028f2a42acffe4f6135c500a0597b9cabe"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/_tokenizer.py",
+        "bytes": 5273,
+        "sha256": "27abf91fb273bdbfa0f35c69ff640008ac0eecbc47400ea292bc8c53bcd7c0df"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/licenses/__init__.py",
+        "bytes": 5715,
+        "sha256": "d71e4cd671188dc83011b2edd1d5f0cf6ba48ebd7c0e20b30b4b2b690a89f96c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/licenses/_spdx.py",
+        "bytes": 48398,
+        "sha256": "a009b5ced3c5c25b2608a7bb94002cbff38839f4b57160eef5b34191ebbeda7b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/markers.py",
+        "bytes": 10561,
+        "sha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/metadata.py",
+        "bytes": 34762,
+        "sha256": "60989b33b1987b8adef3ed1adce9579864be5c38131283b8b6506ddaadb90678"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/requirements.py",
+        "bytes": 2947,
+        "sha256": "818c9148075bac8c8a0d8ebaba02035108d132fc641f600b8a84e65f7b672faa"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/specifiers.py",
+        "bytes": 40074,
+        "sha256": "186d703cd31c2f47cc24eebcbc5e77c0a31dc277de84371a23eafd3694df8a50"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/tags.py",
+        "bytes": 21014,
+        "sha256": "085aab2730337365cd19ec5eac7fff4fe639230abb59bb185ec88b1112d6c58d"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/utils.py",
+        "bytes": 5050,
+        "sha256": "d05dc787d385b9182b8538066549792b6d85bf560fdad665d73ff680eea42620"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/packaging/version.py",
+        "bytes": 16676,
+        "sha256": "a257f2ba4fc33db7e5364278c0159eb57435edcef8c770c1e74d5d7a052fec36"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/platformdirs/__init__.py",
+        "bytes": 22225,
+        "sha256": "10c184f2a787451f42cc316bf242f7b40f217596678988d705565dd1419358ad"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/platformdirs/__main__.py",
+        "bytes": 1493,
+        "sha256": "1e7b14407a6205a893c70726c15c3e9c568f755359b5021d8b57960ed23e3332"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/platformdirs/android.py",
+        "bytes": 9016,
+        "sha256": "c595d8f49778e963acc53d94ebee47b0db4367e210ab170452b04b977858938a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/platformdirs/api.py",
+        "bytes": 8996,
+        "sha256": "40161d51a736782e76d5e93fcb9dee0f50dcabe9495fc22049155de089c2eae7"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/platformdirs/macos.py",
+        "bytes": 5580,
+        "sha256": "c1fb6c6ecbeaea767458e4574a20ab64d9111f3fd62ae92d9746ba982ecc1642"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/platformdirs/unix.py",
+        "bytes": 10643,
+        "sha256": "09c8bd5aab77e5d00cb20e874fd9d11874815b9a1b6f4a51dc01352499ec0978"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/platformdirs/version.py",
+        "bytes": 411,
+        "sha256": "afb17bead6518e040aceba71fc8d3f64c40e314f8f4bb7869c70fbcc42b7281d"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/platformdirs/windows.py",
+        "bytes": 10125,
+        "sha256": "205a62a21501c313ed0b39722b036dc725b8264f2169ae96f28e7d99fac35d5a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/tomli/__init__.py",
+        "bytes": 396,
+        "sha256": "26153057ae830758381efb7551009531d7c2bbe220015f055e6bc353da27c5de"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/tomli/_parser.py",
+        "bytes": 22633,
+        "sha256": "83df8435a00b4be07c768918a42bb35056a55a5a20ed3f922183232d9496aed3"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/tomli/_re.py",
+        "bytes": 2943,
+        "sha256": "75b8e0e428594f6dca6bdcfd0c73977ddb52a4fc147dd80c5e78fc34ea25cbec"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/tomli/_types.py",
+        "bytes": 254,
+        "sha256": "f864c6d9552a929c7032ace654ee05ef26ca75d21b027b801d77e65907138b74"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/__init__.py",
+        "bytes": 2071,
+        "sha256": "3a7878c37f1e94f0a3b65714dc963d93787bd0d8ecc5722401f966427f99d056"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_checkers.py",
+        "bytes": 31360,
+        "sha256": "251ae02a271d3847c8068344b5e81808422586969df9ad6ed449bb1828f45822"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_config.py",
+        "bytes": 2846,
+        "sha256": "9c8cfc4300dafa814edcbf4ef3feacaf396677df6949bcb6c0e33859bec5fc1d"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_decorators.py",
+        "bytes": 9033,
+        "sha256": "bfa76c21e5af3e113118b3ffc1717e4660d4ca365ffc0936f20ee0049fefd3ed"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_exceptions.py",
+        "bytes": 1121,
+        "sha256": "6483de895f8505de449b0d8469677616f96caf08b8a1cc13d9f54604802d1dc4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_functions.py",
+        "bytes": 10393,
+        "sha256": "89b81200a6b9a6d226d5e47d0111b4052a3300524f14d01266a84f57241eaa28"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_importhook.py",
+        "bytes": 6389,
+        "sha256": "ba08c20ef15c756314ed4ba0aa5246f7522954da44231b51afef7db3487593b3"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_memo.py",
+        "bytes": 1303,
+        "sha256": "d63b9057fbf19c3d8960a6d2ade6e242e8f8a0a1f3ea7ebbbfda5803e0822128"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_pytest_plugin.py",
+        "bytes": 4416,
+        "sha256": "f9f712aa4bf9e2b21f205f290dabd8e5840f923e0e5fc18cb7f94bec24120f82"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_suppression.py",
+        "bytes": 2266,
+        "sha256": "5507f3c5cc086eede27f47fb54190a33b86460e03bb4d170f5aee3301b26320e"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_transformer.py",
+        "bytes": 44937,
+        "sha256": "f476bbfd085dc285278bfea1bdd63e8596ee11eae0a301eb34bdafcc721a9056"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_union_transformer.py",
+        "bytes": 1354,
+        "sha256": "bffe36afbfba1ee457d92a05c27c89f84e4f9715e955e5093c9475f8753da92a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typeguard/_utils.py",
+        "bytes": 5270,
+        "sha256": "e4784ed6b3e7e5fd4ceb29a454012fed79a5cf5717fa3d0e9d3325c87aaaad1f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/typing_extensions.py",
+        "bytes": 134451,
+        "sha256": "8307a4a721bd0d51b797158a5f89e2f2eee793759ee6c946f7c980f45dc3250c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/__init__.py",
+        "bytes": 59,
+        "sha256": "9abc4c9ef757002babfcb59e81b51f879839cac599addeb75099fcf74c2f18d9"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/__main__.py",
+        "bytes": 455,
+        "sha256": "3643149ee4c219c3a4818d0804b8010950bf04619c58e471d8af236064b5d941"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/_bdist_wheel.py",
+        "bytes": 21694,
+        "sha256": "520842423487fe955f71987aa118f34b0fd342171fdda9d2c753a488b48bf363"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/_setuptools_logging.py",
+        "bytes": 781,
+        "sha256": "fb9282fa59ded2294e5162037ce92a6a951618c15986e2980c86af219881e643"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/bdist_wheel.py",
+        "bytes": 1107,
+        "sha256": "b697fd5ae7e248ed51b84320e683e121f486f0333388267fe26b82285ebd0aaa"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/cli/__init__.py",
+        "bytes": 4402,
+        "sha256": "369abafe32a2d3776121c46799bb85870be2549c703b4b5812712158cbfd709a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/cli/convert.py",
+        "bytes": 12634,
+        "sha256": "062d27b445dbf674e5942c56793450e23fa73ecdeccd64842a2a46fc68273244"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/cli/pack.py",
+        "bytes": 3103,
+        "sha256": "08015c1dd055ba5bec1d82659dd2953bb28c23d26a053673e628b43cac7108eb"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/cli/tags.py",
+        "bytes": 4760,
+        "sha256": "947c3e2da5ab912e49cbfa96730fbaa528de34ceb20230e7a8a2371392534c25"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/cli/unpack.py",
+        "bytes": 1021,
+        "sha256": "63f27bca7c4f4a81454d3ec7d1f3206c195512bc320c670e6e099ee4c06ecf9f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/macosx_libfile.py",
+        "bytes": 16572,
+        "sha256": "935c7b084dcb3ed3951aa8fa3574359d319854f69e46b855cd41bf28fab7cc3b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/metadata.py",
+        "bytes": 6171,
+        "sha256": "242e29ee395066ed9b513010d9f7af92a2e383f5fa8273724612e7e8e50ed6d7"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/util.py",
+        "bytes": 423,
+        "sha256": "68beda89b1f061481f73c5a5a252f9b577645780dab5b2716476f59301c52405"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/_elffile.py",
+        "bytes": 3266,
+        "sha256": "85b98af0e0fa67b7d8ea1c229c7114703d5bcbb73390688d62eed28671449369"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/_manylinux.py",
+        "bytes": 9588,
+        "sha256": "3fbb1d479ffb5c1634f4b55860f8479b274c2482303d75ac878a2593be14ba3e"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/_musllinux.py",
+        "bytes": 2674,
+        "sha256": "cf5b3c4e8da1434be99ff77e3b68b9ab11b010af1698694bb7777fdba57b35e6"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/_parser.py",
+        "bytes": 10347,
+        "sha256": "e2d4f87a64a5daa4da53b553404d576bda358cc3c2b017b3b18071c8d31437eb"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/_structures.py",
+        "bytes": 1431,
+        "sha256": "ab77953666d62461bf4b40e2b7f4b7028f2a42acffe4f6135c500a0597b9cabe"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/_tokenizer.py",
+        "bytes": 5292,
+        "sha256": "6a50ad6f05e138502614667a050fb0093485a11009db3fb2b087fbfff31327f9"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/markers.py",
+        "bytes": 8232,
+        "sha256": "fd348f2350612583bb069f40cd398743122a1c45576938e60e1f46fb0f2accf0"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/requirements.py",
+        "bytes": 2933,
+        "sha256": "760a01795a6b3eed9813a43c9c67f038f4e30131db45afd918bc978451259fa4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/specifiers.py",
+        "bytes": 39778,
+        "sha256": "2164add12acb48fef685e5a1002f142f4786bdab3b5c84078ea8958957e63ca1"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/tags.py",
+        "bytes": 18950,
+        "sha256": "7de7475e2387901c4d6535e8b57bfcb973e630553d69ef93281ba38181e281c0"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/utils.py",
+        "bytes": 5268,
+        "sha256": "5e07663f7cb1f7ec101058ceecebcc8fd46311fe49951e4714547af6fed243d1"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/vendored/packaging/version.py",
+        "bytes": 16234,
+        "sha256": "3c525a6190f1060cb191f6211f7490c38a9f13d202096ad39a2b6fab5e32ddbb"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/wheel/wheelfile.py",
+        "bytes": 8411,
+        "sha256": "5120adb4d949c1a7f1b79d5860514a1bb8e7c73f1d7e16f2a8064bea331303db"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/zipp/__init__.py",
+        "bytes": 13412,
+        "sha256": "42e235834d06e1f440706b7e1ea6d5d285889264a079d086198b071d8ccd6bc0"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/zipp/compat/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/zipp/compat/py310.py",
+        "bytes": 219,
+        "sha256": "799a645b4cd1b6e9e484487c8e35f780219edb67a6a0a081270ef666de119210"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/_vendor/zipp/glob.py",
+        "bytes": 3082,
+        "sha256": "7ad5a99df1284727d4beb52c8bab13886984aef3f07ba1f363aa53f2383f9542"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/archive_util.py",
+        "bytes": 7356,
+        "sha256": "4e5ffae21493b5ce32f31ef16bdf2b15551b1b6e2802ba63ccb0181983f6fec2"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/build_meta.py",
+        "bytes": 19968,
+        "sha256": "ddc1c05ae70968b03d0d4e4e7c26ca924b5e4c3890e5b0782e891f4d1320253e"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/__init__.py",
+        "bytes": 803,
+        "sha256": "c1d4ab94d4743fa9c2cfdfe816d08088091e14932c65ad633dca574f9ddfd123"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/_requirestxt.py",
+        "bytes": 4228,
+        "sha256": "22d60c4c91a1fe2e53950b2d5ff9c5a29a848640b83c915a7412f665ddd5ebbd"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/alias.py",
+        "bytes": 2380,
+        "sha256": "ac376b32ddf60d2eaa7f72bbb63659c870ff74c2ab9bbec05dc02dc7e9c14342"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/bdist_egg.py",
+        "bytes": 16948,
+        "sha256": "266b4aa086e2c201077090646dcef3c9709970017ce75b7a7a4d7c8267beeb44"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/bdist_rpm.py",
+        "bytes": 1435,
+        "sha256": "2f2a88e3dc38f122a4d059ae1ec13d30bcd7d52b978cbed830d6d930566a1482"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/bdist_wheel.py",
+        "bytes": 22247,
+        "sha256": "4a49d83d5c21ad13df5ee7663bf82fa8d1c71e1cd27d4f1c12616d428990f712"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/build.py",
+        "bytes": 6052,
+        "sha256": "788ed24cc111186644a73935b6f24df29f483a30005cc7062f3963bf69b02373"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/build_clib.py",
+        "bytes": 4528,
+        "sha256": "01b8293c817fdea2fc7d9af724879b23e5874cc4c188c7eb164550cfc2b8d06e"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/build_ext.py",
+        "bytes": 18465,
+        "sha256": "59d762ea1a38327561f38aaa65436a4ef8ca2ea7a859ee9c6f07493948ad5c27"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/build_py.py",
+        "bytes": 15539,
+        "sha256": "0c26e3bc1d7c9242fec542b9aef9739b40bab704de3b1361caf243c716bb7c82"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/develop.py",
+        "bytes": 1610,
+        "sha256": "d5db1bda592370f41002540d55595f3c8254059f5d8b49796ece25f3783dfbd6"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/dist_info.py",
+        "bytes": 3450,
+        "sha256": "1d4ef9da22cb9a660c1dbb03060cf6b9b4639202686ee80ea7c1fbd4bcf30f2b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/easy_install.py",
+        "bytes": 780,
+        "sha256": "5eb379715e7599fcdb083a1aa59ea24fc9c2cda2e9ba677025844a78c1c48c24"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/editable_wheel.py",
+        "bytes": 34836,
+        "sha256": "317c90c78d60c2edddd6b6984991a0cc2569e64915b6508a7ed64abd399adf06"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/egg_info.py",
+        "bytes": 25878,
+        "sha256": "197cafab913c86e3b883e143a0dcdfdcc1e37977f1ccfa12d0792f6ed6bfcdcf"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/install.py",
+        "bytes": 5066,
+        "sha256": "e31da188d801190ac51172ae3c140cadbf1e712c087d81784d81d940b8cf5408"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/install_egg_info.py",
+        "bytes": 2075,
+        "sha256": "dc8f483c21fb0f9f5287ee9a558cfe87ac30cb1abec24c6b2b02a0de70dd26ab"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/install_lib.py",
+        "bytes": 4319,
+        "sha256": "f67d7f53cdde1dc1112ff6bfaeffcb8470a485794b76ac99e12741a30fbda9c1"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/install_scripts.py",
+        "bytes": 2490,
+        "sha256": "2660c69e01f308ed98d63e2668535d1c1fc82e118f864f9be4a871b19c14c224"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/rotate.py",
+        "bytes": 2187,
+        "sha256": "5cd77f04410e5802475b515c2d3314596978401eb302e93b6fc556420dc51e8b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/saveopts.py",
+        "bytes": 692,
+        "sha256": "369d0f55bed20fba136eef59f6ca2c4bb0fe0a4908914ef1e2096ee44b35b630"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/sdist.py",
+        "bytes": 7369,
+        "sha256": "e59880f327dd35f97e90b4e77cf021b75c8a9d2d68fc7ad216986c25dfbd7e85"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/setopt.py",
+        "bytes": 5100,
+        "sha256": "c59176442738001bc4f5e1c7033179d3e7e4420ddabbc7dc45455519de7c9375"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/command/test.py",
+        "bytes": 1343,
+        "sha256": "93bc5cabb0fb6c47a18316ab6f0f9d5b702d98664e46acfc1e3291e85189de39"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/compat/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/compat/py310.py",
+        "bytes": 344,
+        "sha256": "2708d067770d4e2cdfa432cd97d18bb141b306bfad56530fc663185434e58622"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/compat/py311.py",
+        "bytes": 790,
+        "sha256": "7bab49005c1910ff36866301975d0761e4b2a5e968fd38b6c138ca65528bc0e1"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/compat/py312.py",
+        "bytes": 366,
+        "sha256": "bd8295b5dadd393b0efd1f747499045ec1707cc245b881497e5848807ae327e6"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/compat/py39.py",
+        "bytes": 493,
+        "sha256": "04932d9e47dcab24df71caa3610c5fa11b54da74e759a104481564b214e25ea6"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/config/__init__.py",
+        "bytes": 1499,
+        "sha256": "6a23e72fd0499f53ba31f9ae357ca7f16d8ba7cbbdaa2cd156ac0f88e74f2236"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/config/_apply_pyprojecttoml.py",
+        "bytes": 19120,
+        "sha256": "494c93c3b0366ed675941b9628de68e36f838b2bfde5e193898277ad93a71927"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/config/_validate_pyproject/__init__.py",
+        "bytes": 1042,
+        "sha256": "767a7a4fb78f3f5479cf83ae0bb15dd9d905948aed21f8b351fbe91893fa9f3d"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/config/_validate_pyproject/error_reporting.py",
+        "bytes": 11813,
+        "sha256": "99e95d0fb9c141da25421bc6fb8debd547be814d67ece440251f3abe1dd1aef9"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/config/_validate_pyproject/extra_validations.py",
+        "bytes": 2858,
+        "sha256": "f86506e52fbe8a363c59f5db7573e81e5eb2c06b32105f5db43a5e9d2a093c78"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/config/_validate_pyproject/fastjsonschema_exceptions.py",
+        "bytes": 1612,
+        "sha256": "c3be3d260a8a8bc72504570e6dd71b655aac985e2827f401ca16754866d414dc"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/config/_validate_pyproject/fastjsonschema_validations.py",
+        "bytes": 354682,
+        "sha256": "162843e5970cea9efb04f674e021aa877044c153683cc289649032b89a64014d"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/config/_validate_pyproject/formats.py",
+        "bytes": 13564,
+        "sha256": "4c44e890904af618e5f9c560d6896ca23909c0bc5f3fbfdc860250366cc007df"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/config/expand.py",
+        "bytes": 16041,
+        "sha256": "24d024b510accb2441fab42875b3e70ae7262d6a9c62fcc20c2f046e7d99ef13"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/config/pyprojecttoml.py",
+        "bytes": 18320,
+        "sha256": "60cbb93dd6c9248e5ace9ea447f6e833599f95fe67a8e03e227178b3a2e72e0c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/config/setupcfg.py",
+        "bytes": 26575,
+        "sha256": "5590e4c04ec362fe3949b69d243f02c0aac3b625ef8e09652fc3d84afa110b28"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/depends.py",
+        "bytes": 5965,
+        "sha256": "8ca61f8e6b7fd9941856085bf0bf5b53b2c9e9eac7279cdef8afdf295d413179"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/discovery.py",
+        "bytes": 21258,
+        "sha256": "fb8d9cdd7870ce47e874328a3f9d02d98073af5d5f9dc020994cc174145bd3e4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/dist.py",
+        "bytes": 44887,
+        "sha256": "8eb2c67fee2e7598e867250bb86ad710fce014356ad421c27c6b2a8d3ab9d868"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/errors.py",
+        "bytes": 3024,
+        "sha256": "818db1d8f21a220cb4d724403510becdc0b0c430aa09272026808e6457b4ca2a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/extension.py",
+        "bytes": 6683,
+        "sha256": "2829eff69ded826d1956ab60138e757f220bb26e210b2bce894b4ebbbf3b0fee"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/glob.py",
+        "bytes": 6062,
+        "sha256": "002fc1df70d8f20f821c42f10ec26bb7016ba62b9c48066c6a43c5752390ce17"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/installer.py",
+        "bytes": 5093,
+        "sha256": "bde8a8f8f0c2b1e58dd09d44ff5823bd52e470884fa502e510aa52680d375969"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/launch.py",
+        "bytes": 820,
+        "sha256": "2016f9944bfaf42cae67d7b022b98a957875e7891d2e63f6f4b29f4cc9318a61"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/logging.py",
+        "bytes": 1261,
+        "sha256": "5b5ea21c9d477025d8434471cab11f27cdc54f8d7be6d0ada1883e13ab92a552"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/modified.py",
+        "bytes": 568,
+        "sha256": "6706df05f0853fcf25b6f6effdd243cfeb752ec4239ccf895298199e74198e33"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/monkey.py",
+        "bytes": 3717,
+        "sha256": "1703169769f5bf66c76dea81cbea3d83cc9435a0246056eccc26d77bd77965af"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/msvc.py",
+        "bytes": 41631,
+        "sha256": "be6334a8be2b233aed0fda626bd644c2da99e0b6dbae02f4754d0400d558466f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/namespaces.py",
+        "bytes": 3171,
+        "sha256": "d861aa618d4134312132d05cd6b1d3bfb92582635545d92c25e5be2f57fefb2b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/__init__.py",
+        "bytes": 335,
+        "sha256": "02705f96cda225b4c343398c29e2d1b7ef65c6168e1d454e644817bfcf54c2fb"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/compat/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/compat/py39.py",
+        "bytes": 135,
+        "sha256": "794cbbfc5fba2914ce20a97ebdeb2152ee88d0475349d059321d04574959d7e8"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/config/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/config/downloads/__init__.py",
+        "bytes": 1827,
+        "sha256": "f62c670c47722ff6ab29b5337ee8897ed023f5b1b12b3f0cf5a94e159323c7d6"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/config/downloads/preload.py",
+        "bytes": 450,
+        "sha256": "b081866696377263293308896186181c6da27d9264bc9804a2d445b62ba55752"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/config/test_apply_pyprojecttoml.py",
+        "bytes": 28807,
+        "sha256": "97a9c4e1df162d4fde49646273b552a2a78abfd062ec26461dc12e0767a1936c"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/config/test_expand.py",
+        "bytes": 8933,
+        "sha256": "4b4a13e89be003fa2e8d1e184b8454b9fe6098eb75093415eba4500f357cc5de"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/config/test_pyprojecttoml.py",
+        "bytes": 12406,
+        "sha256": "d0b79f4a58d4840e8caad279015ccb8689aa65c62214a76eff57240de313d4b6"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/config/test_pyprojecttoml_dynamic_deps.py",
+        "bytes": 3271,
+        "sha256": "f56ef7fb22e16499af0a23b8ad3890a01a594f9c0d03dd176dde67d870ac85de"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/config/test_setupcfg.py",
+        "bytes": 33427,
+        "sha256": "66f37e3bed838289f569da7aa0cea297c2567604fdcb5f7a7d1bea11253910b2"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/contexts.py",
+        "bytes": 3166,
+        "sha256": "3b375f7362b2745f71f7038352c76e9fcd349b22ee3f6eeec68793d3a19b93b3"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/environment.py",
+        "bytes": 3102,
+        "sha256": "f79fd4b536918aebf0602f5e5ca1076e7d36903b59cacbd9ab75192663d48f52"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/fixtures.py",
+        "bytes": 11705,
+        "sha256": "68f7b074f1e5287440b0ca3d1fcdbc737642f25dce26a8327d1630a4b06f8029"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/integration/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/integration/helpers.py",
+        "bytes": 2522,
+        "sha256": "dcf1dc4bd48203e7f05499943f669de4d40eb6d240113239367a1cff1ae83b99"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/integration/test_pbr.py",
+        "bytes": 432,
+        "sha256": "d9e2ae92514d9a99c1800fde12160f06beab2cb1b65e6e0c63a3e5726cd98065"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/integration/test_pip_install_sdist.py",
+        "bytes": 8256,
+        "sha256": "4856efb9817f843cede8eb6c4391a314d9f19a827f78495fbe962c8b2c8627e8"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/mod_with_constant.py",
+        "bytes": 22,
+        "sha256": "5ff2a3f34339e70d6d990e1feee658f7565300ba3884a553e841f1818a1c50c4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/namespaces.py",
+        "bytes": 2774,
+        "sha256": "1cf708de74793021565e96800c82757f02b1ca671080192ec3cec87393d44804"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/script-with-bom.py",
+        "bytes": 18,
+        "sha256": "851460222cc450b1a21bf653368318e3a1e12a1c6959fcb9146703e906e1e5f7"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_archive_util.py",
+        "bytes": 845,
+        "sha256": "6eeb8a758f17916dba3dedc8280a014461c6d0c0ee9a7b8da0f8365ac010cc88"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_bdist_deprecations.py",
+        "bytes": 775,
+        "sha256": "ef95eade0627efd2c8232bac125b5b1da9f46c4800b767bf09a2fb28b4bcf8a4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_bdist_egg.py",
+        "bytes": 1957,
+        "sha256": "e8f6983751772436c8875b8ad2eaefef2245731f7ccf9767f52389f0cbfdd65f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_bdist_wheel.py",
+        "bytes": 23083,
+        "sha256": "759f5aece4ff53246f2e7a028b62861086edce11108ccdd8bad60c03a6427b3b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_build.py",
+        "bytes": 798,
+        "sha256": "c0980ccf68701c00dc2c583e9d7af045586eb3b8639807841a0ae9210c021a70"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_build_clib.py",
+        "bytes": 3123,
+        "sha256": "6d7e755d101fe2e3bb22e1c5a6378f9e82bc984ef837682ca1e12a17ea1f830b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_build_ext.py",
+        "bytes": 10099,
+        "sha256": "7b8652c6c60f079cead4a4aa184b804d9d2dd0f250ccc8638e4289fa12237207"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_build_meta.py",
+        "bytes": 33289,
+        "sha256": "92f8b4067e29f4305599edf3c9642c9f742007da0f76af12d796a08f59baf4bd"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_build_py.py",
+        "bytes": 14186,
+        "sha256": "8286cc13f0afcdfe94831abbd2259f5de91bff1cb24fad648708c5abcce4c1fc"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_config_discovery.py",
+        "bytes": 22580,
+        "sha256": "16a57e94eb64a9a23e6b2cd4db3a1c49d0f94da4408026678b13438a5280e854"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_core_metadata.py",
+        "bytes": 20881,
+        "sha256": "bdb549e7f2ecc7f86c3bf19d07a9d01172518c0db2771ebfa926ebe4ba617800"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_depends.py",
+        "bytes": 424,
+        "sha256": "c90057a106cd425262b7a99b455a33e816f9e777f7b0daead369598a6373e576"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_develop.py",
+        "bytes": 3072,
+        "sha256": "30760bfd80ea34c5398e12a48ec05418a3060a4aef6bc08547c75173a92460a1"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_dist.py",
+        "bytes": 8893,
+        "sha256": "fc862578747d615ab357e9cbabf26a4aea7a0cd79474fcee434117869d34f549"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_dist_info.py",
+        "bytes": 4988,
+        "sha256": "17fc535dce531a18e2ba3b46ba416deb036cb6aa535bbb1542d5272f5217ef2a"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_distutils_adoption.py",
+        "bytes": 5987,
+        "sha256": "fdeca7ace7f212a5c51268d4261ce97bc1973f24d43ef35239bb38a80026072f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_editable_install.py",
+        "bytes": 42619,
+        "sha256": "4e0e24ba7bf06280cb62c7ef4a48209de520a4a41f7ab503c77104bef75f9b01"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_egg_info.py",
+        "bytes": 44941,
+        "sha256": "47b9d3dbb621573f684ae0f28a60067ab5a09646d15a23123c1b391737129c13"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_extern.py",
+        "bytes": 296,
+        "sha256": "ae9294ea809c92cba62f07f94de2a50e5b854344d47db3f04cb41ba71705ac25"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_find_packages.py",
+        "bytes": 7819,
+        "sha256": "0932c0713cd619604b09c776680b14564bcede26eb96a7b114174328e58fa2af"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_find_py_modules.py",
+        "bytes": 2404,
+        "sha256": "cd08ee8481b94d03764893e2c7d011a380cbff0f382e7f10b070d48e36ebb404"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_glob.py",
+        "bytes": 887,
+        "sha256": "3f726fa47fa45d0e01677cef445fb32b13a0c325b3c08690233d161ddc52d249"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_install_scripts.py",
+        "bytes": 3433,
+        "sha256": "b1c22b27a6bfb2c2aa838bc804d6948e600a1c460b51467d58a9cf78a9c4ea07"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_logging.py",
+        "bytes": 2099,
+        "sha256": "ce51390e595dba40bb25ce7814dbc357feeec7712b024adfacde424ac9cd3944"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_manifest.py",
+        "bytes": 18562,
+        "sha256": "78c83ae69200e760e2cc1ea6a64b5253e6fc0a3c1a3424b931280bfd5d4bac52"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_namespaces.py",
+        "bytes": 4515,
+        "sha256": "63abada1ee4f1c7a8bfc39606b0a81f45f17a6c5033efbf0d6c40c7a72b4e1ed"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_scripts.py",
+        "bytes": 379,
+        "sha256": "feb6b9d3ac9017b9fbd913940dccf6af7093b06b1ac0ed66fb5a2a03d11009fc"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_sdist.py",
+        "bytes": 32872,
+        "sha256": "4582ef3dafe77f20b5666a229f3a8ccc9ca74c31b846d3d80b5f7fd0b53aa6fb"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_setopt.py",
+        "bytes": 1365,
+        "sha256": "dd5c713380137cff8fe001a70e3a160a71ebe7e8bd0921104c5614d7e1539ef2"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_setuptools.py",
+        "bytes": 9008,
+        "sha256": "fde221a8a7f8e7e3ad1eac517f6d0a9dd39926525d4b43ee14b5c13b733e2cdf"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_shutil_wrapper.py",
+        "bytes": 641,
+        "sha256": "835e44d753ed6711be227076056345c87facbce6d7c765dc32180c2c93ee1677"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_unicode_utils.py",
+        "bytes": 316,
+        "sha256": "c567c4125f239100adf68b615135c97c599dc804c0160809b36b53c636ee99bc"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_virtualenv.py",
+        "bytes": 3730,
+        "sha256": "83e9e30bff494c0b35615c7fd5d189fd0e919489cee2a295bbdf9702035be936"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_warnings.py",
+        "bytes": 3347,
+        "sha256": "cf0476cdc9c2782783a882d994938f01cbb23c7a03bc6bb53ad3956222cc93be"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_wheel.py",
+        "bytes": 18752,
+        "sha256": "23bd3d9903b8602cedc48d8bf31edbbbfac4f35f2f0bd4971d1f2ab593f0656f"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/test_windows_wrappers.py",
+        "bytes": 7868,
+        "sha256": "c018d737788695d9334464e0293af1f7dc6a52ac0f27457e95dca2075a560fe8"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/text.py",
+        "bytes": 123,
+        "sha256": "6b5db5f7ba4c553bc1e85016434ba34fc7c84222c8589945025d5409a0d40df8"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/tests/textwrap.py",
+        "bytes": 98,
+        "sha256": "14d34dabf322684271f3c3e7b1b250211c668f5aa681c00e0975d1b0e0cf24de"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/unicode_utils.py",
+        "bytes": 3189,
+        "sha256": "ba430687ca44030e85fc4cdbf8ae43ddcfb4efc46003f19c174a16ea5838952b"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/version.py",
+        "bytes": 161,
+        "sha256": "58909e52ecaaef80289364de2bdf8e7b164ebbc5eb950cbbfb2d0112e58da2f4"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/warnings.py",
+        "bytes": 3796,
+        "sha256": "a18d127b978eaa37bf144ca34e0a2751cd171b082cac8e5c826d64930ba5cffc"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/wheel.py",
+        "bytes": 9477,
+        "sha256": "fc9ba18a75a6950c011c9add221d727e1ac34bb18531a70288988e6371f98300"
+      },
+      {
+        "path": "kivi_models/quant/.venv/lib/python3.13/site-packages/setuptools/windows_support.py",
+        "bytes": 726,
+        "sha256": "c16e0860b33506fed9d4c69ab8fdb198f8f2cbec249909d7772bd7b1c01ff5fc"
+      },
+      {
+        "path": "kivi_models/quant/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/csrc/gemv_cuda-Copy1.cu",
+        "bytes": 24935,
+        "sha256": "850b9a33b1e320b3d77dab61a423cea6c73473ab7f33b064dd2e34a682dfef63"
+      },
+      {
+        "path": "kivi_models/quant/csrc/gemv_cuda.cu",
+        "bytes": 19390,
+        "sha256": "ac1ace04a9ca85474c114fc3985b7d3ecd3975bcfc0bd00db48afaed043adbc6"
+      },
+      {
+        "path": "kivi_models/quant/csrc/gemv_cuda.h",
+        "bytes": 487,
+        "sha256": "ac3d744b26a9d40e5bc08a3a20927656af2144d00a9c43cb7f7576580636fa99"
+      },
+      {
+        "path": "kivi_models/quant/csrc/gemv_cuda_backup.cu",
+        "bytes": 14439,
+        "sha256": "bf90b7ee23d54cad470ce443185400b81ca7319eff9f75db6a2fdf80d3fe24ae"
+      },
+      {
+        "path": "kivi_models/quant/csrc/pybind.cpp",
+        "bytes": 248,
+        "sha256": "75e7837bcd9a6aac8156ceba986a6efd9b64d0d88a60da0a799723b8ae1bfaff"
+      },
+      {
+        "path": "kivi_models/quant/gemv.py",
+        "bytes": 10976,
+        "sha256": "f73d388f83ccd765f41c526a7e6a332f928cbba0f6c0b2b8ca73e341fbd3b76a"
+      },
+      {
+        "path": "kivi_models/quant/matmul-Copy1.py",
+        "bytes": 8712,
+        "sha256": "68fcbf45a8e84e1ccecc0cdbd66a9dbc90619a20fb49f03e4bc5e57e04eb89a3"
+      },
+      {
+        "path": "kivi_models/quant/matmul-Copy2.py",
+        "bytes": 8402,
+        "sha256": "7baf95db29feaa0766894cbe334c283de7bdb84ad2875e79b771ef234898bdbe"
+      },
+      {
+        "path": "kivi_models/quant/matmul.py",
+        "bytes": 8712,
+        "sha256": "d3f67cc619c2cac089f19722d011fff175f1742b3f4cbb2b9d3e858257914485"
+      },
+      {
+        "path": "kivi_models/quant/new_pack-Copy1.py",
+        "bytes": 8705,
+        "sha256": "2efc830501569795934cad37bc51e0093994392291c575dff463a0a0939fe908"
+      },
+      {
+        "path": "kivi_models/quant/new_pack-Copy3.py",
+        "bytes": 9013,
+        "sha256": "5509a57deaba6dd26b669befb98a38a934079695da374804d5e9ca299113d831"
+      },
+      {
+        "path": "kivi_models/quant/new_pack.py",
+        "bytes": 6094,
+        "sha256": "4c06fe88519b12a8ab99373bece07dde9fc6216f4aa345bf29cb286ebd845921"
+      },
+      {
+        "path": "kivi_models/quant/qmodule.py",
+        "bytes": 5323,
+        "sha256": "b75ea47fdcf08f600d7527a094321fcdb9efaa9241566fd4ca1b748639746181"
+      },
+      {
+        "path": "kivi_models/quant/setup.py",
+        "bytes": 1315,
+        "sha256": "0d5d33cc1554589068939694ff026e2d18a27a0defc31314f8f7520227d4826c"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/gemv.py",
+        "bytes": 10976,
+        "sha256": "f73d388f83ccd765f41c526a7e6a332f928cbba0f6c0b2b8ca73e341fbd3b76a"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/matmul.py",
+        "bytes": 8713,
+        "sha256": "e212072490b99f3e157a04c985f5bbaae4028fb14581de4e1a5029f212ec22bd"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/new_pack.py",
+        "bytes": 8708,
+        "sha256": "3678af0e34a0ba18e5d80a4128acf11d4070667c800a15540a16d07253a4f75e"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/qmodule.py",
+        "bytes": 5323,
+        "sha256": "b75ea47fdcf08f600d7527a094321fcdb9efaa9241566fd4ca1b748639746181"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/setup.py",
+        "bytes": 1151,
+        "sha256": "07d8d6f7c55e58b37b938fe352965824e978345ccab1ad7efcfdeffdd337674a"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/test.py",
+        "bytes": 10170,
+        "sha256": "a8e2c1b1ff91506cb1f9634236f6e0bc43591614f555906d16eac2b6850dc9db"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/timeit_v2.py",
+        "bytes": 9889,
+        "sha256": "ba3820aa0b0bdc8940e92f305a4a84bdefd40b0250f77c80db800e22848af232"
+      },
+      {
+        "path": "kivi_models/quant/test.py",
+        "bytes": 10170,
+        "sha256": "a8e2c1b1ff91506cb1f9634236f6e0bc43591614f555906d16eac2b6850dc9db"
+      },
+      {
+        "path": "kivi_models/quant/timeit_v2.py",
+        "bytes": 9889,
+        "sha256": "ba3820aa0b0bdc8940e92f305a4a84bdefd40b0250f77c80db800e22848af232"
+      }
+    ],
+    "sha256": "40b7e89a73a6b8b2d86c8c3be05a927730e02d25924d7b30131e5ef65bf46b2b"
+  },
+  "runtime_identity": {
+    "python": "3.12.3",
+    "torch": "2.7.0+cu126",
+    "numpy": "2.3.3",
+    "scipy": "1.16.2",
+    "pandas": "2.3.2",
+    "cuda_runtime": "12.6",
+    "cudnn": 90501,
+    "transformers": "4.56.2",
+    "datasets": "3.6.0",
+    "gpu_name": "NVIDIA A100 80GB PCIe",
+    "gpu_capability": [
+      8,
+      0
+    ],
+    "gpu_total_memory": 84974239744,
+    "physical_gpu_identity": "0, GPU-9b18738b-d96e-285d-2345-a55994f1e54b, NVIDIA A100 80GB PCIe, 81920 MiB",
+    "nvidia_driver": "550.54.15",
+    "task_runtime": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0",
+    "runtime_environment": {
+      "TMPDIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/tmp",
+      "TMP": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/tmp",
+      "TEMP": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/tmp",
+      "IPYTHONDIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/ipython",
+      "JUPYTER_RUNTIME_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/jupyter/runtime",
+      "JUPYTER_CONFIG_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/jupyter/config",
+      "JUPYTER_DATA_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/jupyter/data",
+      "XDG_CACHE_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/xdg/cache",
+      "XDG_CONFIG_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/xdg/config",
+      "XDG_DATA_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/xdg/data",
+      "XDG_STATE_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/xdg/state",
+      "UV_CACHE_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/uv",
+      "HF_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/home",
+      "HF_HUB_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/hub",
+      "HUGGINGFACE_HUB_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/hub",
+      "HF_DATASETS_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/datasets",
+      "HF_MODULES_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/modules",
+      "HF_XET_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/xet",
+      "HF_ASSETS_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/assets",
+      "TRANSFORMERS_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/transformers",
+      "TORCH_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/torch/home",
+      "TORCH_EXTENSIONS_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/torch/extensions",
+      "CUDA_CACHE_PATH": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/cuda",
+      "TRITON_CACHE_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/triton",
+      "NUMBA_CACHE_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/numba",
+      "MPLCONFIGDIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/matplotlib",
+      "WANDB_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/wandb",
+      "PYTHONPYCACHEPREFIX": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/pycache",
+      "TORCHINDUCTOR_CACHE_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/torch/inductor",
+      "JOBLIB_TEMP_FOLDER": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/joblib",
+      "PIP_CACHE_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/pip",
+      "XDG_RUNTIME_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/xdg/runtime"
+    }
+  },
+  "git_commit": "0535ac54da14654c6d3ead178d4c821c3451c7d3",
+  "git_status": "M kivi_models/quant/__pycache__/__init__.cpython-312.pyc\n M kivi_models/quant/__pycache__/matmul.cpython-312.pyc\n M kivi_models/quant/__pycache__/new_pack.cpython-312.pyc\n M qjl_models/qjl_kernel/__pycache__/matmul.cpython-312.pyc\n M qjl_models/qjl_kernel/__pycache__/new_pack.cpython-312.pyc\n M qjl_models/qjl_kernel/__pycache__/qjl_kernel.cpython-312.pyc\n M reviewer_comments/05_longbench_official_metrics_and_judge_validation.ipynb\n M reviewer_comments/06_end_to_end_cost_and_qjl_audit.ipynb\n?? .runtime/\n?? finetune_quantized_kv/.ipynb_checkpoints/\n?? finetune_quantized_kv/__pycache__/\n?? kivi_models/.ipynb_checkpoints/\n?? kivi_models/__pycache__/\n?? kivi_models/quant/__pycache__/gemv.cpython-312.pyc\n?? qjl_models/.ipynb_checkpoints/\n?? qjl_models/__pycache__/\n?? reviewer_comments/.ipynb_checkpoints/\n?? reviewer_comments/08_long_context_calibration_and_distribution_shift.ipynb\n?? reviewer_comments/08b_long_context_position_and_validation_audit.ipynb\n?? reviewer_comments/08c_matched_context_length_control.ipynb\n?? reviewer_comments/08d_best_validation_checkpoint.ipynb\n?? reviewer_comments/09_full_2bit_gsm8k_repeated_generation.ipynb\n?? reviewer_comments/09b_full_2bit_gsm8k_best_validation.ipynb\n?? reviewer_results/01_forward_fidelity/smoke_kivi_4bit_W0/\n?? reviewer_results/02_backward_consistency/smoke/\n?? reviewer_results/03_crossed_forward_backward/smoke/\n?? reviewer_results/04_parameter_matched_bypass_2bit/smoke/\n?? reviewer_results/05_longbench_official_metrics/\n?? reviewer_results/08_long_context_calibration_shift/\n?? reviewer_results/09_full_2bit_gsm8k_generation/\n?? tests/__pycache__/",
+  "results_isolation": {
+    "results_tag": "runtime_v4_bestval",
+    "results": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/09_full_2bit_gsm8k_generation/paper/runtime_v4_bestval",
+    "expected_profile_root": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/09_full_2bit_gsm8k_generation/paper",
+    "final_control_results": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/09_full_2bit_gsm8k_generation/paper/runtime_v3",
+    "control_tree_write_forbidden": true,
+    "strict_downstream_descendants": true
+  }
+}

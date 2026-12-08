@@ -1,0 +1,55 @@
+{
+  "description": "Archived final NB09b result tables retrieved for reviewer display; no experiment was executed in this retrieval step.",
+  "source_prefix": "s3://search/reviewer_results_kv_paper/09_full_2bit_gsm8k_generation/paper/runtime_v4_bestval_merged_v1/",
+  "files": [
+    {
+      "name": "method_accuracy_summary.csv",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/09_full_2bit_gsm8k_generation/paper/runtime_v4_bestval_merged_v1/method_accuracy_summary.csv",
+      "bytes": 429,
+      "sha256": "28cd48375cccc4bf524a821ad2671b650d7c9e4c3d88a529ecc3d78fef6fca7e",
+      "etag": "a5822b03fad9f8811bf91d8193a8b30b"
+    },
+    {
+      "name": "paired_accuracy_contrasts.csv",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/09_full_2bit_gsm8k_generation/paper/runtime_v4_bestval_merged_v1/paired_accuracy_contrasts.csv",
+      "bytes": 2014,
+      "sha256": "a8e1d062658638ab5e94bd40d24f4730fe188d952274c407d920808f2c90cff7",
+      "etag": "ac7671bc7331ce1f75ddc8a535280322"
+    },
+    {
+      "name": "full_2bit_gsm8k_repeated_generation.csv",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/09_full_2bit_gsm8k_generation/paper/runtime_v4_bestval_merged_v1/full_2bit_gsm8k_repeated_generation.csv",
+      "bytes": 5228,
+      "sha256": "8971de84e97ee81272de4f83fa32f3692d245b61ed9bb0a5bf74de6ec52ab1cf",
+      "etag": "7eff9c5da2f00386ddb648ce7baffd31"
+    },
+    {
+      "name": "hard_forward_contract.json",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/09_full_2bit_gsm8k_generation/paper/runtime_v4_bestval_merged_v1/hard_forward_contract.json",
+      "bytes": 21693,
+      "sha256": "2d7ef4a8e45477f371943e9aa0050d7607f39d562d48dd424ba20ee544855fc5",
+      "etag": "132cc0116389b2990fc3567c6c4ee2e6"
+    },
+    {
+      "name": "surrogate_selection_table.csv",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/09_full_2bit_gsm8k_generation/paper/runtime_v4_bestval_merged_v1/surrogate_selection_table.csv",
+      "bytes": 12828,
+      "sha256": "890c5a98fb368318be703d1b32a6679327a42a7aa6c4a310ab451ef775d42899",
+      "etag": "e05bbb25914c5b3a38d5e5e6be68ca49"
+    },
+    {
+      "name": "asset_audit.json",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/09_full_2bit_gsm8k_generation/paper/runtime_v4_bestval_merged_v1/asset_audit.json",
+      "bytes": 99959,
+      "sha256": "b8e7f5405213bfd414c4a4a6265bb8c8f098528dc8d92db5b2e03f423c89136b",
+      "etag": "2742235352c178d30842632891098b39"
+    },
+    {
+      "name": "calibration_source_manifest.json",
+      "s3_uri": "s3://search/reviewer_results_kv_paper/09_full_2bit_gsm8k_generation/paper/runtime_v4_bestval_merged_v1/calibration_source_manifest.json",
+      "bytes": 20043,
+      "sha256": "37432a2fbf95408039d1326f133b1e3fafe01698afc8c2a1b866391d1ea8d8fa",
+      "etag": "c16a5a32c59ace6f6fd420aab8edcd75"
+    }
+  ]
+}

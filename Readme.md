@@ -237,3 +237,8 @@ MIT License
 ## Contact
 
 - **Email**: pristmanabern@yandex.ru (Vadim Vakhrushev)
+
+
+## Supplementary notebooks
+
+The analyses and saved results are available in [supplementary_notebooks](finetune_quantized_kv/supplementary_notebooks/README.md).

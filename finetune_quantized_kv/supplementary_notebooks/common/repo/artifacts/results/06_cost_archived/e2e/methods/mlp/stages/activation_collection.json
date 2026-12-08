@@ -1,0 +1,23 @@
+{
+  "identity_sha256": "d3bef405d5d2328976dbe7990136daf9c0ece6aa9d0017ab5d0a720b54b66c2f",
+  "method": "mlp",
+  "stage": "activation_collection",
+  "status": "PASS",
+  "error": null,
+  "wall_seconds": 901.0989558324218,
+  "cpu_seconds": 901.4406987020001,
+  "gpu_hours": 0.25030526550900606,
+  "baseline_allocated_bytes": 18856116224,
+  "baseline_reserved_bytes": 19518193664,
+  "peak_allocated_bytes": 19925582848,
+  "peak_reserved_bytes": 21852323840,
+  "incremental_peak_allocated_bytes": 1069466624,
+  "incremental_peak_reserved_bytes": 2334130176,
+  "result_disk_bytes_before": 1470,
+  "result_disk_bytes_after": 2423,
+  "max_process_rss_kib": 20312952,
+  "expected_calibration_prompts": 50,
+  "completed_calibration_prompts_per_layer": 50,
+  "logged_activation_bytes": 943521792,
+  "calibration_new_tokens": 300
+}

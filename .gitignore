@@ -1,0 +1,24 @@
+# Local Python and Jupyter state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.runtime/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Generated native-extension artifacts
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,373 @@
+{
+  "git_commit": "a74ddb9f03cc2ca3f396e83cbb100a1f7f3b6cd6",
+  "config": {
+    "profile": "paper",
+    "tasks": [
+      "narrativeqa",
+      "qasper",
+      "multifieldqa_en",
+      "multifieldqa_zh",
+      "hotpotqa",
+      "2wikimqa",
+      "musique",
+      "dureader",
+      "gov_report",
+      "qmsum",
+      "multi_news",
+      "vcsum",
+      "trec",
+      "triviaqa",
+      "samsum",
+      "lsht",
+      "passage_count",
+      "passage_retrieval_en",
+      "passage_retrieval_zh",
+      "lcc",
+      "repobench-p"
+    ],
+    "checkpoints": [
+      "W0",
+      "Wfinal"
+    ],
+    "max_total_tokens": 32768,
+    "bootstrap_draws": 10000,
+    "seed": 20261025,
+    "bits": 4,
+    "group_size": 64,
+    "residual_length": 64,
+    "max_examples_per_task": null
+  },
+  "runtime": {
+    "python": "3.12.3",
+    "torch": "2.7.0+cu126",
+    "cuda": "12.6",
+    "cudnn": 90501,
+    "transformers": "4.56.2",
+    "datasets": "3.6.0",
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "scipy": "1.16.2",
+    "rouge": "1.0.1",
+    "jieba": "0.42.1",
+    "fuzzywuzzy": "0.18.0",
+    "gpu": "3, GPU-2df9f968-f02f-e487-6694-9581db39da5c, NVIDIA A100 80GB PCIe, 81920 MiB",
+    "driver": "550.54.15"
+  },
+  "official_source": {
+    "repository": "https://github.com/THUDM/LongBench",
+    "commit": "2e00731f8d0bff23dc4325161044d0ed8af94c1e",
+    "metrics": "LongBench/metrics.py",
+    "eval": "LongBench/eval.py",
+    "prompts": "LongBench/config/dataset2prompt.json",
+    "max_generation": "LongBench/config/dataset2maxlen.json"
+  },
+  "model_manifests": {
+    "W0": {
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 896,
+          "sha256": "ad98082c6bc4ea7078915219241814762be259de16d6ca5f170ba02820b3928b"
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 239,
+          "sha256": "6d4f979915331212d7672c68b22a4ddad9e21ed8126cf2bd1ea6b2b88f595c1c"
+        },
+        {
+          "path": "model-00001-of-00004.safetensors",
+          "bytes": 4976698672,
+          "sha256": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668"
+        },
+        {
+          "path": "model-00002-of-00004.safetensors",
+          "bytes": 4999802720,
+          "sha256": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15"
+        },
+        {
+          "path": "model-00003-of-00004.safetensors",
+          "bytes": 4915916176,
+          "sha256": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa"
+        },
+        {
+          "path": "model-00004-of-00004.safetensors",
+          "bytes": 1168138808,
+          "sha256": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "bytes": 23950,
+          "sha256": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "bytes": 454,
+          "sha256": "94e708c3f5e64acf85bbe5ad01467a1248faadb73e83b41793087ecced586e8f"
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 17209920,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 55492,
+          "sha256": "671ecdff1a4241f7d3e0ad21d347ada7d90f673810906727c124972e3ce03465"
+        }
+      ],
+      "sha256": "258d57d6ce0cb87b2617a3c15f152a3017f6e6479a6ca6562580eb4781b2e2d5"
+    },
+    "Wfinal": {
+      "files": [
+        {
+          "path": "config.json",
+          "bytes": 1050,
+          "sha256": "c16d33d02ce3f0a71d63402c2cea752a9b51a1005890f8e0182c796ee885100d"
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 234,
+          "sha256": "b850a9cf19dad7975cd9ada86f5a8e2256b97202399cfcd48beb19285ec0577e"
+        },
+        {
+          "path": "model-00001-of-00004.safetensors",
+          "bytes": 4976698592,
+          "sha256": "477ff93289f45ff953aa9f7ce6331d5fce4ee466f53865301333ea0ccece72dd"
+        },
+        {
+          "path": "model-00002-of-00004.safetensors",
+          "bytes": 4999802616,
+          "sha256": "8899cf9adf52f3fa093a6469f4efaecf66d9b62317eddde424ae8358d704a05b"
+        },
+        {
+          "path": "model-00003-of-00004.safetensors",
+          "bytes": 4915916080,
+          "sha256": "d17fa3e3dacb8e4f011aa705ea899ca3abb1b274d209660fa0913fec58d76189"
+        },
+        {
+          "path": "model-00004-of-00004.safetensors",
+          "bytes": 1168138808,
+          "sha256": "c45e41e2dfc4b61519e47571c99ec7abb2465650789b4f80e68cc6565dd45ba3"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "bytes": 23986,
+          "sha256": "560e89ca3d220e7d9b76fbc0749c2b8e67f7fcfae6d34f3a67ea88fcdc2ab6ae"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "bytes": 454,
+          "sha256": "94e708c3f5e64acf85bbe5ad01467a1248faadb73e83b41793087ecced586e8f"
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 17209920,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 50641,
+          "sha256": "56c78f8ac7a814e3f7275cc03127c5628314da1c313e9b08c08e488cfd8a1f38"
+        }
+      ],
+      "sha256": "564fd2ab0d94c72f4f6f5ebf490df4df0346febb437bc99a6beb6bb329a96a25"
+    }
+  },
+  "tokenizer_manifest": {
+    "files": [
+      {
+        "path": "generation_config.json",
+        "bytes": 239,
+        "sha256": "6d4f979915331212d7672c68b22a4ddad9e21ed8126cf2bd1ea6b2b88f595c1c"
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 454,
+        "sha256": "94e708c3f5e64acf85bbe5ad01467a1248faadb73e83b41793087ecced586e8f"
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 17209920,
+        "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 55492,
+        "sha256": "671ecdff1a4241f7d3e0ad21d347ada7d90f673810906727c124972e3ce03465"
+      }
+    ],
+    "sha256": "c7e311e6406cac50c1f1d83dd798de7ee1d8414afa0ada4137d41452065fd9e1"
+  },
+  "kivi_source": {
+    "files": [
+      {
+        "path": "kivi_models/llama3_kivi_collect_data.py",
+        "bytes": 43626,
+        "sha256": "c60b4a4f2860339c65f97667e1b0c2380dbfb5eb2019e5601d2f1bfe06c91d65"
+      },
+      {
+        "path": "kivi_models/llama_kivi.py",
+        "bytes": 39673,
+        "sha256": "9ffac4a107fb6a9265e4e10a5c3e49dd3b079a7944282e69b69093e80756da37"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/gemv.py",
+        "bytes": 10976,
+        "sha256": "f73d388f83ccd765f41c526a7e6a332f928cbba0f6c0b2b8ca73e341fbd3b76a"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/matmul.py",
+        "bytes": 8713,
+        "sha256": "e212072490b99f3e157a04c985f5bbaae4028fb14581de4e1a5029f212ec22bd"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/new_pack.py",
+        "bytes": 8708,
+        "sha256": "3678af0e34a0ba18e5d80a4128acf11d4070667c800a15540a16d07253a4f75e"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/qmodule.py",
+        "bytes": 5323,
+        "sha256": "b75ea47fdcf08f600d7527a094321fcdb9efaa9241566fd4ca1b748639746181"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/setup.py",
+        "bytes": 1151,
+        "sha256": "07d8d6f7c55e58b37b938fe352965824e978345ccab1ad7efcfdeffdd337674a"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/test.py",
+        "bytes": 10170,
+        "sha256": "a8e2c1b1ff91506cb1f9634236f6e0bc43591614f555906d16eac2b6850dc9db"
+      },
+      {
+        "path": "kivi_models/quant/src/quant/timeit_v2.py",
+        "bytes": 9889,
+        "sha256": "ba3820aa0b0bdc8940e92f305a4a84bdefd40b0250f77c80db800e22848af232"
+      }
+    ],
+    "sha256": "975f17d291d21d01a624aef6bbbc5616fdff316637ef2eeeeb8a42c2918d034e"
+  },
+  "kivi_runtime": {
+    "path": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/kivi_models/quant/dist/kivi_gemv-0.0.0-py3.12-linux-x86_64.egg",
+    "bytes": 2746415,
+    "sha256": "acba0a584d89653fd734756d26115e91d95b5351633a12c0f72feb2050744095"
+  },
+  "dataset_manifest": {
+    "narrativeqa": {
+      "rows": 200,
+      "sha256": "5b4aee0080d56b25401604d138a414e20a85b3d34d033ccb6712d5c064660941",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "qasper": {
+      "rows": 200,
+      "sha256": "7d62c2518c6ff704fbe5704cbbcb32b0b35266a6cc0c9433c914553a01930b47",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "multifieldqa_en": {
+      "rows": 150,
+      "sha256": "8a5a25933236b8cab62955528c0b80e86a263ec671963876d5a030b0e6f3a2d2",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "multifieldqa_zh": {
+      "rows": 200,
+      "sha256": "68f44201ae89c3c916f983a4bb43f3a759ff04e4921e9617a957ddd867057fb3",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "hotpotqa": {
+      "rows": 200,
+      "sha256": "cc41d30a9de9c86bbd7c0a947d892a3771373837dfc3a921a2ee2ab27cd282a3",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "2wikimqa": {
+      "rows": 200,
+      "sha256": "97f88aa92248c544e619f3ec315be083daf7e6b40578926032ee0872ac60d229",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "musique": {
+      "rows": 200,
+      "sha256": "e61a8bb9fb36a3037fd57b3a3c6958e60cdfdb4d4841d35e39bceeaab3fbd2f5",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "dureader": {
+      "rows": 200,
+      "sha256": "d0a4bda1db8994119774ac6215d132e4370dfd08522d760331d88f2bd14d1b41",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "gov_report": {
+      "rows": 200,
+      "sha256": "ab99e22893e9a971d09035959917f6d98405edab16ca6d7106fedbef07f9bae9",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "qmsum": {
+      "rows": 200,
+      "sha256": "26326f616ea6368f5de2b4e2303760850e105d40219be3bec70d32709ba9a638",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "multi_news": {
+      "rows": 200,
+      "sha256": "f246f05c1df78ee4ac63df9e35e32be52ce702fa4bf8ef014d97a68c023047f5",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "vcsum": {
+      "rows": 200,
+      "sha256": "6b7f8ab6702b3fea4766ac0921bc2991384e04486060d02fedbe657a35cd6f23",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "trec": {
+      "rows": 200,
+      "sha256": "b5a59c63fca431db4c49095d6ec8decc894c52e0665d2edc90913f852d6b841f",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "triviaqa": {
+      "rows": 200,
+      "sha256": "c42ba8e5c3e713e56f330a8797bdb4e445f4ec2c35b6959c32835fbc01d5ceec",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "samsum": {
+      "rows": 200,
+      "sha256": "39537adcc778761d9eaa1dbcbed5b90daafb2de177c56b98509bb6dc4bffd942",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "lsht": {
+      "rows": 200,
+      "sha256": "b773d84cadb96560fafdf6f2c87e87dd718de1cc00c4aa984bb74a5f7ba83983",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "passage_count": {
+      "rows": 200,
+      "sha256": "d9e51a306bc7e61d939b23dbc6d67b2e47bd54e01a019c86070d1fb037fdf2ca",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "passage_retrieval_en": {
+      "rows": 200,
+      "sha256": "3a894304ebd7090b5d867c685ad0ecdce69c66b1e6406ba970cc9aef2f3c06aa",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "passage_retrieval_zh": {
+      "rows": 200,
+      "sha256": "93b140a4e6357938361766d54161f405b9f9474cb3170201415ccce42f677e54",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "lcc": {
+      "rows": 500,
+      "sha256": "56f6c8b151978d1f20884578184141c97eb04f38354771dee739f183e51c5d73",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    },
+    "repobench-p": {
+      "rows": 500,
+      "sha256": "8933dcf17e1dc0dec21e4b90529ce5eeee9e3dc6e8809e7f5d11f8cbc6707d2b",
+      "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+    }
+  },
+  "limitations": [
+    "Only authentic runnable Llama3+KIVI W0 and Wfinal checkpoints were available; this does not reconstruct Table 6's missing four-by-six grid.",
+    "No genuine human labels were found; agreement remains pending.",
+    "Inference is deterministic; bootstrap intervals quantify task/example sampling, not training-seed variation."
+  ]
+}

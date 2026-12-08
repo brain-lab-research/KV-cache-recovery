@@ -550,6 +550,12 @@ class Qwen3Attention_QJL(nn.Module):
 
         attn_output = attn_output.transpose(1, 2).contiguous().view(bsz, q_len, 4096)
 
+        if self.quant_approx is not None and use_cache:
+            raise RuntimeError(
+                "quant_approx is a training-only surrogate for the full-precision "
+                "cache path and cannot be used with cached generation. Remove it "
+                "before deployment evaluation."
+            )
         if self.quant_approx is not None:
             attn_output = self.quant_approx(attn_output)
             attn_output = attn_output.contiguous()

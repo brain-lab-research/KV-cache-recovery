@@ -1,0 +1,4 @@
+Configuration,Controller,Validator,Parts
+Llama3+QJL,PASS,PASS,50
+Qwen3+KIVI,PASS,PASS,50
+Qwen3+QJL,PASS,PASS,50

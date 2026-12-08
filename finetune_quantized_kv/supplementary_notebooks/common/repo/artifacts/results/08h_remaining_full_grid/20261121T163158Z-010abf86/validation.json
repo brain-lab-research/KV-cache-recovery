@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "cells": 8,
+  "new_cells": 7,
+  "bit_widths": [
+    2,
+    4
+  ],
+  "checkpoint": "W0",
+  "reference": "completed NB08e Llama3+KIVI 4-bit",
+  "reference_source_sha256": "836a599bd082637a635ab6d161278ae9423df451ff5daab037f8b5445b80aded",
+  "new_fit_batch": 64,
+  "reference_fit_batch": 8,
+  "epochs": 100,
+  "cohort_note": "legacy reference retains its original 20-prompt cohort; seven new cells share the frozen tokenizer-common cohort",
+  "comparison_scope": "practical short/long calibration regimes, not a length-only causal effect",
+  "evidence": [
+    {
+      "cell": "llama_kivi",
+      "bits": 2,
+      "source": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/08h_remaining_full_grid/20261121T163158Z-010abf86/paper/llama_kivi/bits2",
+      "validation_sha256": "63377df45cafd12c83aa8f4342f2f80c764d99ff986335782d66533d7bcb285c"
+    },
+    {
+      "cell": "llama_qjl",
+      "bits": 4,
+      "source": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/08h_remaining_full_grid/20261121T163158Z-010abf86/paper/llama_qjl/bits4",
+      "validation_sha256": "8fdb2e47653b32ec9dc91df98d1f754b6888758a1edeaf71cd398fe75199f3ee"
+    },
+    {
+      "cell": "llama_qjl",
+      "bits": 2,
+      "source": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/08h_remaining_full_grid/20261121T163158Z-010abf86/paper/llama_qjl/bits2",
+      "validation_sha256": "54a39dfbfc8124b2489d829627cf61401af4b780226eafad7d5ce765a3765f62"
+    },
+    {
+      "cell": "qwen_kivi",
+      "bits": 4,
+      "source": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/08h_remaining_full_grid/20261121T163158Z-010abf86/paper/qwen_kivi/bits4",
+      "validation_sha256": "71df52f1f1fb056ca9e73c44d6d01eabf5f5cd1eb7fa016f178122ef464e1458"
+    },
+    {
+      "cell": "qwen_kivi",
+      "bits": 2,
+      "source": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/08h_remaining_full_grid/20261121T163158Z-010abf86/paper/qwen_kivi/bits2",
+      "validation_sha256": "d5d6f82848af130955a0efae816311d39a901a4246ec1e920094f60fe143ca43"
+    },
+    {
+      "cell": "qwen_qjl",
+      "bits": 4,
+      "source": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/08h_remaining_full_grid/20261121T163158Z-010abf86/paper/qwen_qjl/bits4",
+      "validation_sha256": "9c35ec0b75550c3ac6067506ae76ffadb4495fda5930ec3d8657e97866c474da"
+    },
+    {
+      "cell": "qwen_qjl",
+      "bits": 2,
+      "source": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/08h_remaining_full_grid/20261121T163158Z-010abf86/paper/qwen_qjl/bits2",
+      "validation_sha256": "92ad9ba169251eb02bff025bc6e2f4acabf455ad326a22a75bf4545d68be5520"
+    }
+  ],
+  "files": [
+    {
+      "name": "paired_contrasts.tex",
+      "sha256": "c2bf46ed6200067216bf8ccedcebeddcac51c8399be2e30c5039d64cbf3a1bc1"
+    },
+    {
+      "name": "forward_summary.tex",
+      "sha256": "a7782135dff9c32e1dc432e1299785f15062ea9f7e39649056fe1cfcb012cdec"
+    },
+    {
+      "name": "paired_contrasts.csv",
+      "sha256": "aa66c8ca301be491ae21745221360f89e16b081a3f8c7392e3a3b02630a9c4e1"
+    },
+    {
+      "name": "forward_summary.csv",
+      "sha256": "a98c0752541b783b6d1664e725db3e5190e7b9fae1950d3b93e35d28d6aadb98"
+    }
+  ]
+}

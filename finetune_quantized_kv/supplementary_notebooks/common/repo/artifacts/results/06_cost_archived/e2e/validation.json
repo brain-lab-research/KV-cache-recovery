@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "profile": "paper",
+  "supported_configuration": "Llama-3.1-8B + KIVI 4/4-bit, group=64, residual=64, N=4",
+  "methods_completed": [
+    "mlp",
+    "lsq"
+  ],
+  "full_table8_grid_replication": false,
+  "reason_full_grid_unavailable": "No authentic runnable checkpoints/assets for all four model×quantizer configurations and all six recovery methods were present.",
+  "end_to_end_boundary": [
+    "model_load_and_trainer_setup",
+    "activation_collection",
+    "surrogate_fit",
+    "recovery_epoch",
+    "deployable_delta_serialization",
+    "deployment_validation"
+  ],
+  "cost_totals": [
+    {
+      "method": "mlp",
+      "identity_sha256": "d3bef405d5d2328976dbe7990136daf9c0ece6aa9d0017ab5d0a720b54b66c2f",
+      "calibration_wall_seconds": 4260.437434831634,
+      "recovery_epoch_wall_seconds": 1249.8287277966738,
+      "validation_wall_seconds": 12278.891234826297,
+      "end_to_end_wall_seconds": 17817.956984948367,
+      "end_to_end_gpu_hours": 4.949432495818991,
+      "peak_allocated_bytes": 51615892992,
+      "peak_reserved_bytes": 57027854336,
+      "delta_bytes": 2369801433,
+      "validation_examples": 1319,
+      "validation_accuracy": 0.4579226686884003,
+      "validation_output_tokens": 228348,
+      "surrogate_present_at_deployment": false
+    },
+    {
+      "method": "lsq",
+      "identity_sha256": "029a2521c600ecb197a0d84e10d8fe53ff4a3ef7f1a660cfd840da2bc1bc1e98",
+      "calibration_wall_seconds": 2157.125976253301,
+      "recovery_epoch_wall_seconds": 1161.648007856682,
+      "validation_wall_seconds": 11909.076067386195,
+      "end_to_end_wall_seconds": 15256.72546075657,
+      "end_to_end_gpu_hours": 4.237979294654603,
+      "peak_allocated_bytes": 67989030400,
+      "peak_reserved_bytes": 73240936448,
+      "delta_bytes": 2369801433,
+      "validation_examples": 1319,
+      "validation_accuracy": 0.45943896891584535,
+      "validation_output_tokens": 228131,
+      "surrogate_present_at_deployment": false
+    }
+  ],
+  "qjl_key_finding": "The checked-in 1024/2048 key fields are sketch dimensions (sign bits per 128-D key vector), yielding 8/16 payload bits per original key scalar before two FP16 norm scalars and residual tails; they are not scalar 4-bit keys.",
+  "qjl_static_projection_bytes_all_layers": 150994944,
+  "surrogate_deployment_policy": "Training-only surrogates are frozen during recovery, absent from the deployable delta, and explicitly removed before hard-cache validation; deployment surrogate overhead is structurally zero.",
+  "published_timing_comparability": "descriptive only; hardware metadata and full-grid raw timings are unavailable",
+  "artifact_sha256": {
+    "run_identity.json": "48eba5594da717577752eea75487efdcc6b07e1274ff048e1e9e46c985a40528",
+    "expected_denominators.csv": "23caed0d22898c00da6fec056313a42880bf3069e1226e66e0543c9b05fcb8ab",
+    "qjl_exact_specification.json": "40587bd91c8e892a472f727ce9ea6cbf1a86ce6d99a74ee6547d0b773f209a2b",
+    "qjl_effective_storage.csv": "32891a767b72ff4b784357e875c841a775a7332a491dd2200a38b16c63854664",
+    "cost_breakdown.csv": "b1fa43368f49ee229a2ad62270f2a9a343b3f4b4f49954f429df0f71c62350c8",
+    "cost_totals.csv": "b1ae3fe9395e0b3dc44a7477d9b793eb3247b59e963ba6478c4b1410cd524aa9",
+    "published_table8_epoch_times_transcribed.csv": "324a611c072e4b54336749045dc971511af3ff4a417b8a54cb8f56d9b37ff022",
+    "supported_vs_published_scope_comparison.csv": "d4409779380097ea8a09dfe279eadad60b10f19e41d0aa1a3f2c5800bd8a06f8"
+  }
+}

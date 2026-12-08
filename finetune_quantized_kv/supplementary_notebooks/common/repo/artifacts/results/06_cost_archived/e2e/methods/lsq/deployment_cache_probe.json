@@ -1,0 +1,167 @@
+{
+  "identity_sha256": "029a2521c600ecb197a0d84e10d8fe53ff4a3ef7f1a660cfd840da2bc1bc1e98",
+  "method": "lsq",
+  "input_tokens": 92,
+  "layers": [
+    {
+      "layer": 0,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 1,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 2,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 3,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 4,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 5,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 6,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 7,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 8,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 9,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 10,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 11,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 12,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 13,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 14,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 15,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 16,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 17,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 18,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 19,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 20,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 21,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 22,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 23,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 24,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 25,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 26,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 27,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 28,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 29,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 30,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    },
+    {
+      "layer": 31,
+      "key_quantized_present": true,
+      "value_quantized_present": true
+    }
+  ]
+}

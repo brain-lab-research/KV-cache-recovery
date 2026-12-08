@@ -1,0 +1,7 @@
+sequence_tokens,key_quantized_prefix_tokens,key_fp16_tail_tokens,value_quantized_prefix_tokens_prefill,value_fp16_tail_tokens_prefill,initial_layer_key_effective_bits_per_scalar,general_layer_key_effective_bits_per_scalar,all_layer_weighted_key_effective_bits_per_scalar,value_effective_bits_per_scalar,combined_kv_effective_bits_per_scalar
+64,0,64,0,64,16.0,16.0,16.0,16.0,16.0
+128,64,64,64,64,16.125,12.125,14.125,10.5,12.3125
+512,448,64,448,64,16.21875,9.21875,12.71875,6.375,9.546875
+2048,1984,64,1984,64,16.2421875,8.4921875,12.3671875,5.34375,8.85546875
+8192,8128,64,8128,64,16.248046875,8.310546875,12.279296875,5.0859375,8.6826171875
+32768,32704,64,32704,64,16.24951171875,8.26513671875,12.25732421875,5.021484375,8.639404296875

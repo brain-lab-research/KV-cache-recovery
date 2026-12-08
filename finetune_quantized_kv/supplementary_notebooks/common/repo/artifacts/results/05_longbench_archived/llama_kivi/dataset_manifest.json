@@ -1,0 +1,107 @@
+{
+  "narrativeqa": {
+    "rows": 200,
+    "sha256": "5b4aee0080d56b25401604d138a414e20a85b3d34d033ccb6712d5c064660941",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "qasper": {
+    "rows": 200,
+    "sha256": "7d62c2518c6ff704fbe5704cbbcb32b0b35266a6cc0c9433c914553a01930b47",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "multifieldqa_en": {
+    "rows": 150,
+    "sha256": "8a5a25933236b8cab62955528c0b80e86a263ec671963876d5a030b0e6f3a2d2",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "multifieldqa_zh": {
+    "rows": 200,
+    "sha256": "68f44201ae89c3c916f983a4bb43f3a759ff04e4921e9617a957ddd867057fb3",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "hotpotqa": {
+    "rows": 200,
+    "sha256": "cc41d30a9de9c86bbd7c0a947d892a3771373837dfc3a921a2ee2ab27cd282a3",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "2wikimqa": {
+    "rows": 200,
+    "sha256": "97f88aa92248c544e619f3ec315be083daf7e6b40578926032ee0872ac60d229",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "musique": {
+    "rows": 200,
+    "sha256": "e61a8bb9fb36a3037fd57b3a3c6958e60cdfdb4d4841d35e39bceeaab3fbd2f5",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "dureader": {
+    "rows": 200,
+    "sha256": "d0a4bda1db8994119774ac6215d132e4370dfd08522d760331d88f2bd14d1b41",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "gov_report": {
+    "rows": 200,
+    "sha256": "ab99e22893e9a971d09035959917f6d98405edab16ca6d7106fedbef07f9bae9",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "qmsum": {
+    "rows": 200,
+    "sha256": "26326f616ea6368f5de2b4e2303760850e105d40219be3bec70d32709ba9a638",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "multi_news": {
+    "rows": 200,
+    "sha256": "f246f05c1df78ee4ac63df9e35e32be52ce702fa4bf8ef014d97a68c023047f5",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "vcsum": {
+    "rows": 200,
+    "sha256": "6b7f8ab6702b3fea4766ac0921bc2991384e04486060d02fedbe657a35cd6f23",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "trec": {
+    "rows": 200,
+    "sha256": "b5a59c63fca431db4c49095d6ec8decc894c52e0665d2edc90913f852d6b841f",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "triviaqa": {
+    "rows": 200,
+    "sha256": "c42ba8e5c3e713e56f330a8797bdb4e445f4ec2c35b6959c32835fbc01d5ceec",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "samsum": {
+    "rows": 200,
+    "sha256": "39537adcc778761d9eaa1dbcbed5b90daafb2de177c56b98509bb6dc4bffd942",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "lsht": {
+    "rows": 200,
+    "sha256": "b773d84cadb96560fafdf6f2c87e87dd718de1cc00c4aa984bb74a5f7ba83983",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "passage_count": {
+    "rows": 200,
+    "sha256": "d9e51a306bc7e61d939b23dbc6d67b2e47bd54e01a019c86070d1fb037fdf2ca",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "passage_retrieval_en": {
+    "rows": 200,
+    "sha256": "3a894304ebd7090b5d867c685ad0ecdce69c66b1e6406ba970cc9aef2f3c06aa",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "passage_retrieval_zh": {
+    "rows": 200,
+    "sha256": "93b140a4e6357938361766d54161f405b9f9474cb3170201415ccce42f677e54",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "lcc": {
+    "rows": 500,
+    "sha256": "56f6c8b151978d1f20884578184141c97eb04f38354771dee739f183e51c5d73",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  },
+  "repobench-p": {
+    "rows": 500,
+    "sha256": "8933dcf17e1dc0dec21e4b90529ce5eeee9e3dc6e8809e7f5d11f8cbc6707d2b",
+    "features": "{'input': Value(dtype='string', id=None), 'context': Value(dtype='string', id=None), 'answers': [Value(dtype='string', id=None)], 'length': Value(dtype='int32', id=None), 'dataset': Value(dtype='string', id=None), 'language': Value(dtype='string', id=None), 'all_classes': [Value(dtype='string', id=None)], '_id': Value(dtype='string', id=None)}"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "cell": "llama_kivi",
+  "bits": 2,
+  "source": "reviewer_results/08h_remaining_full_grid/20261121T162229Z-b447df9e/smoke/llama_kivi/bits2",
+  "validation_sha256": "ff5ef34245c1df0eeb4abc0f0fa35964426631ad9c9e5d61307592579f93d650",
+  "worker_sha256": "7598b58c7fe0801834eaecec538fbe77f425713bb7642025ee0a3cc03c0b113f",
+  "source_package_manifest_sha256": "62077f3bfbd34d55046e7d573ed0e87f13d2671a1dab084504f2560142caf43d"
+}

@@ -1,0 +1,11 @@
+{
+  "config": "qwen_qjl",
+  "finished_unix": 1794146287.4433513,
+  "gpu": "2",
+  "phase": "calibrate",
+  "pid": 98645,
+  "profile": "paper",
+  "script_sha256": "021455ffd2f7052d9e3a8a8157a82c85d15cf44a592bb0210c9df10275c8cca5",
+  "started_unix": 1794133770.7151048,
+  "status": "PASS"
+}
