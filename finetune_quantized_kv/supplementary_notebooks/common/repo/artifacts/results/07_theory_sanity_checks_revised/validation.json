@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "scope": "CPU scalar sanity checks with exact integrals and deterministic envelopes",
+  "distribution": "Uniform[-1,1], density 1/2",
+  "neural_network_measurement": false,
+  "numerical_checks": [
+    "exact MSE vs adaptive quadrature",
+    "exact derivative energy vs quadrature",
+    "old-grid sampling audit",
+    "three bounded-error trajectories",
+    "exact STE forward and prescribed backward"
+  ],
+  "files": [
+    {
+      "name": "uniform_vs_distributional.csv",
+      "sha256": "319de6181f7685b01548c48a25b09351242d8c20c83cf64e6bc91aad6ecce026"
+    },
+    {
+      "name": "value_vs_derivative_exact.csv",
+      "sha256": "c50770e7d0d454fb94d435518d7e38318b6340fbd47a6df6f4155e6d3d0ff962"
+    },
+    {
+      "name": "old_oscillation_sampling_and_bounds.csv",
+      "sha256": "2c61f7d8d7c0d5399ab3858f290ad3be0a11d953a93f04d686b5140699f9196b"
+    },
+    {
+      "name": "stationarity_summary.csv",
+      "sha256": "08b89886552622c71e25b4b8c8c47c49bfe76b66c14fc605d6a91bcb31ab11ce"
+    },
+    {
+      "name": "stationarity_trajectories.csv",
+      "sha256": "d07d8f98994b96f43a53b6811baf71ccac0636cdde1c589d656f192c14f243f7"
+    },
+    {
+      "name": "ste_forward_backward.csv",
+      "sha256": "16dc264d3158420d1146e195ecd3fcfeb53737ad0ed714e1b5cbe38abea526b3"
+    },
+    {
+      "name": "uniform_vs_distributional.png",
+      "sha256": "472667121c12ede0470af1c63612f17eba28913194de060ec4ea17e5685c6db6"
+    }
+  ]
+}

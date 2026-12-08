@@ -1,0 +1,220 @@
+{
+  "expected_parts": 50,
+  "fit_seconds_by_method": {
+    "lsq": 1023.6668011061847,
+    "mlp": 10784.27379988879
+  },
+  "identity": {
+    "calibration_indices": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1032,
+      1033,
+      1034,
+      1035,
+      1036,
+      1037,
+      1038,
+      1039,
+      1040,
+      1041,
+      1042,
+      1043,
+      1044,
+      1045,
+      1046,
+      1047,
+      1048,
+      1049
+    ],
+    "config": {
+      "batch_size": 8,
+      "calibration_indices": [
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1040,
+        1041,
+        1042,
+        1043,
+        1044,
+        1045,
+        1046,
+        1047,
+        1048,
+        1049
+      ],
+      "fit_epochs": 100,
+      "learning_rate": 0.0001,
+      "max_calibration_tokens": 300,
+      "profile": "paper",
+      "reportable": true
+    },
+    "dataset_arrow": {
+      "bytes": 3965528,
+      "path": "datasets/gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866/gsm8k-train.arrow",
+      "sha256": "6146bca074f4c6c5e07de7e96cc968adab3833dbdafeda21830f27558eea3d9b"
+    },
+    "git_commit": "a74ddb9f03cc2ca3f396e83cbb100a1f7f3b6cd6",
+    "native_runtime": {
+      "cuda_qjl_gqa_score": {
+        "basename": "cuda_qjl_gqa_score.cpython-312-x86_64-linux-gnu.so",
+        "bytes": 1026352,
+        "origin": "/app/app_cp/app/llm-compression/.venv/lib/python3.12/site-packages/combined_cuda_extensions-0.0.0-py3.12-linux-x86_64.egg/cuda_qjl_gqa_score.cpython-312-x86_64-linux-gnu.so",
+        "sha256": "e5fcee40407424cdd101831fa95019de4054f4d38417190aa2f49e8fa91e235f"
+      },
+      "cuda_qjl_quant": {
+        "basename": "cuda_qjl_quant.cpython-312-x86_64-linux-gnu.so",
+        "bytes": 1154776,
+        "origin": "/app/app_cp/app/llm-compression/.venv/lib/python3.12/site-packages/combined_cuda_extensions-0.0.0-py3.12-linux-x86_64.egg/cuda_qjl_quant.cpython-312-x86_64-linux-gnu.so",
+        "sha256": "846f621e3abfc520cdf0dcc0366c5eef684672e91ba51da3af1fffce46c46bb1"
+      },
+      "cuda_qjl_score": {
+        "basename": "cuda_qjl_score.cpython-312-x86_64-linux-gnu.so",
+        "bytes": 915624,
+        "origin": "/app/app_cp/app/llm-compression/.venv/lib/python3.12/site-packages/combined_cuda_extensions-0.0.0-py3.12-linux-x86_64.egg/cuda_qjl_score.cpython-312-x86_64-linux-gnu.so",
+        "sha256": "c238eb54e5e9c49acca92798add13ebabd661724f5cf50a17aebd444d01e7d59"
+      },
+      "quantization": {
+        "basename": "quantization.cpython-312-x86_64-linux-gnu.so",
+        "bytes": 747200,
+        "origin": "/app/app_cp/app/llm-compression/.venv/lib/python3.12/site-packages/combined_cuda_extensions-0.0.0-py3.12-linux-x86_64.egg/quantization.cpython-312-x86_64-linux-gnu.so",
+        "sha256": "2cad3baced8e4f8be2f4f48d873b6b9611fe8d0122c8eeb5f07785ae9a44013b"
+      }
+    },
+    "script_sha256": "021455ffd2f7052d9e3a8a8157a82c85d15cf44a592bb0210c9df10275c8cca5",
+    "seed": 20261025,
+    "source_hashes": {
+      "finetune_quantized_kv/approx_finetuner.py": "e77e5acad9c5c3a1d7b6e27be53bfcbe13a526e8b7ae5fa11aae892bf124101c",
+      "finetune_quantized_kv/common_utils.py": "0baaa0675dfedf84d355f7a0edf1ac0cfa1bba4439f8de0c02a29566c733fd1a",
+      "finetune_quantized_kv/gsm8k_utils.py": "d17eaeb22598cedc8a8c546aef452baa6d3f4fbd591a149722cc435988400cff",
+      "finetune_quantized_kv/kivi_linear_qwen3_finetune.py": "90f63e4371fac70ca3ee21a57e87bda25208cc34f5e43e41cda9ae118ab16b0c",
+      "finetune_quantized_kv/kivi_lsq_qwen3_finetune.py": "6097bff1d63c1bf19981f1a4fb83e89a695a5767ffa5b1a66097275ad9ae96ff",
+      "finetune_quantized_kv/simple_finetuner.py": "dcaae86b199bf586eef9243ffb70c343adeafb9beacff54a34d6f7fa53155432",
+      "qjl_models/qjl_kernel/matmul.py": "7f6365897c6b6d8889af6e6e549d2f14700ec21f8fcf238f07cdebe849d265fe",
+      "qjl_models/qjl_kernel/new_pack.py": "f619f16b5d15ef74685f74e4c699c89e99affa648395080172cc40ce569f12a8",
+      "qjl_models/qjl_kernel/qjl_kernel.py": "37f947ae5920856870cabc0630c435ebcfdffb0eed292cd3cdb0dc1731c7319e",
+      "qjl_models/qwen3_qjl_collect_data.py": "ce1215fd558bd1d5426903fa8db1708a72ea8e7e89ef2370c41be4e5bb796ce9",
+      "qjl_models/utils_qjl.py": "454daef1b57c84d673057a1ad671ff47bd63f2169204f5a217dcad3536742b60"
+    },
+    "spec": {
+      "attention_dim": 4096,
+      "base_snapshot": "models--Qwen--Qwen3-4B-Instruct-2507/snapshots/cdbee75f17c01a7cc42f958dc650907174af0554",
+      "bits": 4,
+      "model_family": "qwen",
+      "name": "qwen_qjl",
+      "quantizer": "qjl",
+      "target_layers": [
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    "version": 2
+  },
+  "parts": 50,
+  "status": "PASS",
+  "surrogates": {
+    "lsq_layer_32.pt": {
+      "bytes": 16803325,
+      "sha256": "2890ac5bc30483f878a1214b70402da6677c9cb8041ce270b92e2d9e62d3864c"
+    },
+    "lsq_layer_33.pt": {
+      "bytes": 16803325,
+      "sha256": "2b3d14d2205c6c5cde25480de52689594fcb7c20b63a0034be461c0cc8197fb3"
+    },
+    "lsq_layer_34.pt": {
+      "bytes": 16803325,
+      "sha256": "7c612cf2361d567c9ea2663c266f2dc4d1138cf2b2c17181a8505df40b7af0e2"
+    },
+    "lsq_layer_35.pt": {
+      "bytes": 16803325,
+      "sha256": "ad3cf620962c08cfe4a03f355e45d16f5fb5cb09244bffdf3a9521b0ef277b84"
+    },
+    "mlp_layer_32.pt": {
+      "bytes": 671174141,
+      "sha256": "f3bc5876ed36dccd0f59d4954656591d10a43d390f0ff1c73dd9a236873f4ed6"
+    },
+    "mlp_layer_33.pt": {
+      "bytes": 671174141,
+      "sha256": "a66631bca50acce7048797ec1a7f00547cd81c3e2aeac5affc2e3db64139060a"
+    },
+    "mlp_layer_34.pt": {
+      "bytes": 671174141,
+      "sha256": "ea66b9ad432a38f09974b4a1c7ec01363d523d7568959dcf18908132d6ed413e"
+    },
+    "mlp_layer_35.pt": {
+      "bytes": 671174141,
+      "sha256": "ce6f687b5692d123031b41bafe89c97de0e04adc056025ab4d76dc6796027ed5"
+    }
+  },
+  "timing_boundary": "prompt-disjoint tensor assembly + module/optimizer construction + all train/validation epochs + final freeze; excludes evidence I/O/hash/GC"
+}

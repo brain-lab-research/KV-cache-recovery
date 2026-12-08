@@ -1,0 +1,30 @@
+{
+  "identity_sha256": "d3bef405d5d2328976dbe7990136daf9c0ece6aa9d0017ab5d0a720b54b66c2f",
+  "method": "mlp",
+  "stage": "model_load_and_trainer_setup",
+  "status": "PASS",
+  "error": null,
+  "wall_seconds": 18.455843908712268,
+  "cpu_seconds": 18.464702621,
+  "gpu_hours": 0.00512662330797563,
+  "baseline_allocated_bytes": 0,
+  "baseline_reserved_bytes": 0,
+  "peak_allocated_bytes": 18973540352,
+  "peak_reserved_bytes": 20411580416,
+  "incremental_peak_allocated_bytes": 18973540352,
+  "incremental_peak_reserved_bytes": 20411580416,
+  "result_disk_bytes_before": 455,
+  "result_disk_bytes_after": 455,
+  "max_process_rss_kib": 20312952,
+  "total_parameters": 8030261248,
+  "total_parameter_bytes": 18856099840,
+  "trainable_parameters": 592449536,
+  "trainable_names": [
+    "lm_head.weight",
+    "model.layers.28.self_attn.o_proj.weight",
+    "model.layers.29.self_attn.o_proj.weight",
+    "model.layers.30.self_attn.o_proj.weight",
+    "model.layers.31.self_attn.o_proj.weight",
+    "model.norm.weight"
+  ]
+}

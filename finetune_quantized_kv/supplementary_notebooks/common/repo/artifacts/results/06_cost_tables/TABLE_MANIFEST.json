@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "source_manifest_sha256": "d30a7ab827a9509e7b9ee458f031d2c0646d4ae66394beecb5753adbdfcd3ccd",
+  "description": "Tables recomputed from archived timing stages and source-derived QJL formulas.",
+  "files": [
+    {
+      "name": "full_lifecycle.csv",
+      "sha256": "2796d2a0470b6b33e178f5e1c13925fa5fe429ff4d35323c1c15cc04dce13a27"
+    },
+    {
+      "name": "stage_breakdown.csv",
+      "sha256": "c2725a7d43bb1a0cf6f3579f432773ca9dae8213de58ef584d5fd9e8a309f07b"
+    },
+    {
+      "name": "calibration_costs.csv",
+      "sha256": "e391fdba35e51b6a33b68782242cc001bf066bbd24e61a70d02e9a8907364893"
+    },
+    {
+      "name": "calibration_validation.csv",
+      "sha256": "091a7a7da03c2c8a85f1b5dcf24a1fbe75b84c457878a4c8522e364887b6d05d"
+    },
+    {
+      "name": "qjl_storage_32768.csv",
+      "sha256": "1efda5e62bad4dfefdf9b726ade255d16a82434c4d49db31b178b89a0e4963b5"
+    },
+    {
+      "name": "qjl_storage_by_length.csv",
+      "sha256": "ec48835e947a71a7f1420e1cc5058ce0a36caea9b091145d56350f9a1437a525"
+    }
+  ]
+}

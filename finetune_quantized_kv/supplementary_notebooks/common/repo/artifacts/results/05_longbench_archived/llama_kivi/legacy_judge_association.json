@@ -1,0 +1,9 @@
+{
+  "n_task_aggregates": 577,
+  "n_task_aggregates_with_judge": 575,
+  "n_artifacts": 21,
+  "spearman_f1_vs_judge": 0.7079862533946976,
+  "kendall_f1_vs_judge": 0.5227662292727009,
+  "exact_rouge_duplicate_fraction": 1.0,
+  "scope": "descriptive association among legacy task aggregates; not human agreement and not official rescoring"
+}

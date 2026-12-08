@@ -1,0 +1,11 @@
+{
+  "config": "qwen_kivi",
+  "finished_unix": 1794147723.2029877,
+  "gpu": "1",
+  "phase": "calibrate",
+  "pid": 98651,
+  "profile": "paper",
+  "script_sha256": "021455ffd2f7052d9e3a8a8157a82c85d15cf44a592bb0210c9df10275c8cca5",
+  "started_unix": 1794133771.2270813,
+  "status": "PASS"
+}

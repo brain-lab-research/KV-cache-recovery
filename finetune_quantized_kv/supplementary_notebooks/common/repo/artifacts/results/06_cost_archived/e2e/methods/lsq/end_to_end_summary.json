@@ -1,0 +1,16 @@
+{
+  "method": "lsq",
+  "identity_sha256": "029a2521c600ecb197a0d84e10d8fe53ff4a3ef7f1a660cfd840da2bc1bc1e98",
+  "calibration_wall_seconds": 2157.125976253301,
+  "recovery_epoch_wall_seconds": 1161.648007856682,
+  "validation_wall_seconds": 11909.076067386195,
+  "end_to_end_wall_seconds": 15256.72546075657,
+  "end_to_end_gpu_hours": 4.237979294654603,
+  "peak_allocated_bytes": 67989030400,
+  "peak_reserved_bytes": 73240936448,
+  "delta_bytes": 2369801433,
+  "validation_examples": 1319,
+  "validation_accuracy": 0.45943896891584535,
+  "validation_output_tokens": 228131,
+  "surrogate_present_at_deployment": false
+}

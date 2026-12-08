@@ -1,5 +1,6 @@
 import os
 import time
+from contextlib import contextmanager
 from dataclasses import dataclass
 from typing import List, Optional, Dict, Any, Callable
 
@@ -7,6 +8,32 @@ import numpy as np
 import torch
 from torch.utils.data import DataLoader, Subset
 from tqdm.auto import tqdm
+
+
+@contextmanager
+def deployment_quantizer_only(model):
+    """Temporarily remove training-only cache-path surrogates.
+
+    Recovery trains with ``use_cache=False``, where ``quant_approx`` receives
+    the full-precision attention output and stands in for the quantizer.  A
+    cached generation instead already computes the deployed quantized output;
+    applying the surrogate there would evaluate ``f(Q(z))`` rather than the
+    deployed model ``Q(z)``.  Always restore the exact modules, including when
+    generation raises.
+    """
+
+    removed = []
+    try:
+        layers = getattr(getattr(model, "model", None), "layers", ())
+        for layer in layers:
+            attn = getattr(layer, "self_attn", None)
+            if attn is not None and hasattr(attn, "quant_approx"):
+                removed.append((attn, attn.quant_approx))
+                attn.quant_approx = None
+        yield
+    finally:
+        for attn, quant_approx in removed:
+            attn.quant_approx = quant_approx
 
 
 @dataclass
@@ -176,15 +203,16 @@ class GenericCausalLMTrainer:
             max_new_tokens = self.args.max_new_tokens
 
         self.model.eval()
-        with torch.no_grad():
-            inputs = self.tokenizer(prompt, return_tensors="pt").to(self.device)
-            out = self.model.generate(
-                **inputs,
-                max_new_tokens=max_new_tokens,
-                pad_token_id=self.tokenizer.pad_token_id,
-                eos_token_id=self.tokenizer.eos_token_id,
-                use_cache=True,
-            )
+        with deployment_quantizer_only(self.model):
+            with torch.no_grad():
+                inputs = self.tokenizer(prompt, return_tensors="pt").to(self.device)
+                out = self.model.generate(
+                    **inputs,
+                    max_new_tokens=max_new_tokens,
+                    pad_token_id=self.tokenizer.pad_token_id,
+                    eos_token_id=self.tokenizer.eos_token_id,
+                    use_cache=True,
+                )
         gen_ids = out[0][inputs["input_ids"].shape[1]:]
         text = self.tokenizer.decode(gen_ids, skip_special_tokens=True)
         return text.strip()

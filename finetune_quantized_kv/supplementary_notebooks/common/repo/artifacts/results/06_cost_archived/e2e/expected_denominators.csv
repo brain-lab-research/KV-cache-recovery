@@ -1,0 +1,5 @@
+stage,expected_examples,max_new_tokens,expected_layers,epochs_per_layer,epochs
+activation_collection,50.0,300.0,,,
+surrogate_fit,,,4.0,100.0,
+recovery,250.0,,,,1.0
+deployment_validation,1319.0,300.0,,,

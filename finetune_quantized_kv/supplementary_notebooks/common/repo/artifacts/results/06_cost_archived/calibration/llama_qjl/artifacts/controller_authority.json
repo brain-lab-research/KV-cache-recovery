@@ -1,0 +1,8 @@
+{
+  "authority_token_sha256": "9e366c101f81bde4b078da3d3d1516d656a681ebe62b6194ca8d22a6d1f925f7",
+  "controller_pid": 98627,
+  "runner_parent_pid": 98627,
+  "runner_pid": 98707,
+  "script_sha256": "021455ffd2f7052d9e3a8a8157a82c85d15cf44a592bb0210c9df10275c8cca5",
+  "status": "PASS"
+}

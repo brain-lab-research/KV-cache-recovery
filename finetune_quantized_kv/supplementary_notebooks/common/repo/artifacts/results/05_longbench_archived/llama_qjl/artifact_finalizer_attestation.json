@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "version": 1,
+  "policy_name": "llama_qjl_longbench_artifact_finalizer_v1",
+  "policy_file_sha256": "f6f8a6a81cf411b65750ad941f1a813168c50060053f0e712495847370e1e032",
+  "finalizer_file_sha256": "d7bcbf8375f1dcf510a5520ad2c00c92681934532136b19109815f3ca976c1f9",
+  "source_root": "reviewer_results/05_longbench_official_metrics_llama_qjl_v1/paper",
+  "destination_root": "reviewer_results/05_longbench_official_metrics_llama_qjl_v1/paper_finalized_v2",
+  "destination_note": "New artifact-only finalized root; source generation artifacts remain immutable.",
+  "source_base_identity_sha256": "a59ac48fe2352cb0c05438d00b74fbd4033e7532adb98bd43afddfc8af4271cf",
+  "source_part_inventory_sha256": "87a5fc71a9adb8545299262b00e0d5edc5df8fa5723173b2822e4bdf1211c617",
+  "provenance": {
+    "kind": "llama_two_lane_production",
+    "assignment_file_sha256": "b4c129d0d3e6f17831e90ded05d21d8ec1ad268815ef45b8284d9d2f50cf73eb",
+    "assignment_self_sha256": "97ee279d6b47f40461a5596a03c4816fadfe96788f53060ac3040c4adf4f6896",
+    "canonical_existing_parts": 2562,
+    "covered_generated_parts": 6938,
+    "attested_execution_parts": 7150,
+    "jobs": 72,
+    "attested_missing_sha256": "f3bcfda8a3d9619dc3516cd6f36e526005d15218b1f3e5900676e5636e439088",
+    "lanes": [
+      {
+        "lane": 0,
+        "completion_file_sha256": "64b01542e2082dd3add32e38e9f8ab6169e7b833b076fd78ab4fdf707316ade4",
+        "completion_self_sha256": "d301a05d946a7e69358042bcac48bc42b14bf8f46cf4ededc9592880c7e3797d",
+        "job_count": 36,
+        "assigned_missing_count": 3469,
+        "assigned_missing_sha256": "83ce6ed8ee07d7d92d1a2e0aacb13c323dcfb1e969e03460b649a15ea8eca2ca"
+      },
+      {
+        "lane": 1,
+        "completion_file_sha256": "132bbc6fe2c830d48aebc02d55bf4683feb8097494e07c2cd5a7a270aefc27b2",
+        "completion_self_sha256": "85c97be7f742fae4fca24ca22ecea1bdecc7219c1a58f84210bf430efcc9f7b9",
+        "job_count": 36,
+        "assigned_missing_count": 3469,
+        "assigned_missing_sha256": "3751f44902a943fd0c061552f5f978c868dd3518a9993ace5ca63f1f6f1f898e"
+      }
+    ]
+  },
+  "generated_at_unix": 1793793369.552962,
+  "scope": "artifact-only; no model loading, GPU use, or text generation",
+  "sha256": "da686c0bd9e832cd9a112b11389108a5dd90bba93f9ff394ff1ea77f3cdc5175"
+}

@@ -303,6 +303,8 @@ class LlamaAttention_KIVI(nn.Module):
 
         kv_seq_len = key_states.shape[-2]
         past_kv_len = 0
+        reference_key_states = None
+        reference_value_states = None
         if past_key_value is not None and use_cache:
             past_kv_len = past_key_value[-1]
             kv_seq_len += past_kv_len
@@ -313,6 +315,12 @@ class LlamaAttention_KIVI(nn.Module):
         )
 
         if past_key_value is not None and use_cache:
+            if len(past_key_value) not in (9, 11):
+                raise ValueError(
+                    "KIVI cache must contain 9 states normally or 11 states "
+                    f"while reference logging is enabled, got {len(past_key_value)}"
+                )
+
             (
                 key_states_quant_trans,
                 key_states_full,
@@ -322,7 +330,30 @@ class LlamaAttention_KIVI(nn.Module):
                 value_states_full,
                 value_scale,
                 value_mn,
-            ) = past_key_value[:-1]
+            ) = past_key_value[:8]
+
+            if len(past_key_value) == 11:
+                reference_key_states = past_key_value[8]
+                reference_value_states = past_key_value[9]
+            elif self.log_data:
+                raise RuntimeError(
+                    "Reference logging was enabled after the cached sequence started. "
+                    "Start a fresh prefill with log_data=True so the full-precision "
+                    "reference K/V history can be retained."
+                )
+
+            if self.log_data:
+                reference_key_states = torch.cat(
+                    [reference_key_states, key_states], dim=2
+                )
+                reference_value_states = torch.cat(
+                    [reference_value_states, value_states], dim=2
+                )
+                if reference_key_states.shape[-2] != kv_seq_len:
+                    raise RuntimeError(
+                        "Full-precision reference cache length does not match the KIVI cache: "
+                        f"{reference_key_states.shape[-2]} != {kv_seq_len}"
+                    )
 
             attn_bias = self._compute_attn_bias(
                 attention_mask,
@@ -426,27 +457,11 @@ class LlamaAttention_KIVI(nn.Module):
                 attn_output_log = attn_output.reshape(bsz, q_len, self.hidden_size)
                 self.quantized_attn_embs.append(attn_output_log.to(hidden_states.dtype))
 
-                k_tail_exp = repeat_kv(key_states, self.num_key_value_groups)
-                v_tail_exp = repeat_kv(value_states, self.num_key_value_groups)
-                tail_kv_len = key_states.shape[2]
-
-                tail_attn_bias = self._compute_attn_bias(
-                    attention_mask,
-                    bsz=bsz,
-                    q_len=q_len,
-                    kv_seq_len=tail_kv_len,
-                    dtype=query_states.dtype,
-                    device=query_states.device,
-                    past_kv_len=0
-                    if tail_kv_len == q_len
-                    else tail_kv_len - q_len,
-                )
-
                 full_attn_output = F.scaled_dot_product_attention(
                     query_states,
-                    k_tail_exp,
-                    v_tail_exp,
-                    attn_mask=tail_attn_bias,
+                    repeat_kv(reference_key_states, self.num_key_value_groups),
+                    repeat_kv(reference_value_states, self.num_key_value_groups),
+                    attn_mask=attn_bias,
                     dropout_p=self.attention_dropout if self.training else 0.0,
                     is_causal=False,
                 )
@@ -571,16 +586,11 @@ class LlamaAttention_KIVI(nn.Module):
 
                 attn_output = attn_output.to(hidden_states.dtype)
 
-            if self.log_data:
-                attn_output_log = (
-                    attn_output.transpose(1, 2)
-                    .contiguous()
-                    .reshape(bsz, q_len, self.hidden_size)
-                )
-                self.quantized_attn_embs.append(attn_output_log.to(hidden_states.dtype))
-                self.original_attn_embs.append(attn_output_log.clone())
-
             if use_cache:
+                if self.log_data:
+                    reference_key_states = key_states
+                    reference_value_states = value_states
+
                 if key_states.shape[-2] % self.residual_length != 0:
                     if key_states.shape[-2] < self.residual_length:
                         key_states_quant = None
@@ -636,8 +646,8 @@ class LlamaAttention_KIVI(nn.Module):
                 value_scale = None
                 value_mn = None
 
-        past_key_value = (
-            (
+        if use_cache:
+            cache_states = (
                 key_states_quant_trans,
                 key_states_full,
                 key_scale_trans,
@@ -646,11 +656,16 @@ class LlamaAttention_KIVI(nn.Module):
                 value_states_full,
                 value_scale,
                 value_mn,
-                kv_seq_len,
             )
-            if use_cache
-            else None
-        )
+            if self.log_data:
+                if reference_key_states is None or reference_value_states is None:
+                    raise RuntimeError(
+                        "Reference logging requires a full-precision K/V cache."
+                    )
+                cache_states += (reference_key_states, reference_value_states)
+            past_key_value = (*cache_states, kv_seq_len)
+        else:
+            past_key_value = None
 
         attn_output = (
             attn_output.transpose(1, 2)
@@ -658,6 +673,12 @@ class LlamaAttention_KIVI(nn.Module):
             .view(bsz, q_len, self.num_heads * self.head_dim)
         )
 
+        if self.quant_approx is not None and use_cache:
+            raise RuntimeError(
+                "quant_approx is a training-only surrogate for the full-precision "
+                "cache path and cannot be used with cached generation. Remove it "
+                "before deployment evaluation."
+            )
         if self.quant_approx is not None:
             attn_output = self.quant_approx(attn_output)
             attn_output = attn_output.contiguous()

@@ -1,0 +1,35 @@
+{
+  "head_dim": 128,
+  "layers": 32,
+  "kv_heads": 8,
+  "initial_layers_count": 16,
+  "general_key_sketch_dimension_bits_per_vector": 1024,
+  "initial_key_sketch_dimension_bits_per_vector": 2048,
+  "key_token_group_size": 32,
+  "value_feature_group_size": 32,
+  "value_scalar_bits": 4,
+  "buffer_tokens": 64,
+  "outlier_count_general": 0,
+  "outlier_count_initial": 0,
+  "key_norm_tensors": [
+    "key_states_norm FP16",
+    "key_outliers_norm FP16 even with zero outliers"
+  ],
+  "key_bias_tensor": "absent because center_keys=False in llama3_qjl.py",
+  "projection_buffers_per_sketch": 3,
+  "projection_dtype_bits": 32,
+  "projection_note": "proj_dir, proj_dir_score, and contiguous proj_dir_quant are all resident; both general and initial sketches are instantiated in every layer",
+  "source_sha256": {
+    "qjl_models/llama3_qjl.py": "d39db13603798efefa3200703d4dea5e5c39217c01fdf535f05f56452a2690fe",
+    "qjl_models/utils_qjl.py": "454daef1b57c84d673057a1ad671ff47bd63f2169204f5a217dcad3536742b60",
+    "qjl_models/qjl_kernel/new_pack.py": "f619f16b5d15ef74685f74e4c699c89e99affa648395080172cc40ce569f12a8",
+    "qjl_models/qjl_kernel/csrc/qjl_quant_kernel.cu": "d13c50c5f98107f2a0f5177fa377bce5c793431b051bd12a4d13b111aac0d549"
+  },
+  "static_projection_bytes_per_layer": 4718592,
+  "static_projection_bytes_all_layers": 150994944,
+  "excluded_host_object_overhead": [
+    "Python QJLKeyQuantizer objects",
+    "Python integer sequence counters"
+  ],
+  "streaming_value_tail_note": "After prefill, value quantization advances at key-group boundaries; the full-precision value tail therefore ranges from 64 to 95 tokens. The table is exact for a one-shot prefill at the stated length."
+}

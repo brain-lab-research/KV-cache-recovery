@@ -1,0 +1,583 @@
+{
+  "version": 1,
+  "source_root": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/09_full_2bit_gsm8k_generation/paper/runtime_v3/calibration_parts",
+  "source_identity": {
+    "version": 1,
+    "config": {
+      "profile": "paper",
+      "reportable_as_full_repeated_evaluation": true,
+      "bits": 2,
+      "group_size": 64,
+      "residual_length": 64,
+      "n_layers": 16,
+      "calibration_examples": 50,
+      "calibration_max_new_tokens": 300,
+      "calibration_epochs": 100,
+      "calibration_batch_size": 8,
+      "train_examples": 250,
+      "eval_examples": 1319,
+      "recovery_global_batch_size": 8,
+      "generation_max_new_tokens": 300,
+      "recovery_learning_rate": 1e-05,
+      "calibration_learning_rate": 0.0001,
+      "seeds": [
+        11,
+        17,
+        23,
+        31,
+        43,
+        59,
+        71,
+        83,
+        97,
+        109
+      ],
+      "bootstrap_draws": 10000
+    },
+    "snapshot": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/models/models--unsloth--Llama-3.1-8B-Instruct/snapshots/4699cc75b550f9c6f3173fb80f4703b62d946aa5",
+    "snapshot_fingerprint": {
+      "files": [
+        {
+          "path": "model-00001-of-00004.safetensors",
+          "bytes": 4976698672,
+          "sha256": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668"
+        },
+        {
+          "path": "model-00002-of-00004.safetensors",
+          "bytes": 4999802720,
+          "sha256": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15"
+        },
+        {
+          "path": "model-00003-of-00004.safetensors",
+          "bytes": 4915916176,
+          "sha256": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa"
+        },
+        {
+          "path": "model-00004-of-00004.safetensors",
+          "bytes": 1168138808,
+          "sha256": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b"
+        }
+      ],
+      "sha256": "c23638b7b861bf4c27a0904e4b757fb7a089f928ad8cae56136be303a273cb4a"
+    },
+    "method_fingerprint": {
+      "protocol_revision": 3,
+      "notebook_source_sha256": "3472aff722078b80e297c7d7f2aa7a7afff12b6be77a76fcf8e2c96461a8b9ce",
+      "kivi_source_sha256": "40b7e89a73a6b8b2d86c8c3be05a927730e02d25924d7b30131e5ef65bf46b2b",
+      "lsq_definition_sha256": "0310ea1e64f1d8a31ec6dc47e5e7c601b58a2a1d252b62a8dc4952971d8e16b3",
+      "kivi_runtime_sha256": "137d7bc428ca45df1606ef87cb7d4ecde89efa007c12e3cf2152766d2f75258e",
+      "runtime_local_gsm8k_arrow_sha256": "90290714870b3881928188b750d7a8274f73e25cbbf9c6522d46c8528314c8f7"
+    },
+    "runtime_identity": {
+      "python": "3.12.3",
+      "torch": "2.7.0+cu126",
+      "numpy": "2.3.3",
+      "scipy": "1.16.2",
+      "pandas": "2.3.2",
+      "cuda_runtime": "12.6",
+      "cudnn": 90501,
+      "transformers": "4.56.2",
+      "datasets": "3.6.0",
+      "gpu_name": "NVIDIA A100 80GB PCIe",
+      "gpu_capability": [
+        8,
+        0
+      ],
+      "gpu_total_memory": 84974239744,
+      "physical_gpu_identity": "0, GPU-9b18738b-d96e-285d-2345-a55994f1e54b, NVIDIA A100 80GB PCIe, 81920 MiB",
+      "nvidia_driver": "550.54.15",
+      "task_runtime": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0",
+      "runtime_environment": {
+        "TMPDIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/tmp",
+        "TMP": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/tmp",
+        "TEMP": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/tmp",
+        "IPYTHONDIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/ipython",
+        "JUPYTER_RUNTIME_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/jupyter/runtime",
+        "JUPYTER_CONFIG_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/jupyter/config",
+        "JUPYTER_DATA_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/jupyter/data",
+        "XDG_CACHE_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/xdg/cache",
+        "XDG_CONFIG_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/xdg/config",
+        "XDG_DATA_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/xdg/data",
+        "XDG_STATE_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/xdg/state",
+        "UV_CACHE_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/uv",
+        "HF_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/home",
+        "HF_HUB_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/hub",
+        "HUGGINGFACE_HUB_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/hub",
+        "HF_DATASETS_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/datasets",
+        "HF_MODULES_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/modules",
+        "TRANSFORMERS_CACHE": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/hf/transformers",
+        "TORCH_HOME": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/torch/home",
+        "TORCH_EXTENSIONS_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/torch/extensions",
+        "CUDA_CACHE_PATH": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/cuda",
+        "TRITON_CACHE_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/triton",
+        "NUMBA_CACHE_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/numba",
+        "MPLCONFIGDIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/matplotlib",
+        "WANDB_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/wandb",
+        "PYTHONPYCACHEPREFIX": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/pycache",
+        "TORCHINDUCTOR_CACHE_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/torch/inductor",
+        "JOBLIB_TEMP_FOLDER": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/joblib",
+        "PIP_CACHE_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/pip",
+        "XDG_RUNTIME_DIR": "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/.runtime/gsm8k_gpu0/xdg/runtime"
+      }
+    },
+    "data_tensor_fingerprints": {
+      "calibration": "05e9d5bdd719c660255ad4aaaf8a948588d95512cdb594e96fcf3ced7f94f001",
+      "recovery_train": "21ac9b97d6733ed7932c94231939b71a0a444b3defd894e12c7d76e748d081ec",
+      "heldout_eval": "f028c987c5fae4f78cd5b11a7245ab929693fc0cff5817ead165309280586dad"
+    },
+    "layers": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "split": "gsm8k train indices 1000..1049, greedy hard-cache decode"
+  },
+  "source_identity_sha256": "538c50b950cac5f857d7ae7e6bf9993de391aac01fd00fcf87fd1af5c8fbed70",
+  "files": [
+    {
+      "sequence_id": "gsm8k-train-1000",
+      "bytes": 77876171,
+      "sha256": "d8205acba306a2348f0328a0cfbf9e27ee751807c13079b2cd7de6b854126b0b",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1001",
+      "bytes": 78662667,
+      "sha256": "5bc3a041baeed7873b9f3a980725f5dd2e64d3dc929dc8bfd98fcbc2291fe7fe",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1002",
+      "bytes": 78662603,
+      "sha256": "b7010160e8fa83997208f685a608baeda2d8cf9933ba203bea6b313e5343ab78",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1003",
+      "bytes": 78662667,
+      "sha256": "a69ef80e074b4f7411e84359886d13ec643b1daae7e24781e2c067a96ddb55c4",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1004",
+      "bytes": 78662539,
+      "sha256": "13922c6251972faf16c0771c9aececcfdb206e5a1bf06b1aa7952e7d7b6891a1",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1005",
+      "bytes": 78662539,
+      "sha256": "701038a620c658e3c3f8b34940b786ab43cd3ac4f55c83ed02253303ef725086",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1006",
+      "bytes": 78662603,
+      "sha256": "c5fc3ebdf54f25893d0b2630c36708454309f27a764c4d6e6687946b0a622c99",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1007",
+      "bytes": 77613963,
+      "sha256": "25867a75c2aee1e1ad12f9da473ab4e89e395727964787067fe12ea57ce95dea",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1008",
+      "bytes": 78662475,
+      "sha256": "a0d851234b3f8fec817df28cde92a35ce94bca0932b63b475633b4a644c630a4",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1009",
+      "bytes": 78662603,
+      "sha256": "9e135d0584c3d170cba346df9b61d30ee32916631286cae8a1d2ad032e9e1ff2",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1010",
+      "bytes": 78662603,
+      "sha256": "e7ab147c62804789a4ce55f2e80fec46f908b8a53ea1984df467a2c82447bbd9",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1011",
+      "bytes": 78662475,
+      "sha256": "ddef16ef267ac48320eb17099f586af589d2b10c49b99a2c2126558497133b90",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1012",
+      "bytes": 78662603,
+      "sha256": "c8609f2b6acc18dd309b0fb1072fec7457b6f6dc79ec38895ad4a388718a7a85",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1013",
+      "bytes": 78662603,
+      "sha256": "4f2830849f48d37b3106c66317697d34c4d198b6e67e5f4ae3f143d7d958c116",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1014",
+      "bytes": 77351883,
+      "sha256": "5962ea0c2da1259ecca1e6e89389eaa61eee4c50465ebe488b8ea5f1520c31e2",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1015",
+      "bytes": 78662603,
+      "sha256": "8f1ab8e3342c86ec92c97ec9175667863bf778b4669212cb590a180c8775b889",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1016",
+      "bytes": 77351819,
+      "sha256": "c5b011123c1cdf0bbbd335b15a5469cbe0eaf9b5d5322d6318d5eb5ffdd76bd4",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1017",
+      "bytes": 78662667,
+      "sha256": "ec2860ccf3b93330f636f036c44d4ff49cfa190075f9682ae923290445d27c89",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1018",
+      "bytes": 78662603,
+      "sha256": "9ff5decf7d0994023443e8b9b6bb922626a442403a71980ff178677c74bc1e25",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1019",
+      "bytes": 78662603,
+      "sha256": "833d9484b87b15a81f1dfa9ee2c00c944fbeb2bb81e6b33b16facddae2904054",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1020",
+      "bytes": 78662603,
+      "sha256": "0d17fc1236c76b26cbd71812936d449b000dac2d490e241640807810b0f8b9fe",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1021",
+      "bytes": 78662603,
+      "sha256": "90a75ab4399ddd314d118494b03dc1294fc68c08e7d3a6bc58f1b32396ad68b9",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1022",
+      "bytes": 75516875,
+      "sha256": "16c856daa0c38fdc3360fa24579a53cc5e0bc298b513371910e62d5f464e1742",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1023",
+      "bytes": 78662411,
+      "sha256": "bfa61c62cf55c2bc54786888b8a50f9e1c90d5ada73bc9e52e89d7f502d23539",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1024",
+      "bytes": 78662603,
+      "sha256": "6abd6aa4b8deb70ebf6beb94eebc2d80330e9e7cdc0b1189d8ac1f4a29cb9906",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1025",
+      "bytes": 78138251,
+      "sha256": "31f1b20907e7d1f6e9dea4a1e65ae6c1c323bca5ff5a9849e7d8ba130f37a99c",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1026",
+      "bytes": 77089739,
+      "sha256": "7541510d80a19d107752b6dd9488dfeae298265475633f22a5347717717ab2f2",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1027",
+      "bytes": 78662603,
+      "sha256": "07bc2e73b283511f26cb708013f5819746ae6b9b9a22ee3c3cee16626897a2ea",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1028",
+      "bytes": 78662603,
+      "sha256": "73775325fc0f49eb631cc29dd29d0d2b1bf0b110d6c0f063931aff70ac34af98",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1029",
+      "bytes": 78662603,
+      "sha256": "f5a45870c54f90f3b1338d667b2bc6cfbfa1c2856a434f28d58d598c87088cdd",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1030",
+      "bytes": 78662603,
+      "sha256": "8186099d68a64c54f0b4978f8046225ca9ad09d4179b1663f9535acbd086b320",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1031",
+      "bytes": 78662603,
+      "sha256": "8550fd25eb9c06e4bf5d54f411a66db0fa2db72a93ccb9ccc41b8b9c6eaf571c",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1032",
+      "bytes": 78662539,
+      "sha256": "33871c692f635acc1a21db61374e4a9daf80ae9435f124bb21dc26b809c9f3b7",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1033",
+      "bytes": 78662539,
+      "sha256": "eaa10c882b7913d6d46c7b9d20308b4c3d434a308a7262075de798d34018039f",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1034",
+      "bytes": 78662539,
+      "sha256": "f2b6bd40f78311dc02112b107df1ab567e8f7ddf84f43e1e1f60374f4fd7bd84",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1035",
+      "bytes": 78662603,
+      "sha256": "8a447ad561e0bccc4a3401ac3e79b0eba971028188760a90f616bf7ace2c4a93",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1036",
+      "bytes": 78662603,
+      "sha256": "a2ccde621d559414bfb1c14e1f6c45374884c131a7d80ef740fdbc61fad88a11",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1037",
+      "bytes": 78662667,
+      "sha256": "be96091a449ede8d2f5f87a17a68a7ac4f33a59ff31ca3cc95767bedcf7411ed",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1038",
+      "bytes": 78662603,
+      "sha256": "2561482a8a3c38c573fbe606905244521b673f57e8c5fb3e91125a7e7f487857",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1039",
+      "bytes": 78662539,
+      "sha256": "246c71205655070f39fbcaf70db3fc8a1adf117bc2b7740a04782dee57a6bac2",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1040",
+      "bytes": 78662667,
+      "sha256": "7e2be861d1e37bc3d4016a7540832518ad7c6924089c11a9da303992b4cfdd7a",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1041",
+      "bytes": 76827595,
+      "sha256": "c3dd78dde005c70c39acf7a37dd1296a8afcca6619c6bdee4441afa204975c89",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1042",
+      "bytes": 78662603,
+      "sha256": "80642c78e8d5e3b50a4401c4f293276a42f382f384e34a4fb21bed424fdc4c12",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1043",
+      "bytes": 78662603,
+      "sha256": "484f7e35ec49f25510c7ba363b28f927d92c3a7d703da71dea0bdb7f9a83ae70",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1044",
+      "bytes": 78662603,
+      "sha256": "4c37486fdf25b85903815a48d0eb8e59e3e9172b47e34a728edb3bfa8795df3d",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1045",
+      "bytes": 78662603,
+      "sha256": "27d7588cdb350a2c1d64f8e38bbad7e97b3d47b246125d73de6bd1baa77beda8",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1046",
+      "bytes": 78662603,
+      "sha256": "25e57118c3341963c94732085c0494dd4c5035af153d4adea9dab18c897772cf",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1047",
+      "bytes": 78662539,
+      "sha256": "003a26e7a5b046b3040c3a7a587ee2a953acbc865018718028eccefd0bf7f8d2",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1048",
+      "bytes": 78662603,
+      "sha256": "21a4f5762d7bb0b5e60eea4309473c52b7f0f8b37fc4f860029ba757b87ec2e8",
+      "tokens": 300
+    },
+    {
+      "sequence_id": "gsm8k-train-1049",
+      "bytes": 78662539,
+      "sha256": "14bea35049a6b74ce96c4059e5bb1fb0a3ccf487b2fa34f609d2654282f4c505",
+      "tokens": 300
+    }
+  ],
+  "files_sha256": "275d4558a57a3de31d95ad1d99a9306e671d2651688250e85d335f9936b00a7e",
+  "fit_sequence_ids": [
+    "gsm8k-train-1000",
+    "gsm8k-train-1001",
+    "gsm8k-train-1002",
+    "gsm8k-train-1003",
+    "gsm8k-train-1004",
+    "gsm8k-train-1005",
+    "gsm8k-train-1006",
+    "gsm8k-train-1007",
+    "gsm8k-train-1008",
+    "gsm8k-train-1009",
+    "gsm8k-train-1010",
+    "gsm8k-train-1011",
+    "gsm8k-train-1012",
+    "gsm8k-train-1013",
+    "gsm8k-train-1014",
+    "gsm8k-train-1015",
+    "gsm8k-train-1016",
+    "gsm8k-train-1017",
+    "gsm8k-train-1018",
+    "gsm8k-train-1019",
+    "gsm8k-train-1020",
+    "gsm8k-train-1021",
+    "gsm8k-train-1022",
+    "gsm8k-train-1023",
+    "gsm8k-train-1024",
+    "gsm8k-train-1025",
+    "gsm8k-train-1026",
+    "gsm8k-train-1027",
+    "gsm8k-train-1028",
+    "gsm8k-train-1029",
+    "gsm8k-train-1030",
+    "gsm8k-train-1031",
+    "gsm8k-train-1032",
+    "gsm8k-train-1033",
+    "gsm8k-train-1034",
+    "gsm8k-train-1035",
+    "gsm8k-train-1036",
+    "gsm8k-train-1037",
+    "gsm8k-train-1038",
+    "gsm8k-train-1039",
+    "gsm8k-train-1040",
+    "gsm8k-train-1041",
+    "gsm8k-train-1042",
+    "gsm8k-train-1043",
+    "gsm8k-train-1044"
+  ],
+  "generated_token_count_range": [
+    300,
+    300
+  ],
+  "validation_sequence_ids": [
+    "gsm8k-train-1045",
+    "gsm8k-train-1046",
+    "gsm8k-train-1047",
+    "gsm8k-train-1048",
+    "gsm8k-train-1049"
+  ],
+  "fit_dataset_indices": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029,
+    1030,
+    1031,
+    1032,
+    1033,
+    1034,
+    1035,
+    1036,
+    1037,
+    1038,
+    1039,
+    1040,
+    1041,
+    1042,
+    1043,
+    1044
+  ],
+  "validation_dataset_indices": [
+    1045,
+    1046,
+    1047,
+    1048,
+    1049
+  ],
+  "prompt_split_audit": {
+    "fit_count": 45,
+    "validation_count": 5,
+    "test_count": 1319,
+    "sha256": {
+      "fit": "6cc6f6a27ec66883589e6a1464d98592e4805e5eb3f3c6af76f486f0615ac11c",
+      "validation": "0df29242cae1f1694276c8d268d40e6f42e46dd6ba8d93c5779041e0e670a7a7",
+      "test": "5dac2d6269d627517628f7c26d6c66e908e141664d54bc90604963c7e3422cc4"
+    },
+    "pairwise_disjoint_fields": [
+      "sequence_id",
+      "prompt_text_sha256",
+      "prompt_token_sha256"
+    ],
+    "test_used_only_for_overlap_hash_audit": true,
+    "test_used_for_checkpoint_selection": false
+  },
+  "selection_uses_test_data": false,
+  "source_tensors_finite": true
+}

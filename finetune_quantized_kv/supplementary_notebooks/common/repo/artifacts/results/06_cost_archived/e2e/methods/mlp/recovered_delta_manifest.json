@@ -1,0 +1,15 @@
+{
+  "identity_sha256": "d3bef405d5d2328976dbe7990136daf9c0ece6aa9d0017ab5d0a720b54b66c2f",
+  "sha256": "fddee6cb744b5e23c9ce3f43043d0e258c69e91ede5c95f80e31e3716247fd6e",
+  "bytes": 2369801433,
+  "tensor_names": [
+    "lm_head.weight",
+    "model.layers.28.self_attn.o_proj.weight",
+    "model.layers.29.self_attn.o_proj.weight",
+    "model.layers.30.self_attn.o_proj.weight",
+    "model.layers.31.self_attn.o_proj.weight",
+    "model.norm.weight"
+  ],
+  "tensor_elements": 592449536,
+  "training_only_surrogate_in_artifact": false
+}

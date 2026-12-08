@@ -1,0 +1,4 @@
+input_float32,hard_round,old_unparenthesized_forward,old_forward_abs_error,corrected_forward,corrected_forward_abs_error,prescribed_backward,hard_round_finite_difference
+-0.2,-0.0,0.0,0.0,0.0,0.0,1.0,0.0
+0.2,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+0.8,1.0,0.99999994,5.9604645e-08,1.0,0.0,1.0,0.0

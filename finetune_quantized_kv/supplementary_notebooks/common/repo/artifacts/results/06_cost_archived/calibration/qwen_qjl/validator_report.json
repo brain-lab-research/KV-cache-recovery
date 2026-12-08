@@ -1,0 +1,25 @@
+{
+  "bindings_sha256": "5e1f556fa6a0dbc23cc1632dc172e4af9d76446f43be5392bfbe96095a8aefa8",
+  "calibration_row_hash": "a600eb442ab204b0d8bc7e503e0f88b65eba34b04b9a26f5aedc45980f6f347a",
+  "config": "qwen_qjl",
+  "errors": [],
+  "estimand": "paper-profile surrogate calibration only",
+  "method_totals": {
+    "lsq": {
+      "activation_collection_seconds": 674.750618217513,
+      "calibration_gpu_hours": 0.47178261647880493,
+      "calibration_wall_seconds": 1698.4174193236977,
+      "surrogate_fit_seconds": 1023.6668011061847
+    },
+    "mlp": {
+      "activation_collection_seconds": 674.750618217513,
+      "calibration_gpu_hours": 3.183062338362862,
+      "calibration_wall_seconds": 11459.024418106303,
+      "surrogate_fit_seconds": 10784.27379988879
+    }
+  },
+  "package_manifest_sha256": "c81f0648a54737a8cccbba891cf01b69bd384663fae2dd1811a807867649d055",
+  "profile": "paper",
+  "script_sha256": "021455ffd2f7052d9e3a8a8157a82c85d15cf44a592bb0210c9df10275c8cca5",
+  "status": "PASS"
+}

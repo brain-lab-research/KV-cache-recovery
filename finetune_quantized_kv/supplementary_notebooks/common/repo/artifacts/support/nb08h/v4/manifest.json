@@ -1,0 +1,14 @@
+{
+  "dependencies.json": "d73f26bbf324b5eb5439eb7238b424160213b8ac3d92da6406bbf0eb32ec7a0e",
+  "nb08f_archive.py": "fb548836c9c22552dd4dcb20293f410d04abb9626848fb9464f26f7e1dc41aed",
+  "nb08f_controller.py": "cf51644e2837a1ad98632277da13958f79834b27b513f41ee85abc08a42c3fbf",
+  "nb08f_measure.py": "08bfdf838022318b0de98f00695ec8a36e35fcbd1dfa5a0deb746607e1f56151",
+  "nb08f_prepare.py": "8950fd958495a6e6f51615b511f73180cbb06b05d8443f14c5fca0df17f407b5",
+  "nb08f_report.py": "f2fa48b0df2554eba780064c4cb682c6ccf3407b7cfbe7f3bf82d1e8b858607c",
+  "nb08f_training_lsq.py": "3b2d3165f0c714d0b6e05418eef93c049b5d54044218658d6d05d9777e18c088",
+  "nb08g_report.py": "b54f84df0bd0c6d11788cc269c63484cc7fd22c3cee89d8117bda32b32c34770",
+  "nb08h_aggregate.py": "b4632fc5249237c90377b4bd0450158a3dec650369ae7999b7a13f93c7ee04e3",
+  "selection.json": "57d7ebf2200686c4eff9ffb60d67aae1ddea42d49a08d38616aa9cc59bb68465",
+  "validated_smoke_import.json": "a615b1caf2f172ac35659f61da132425a5bbbd8b8af65e81e7f4bee42eee1ef9",
+  "verified_native_imports.json": "38b5a1de485c38793575b85857a24944741f655fb7f497ae245cadff2a6519ed"
+}

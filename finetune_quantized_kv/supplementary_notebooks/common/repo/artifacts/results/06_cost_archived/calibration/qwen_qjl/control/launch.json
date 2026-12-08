@@ -1,0 +1,37 @@
+{
+  "authority_token_sha256": "74eb0b1796f0eb4ec8678b851840b7f87e97608ee87ac3a30ac028f118fd3cb0",
+  "bindings_sha256": "5e1f556fa6a0dbc23cc1632dc172e4af9d76446f43be5392bfbe96095a8aefa8",
+  "config": "qwen_qjl",
+  "controller_pid": 98629,
+  "gpu": {
+    "accepted_state": "clean",
+    "compute_apps": [],
+    "index": 2,
+    "name": "NVIDIA A100 80GB PCIe",
+    "pmon": "# gpu         pid   type     sm    mem    enc    dec    jpg    ofa    command \n# Idx           #    C/G      %      %      %      %      %      %    name \n    2          -     -      -      -      -      -      -      -    -              \n",
+    "pmon_addressed_rows": [
+      [
+        "2",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    ],
+    "pmon_all_dash": true,
+    "pmon_live_pids": [],
+    "total_memory_mib": 81920,
+    "used_memory_mib": 0,
+    "utilization_percent": 0,
+    "uuid": "GPU-0ed93d8a-345d-f562-45d3-373adf00799c"
+  },
+  "package_manifest_sha256": "c81f0648a54737a8cccbba891cf01b69bd384663fae2dd1811a807867649d055",
+  "profile": "paper",
+  "started_unix": 1794133756.183168,
+  "status": "LAUNCHED"
+}

@@ -1,0 +1,12 @@
+{
+  "base_identity_sha256": "8237f7653988c57138bcf978b5e04d48f5d02e211ca3b06bae315c66ccf7fa16",
+  "method": "mlp",
+  "architecture": "CosineMLP",
+  "architecture_parameters": {
+    "hidden_size": 4096
+  },
+  "calibration_loss": "MSELoss",
+  "calibration_optimizer": "AdamW lr=1e-4 (repository ApproxCausalLMTrainer)",
+  "recovery_optimizer": "AdamW lr=1e-05 weight_decay=0.0",
+  "trainable_allowlist": "last four self_attn.o_proj + final norm + lm_head"
+}

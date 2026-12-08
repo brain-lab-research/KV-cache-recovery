@@ -1,0 +1,23 @@
+{
+  "identity_sha256": "029a2521c600ecb197a0d84e10d8fe53ff4a3ef7f1a660cfd840da2bc1bc1e98",
+  "method": "lsq",
+  "stage": "activation_collection",
+  "status": "PASS",
+  "error": null,
+  "wall_seconds": 854.8134900406003,
+  "cpu_seconds": 855.0401309900008,
+  "gpu_hours": 0.23744819167794454,
+  "baseline_allocated_bytes": 37192581120,
+  "baseline_reserved_bytes": 37945868288,
+  "peak_allocated_bytes": 38210077696,
+  "peak_reserved_bytes": 40217083904,
+  "incremental_peak_allocated_bytes": 1017496576,
+  "incremental_peak_reserved_bytes": 2271215616,
+  "result_disk_bytes_before": 1498,
+  "result_disk_bytes_after": 2451,
+  "max_process_rss_kib": 21878212,
+  "expected_calibration_prompts": 50,
+  "completed_calibration_prompts_per_layer": 50,
+  "logged_activation_bytes": 900071424,
+  "calibration_new_tokens": 300
+}

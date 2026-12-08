@@ -596,6 +596,12 @@ class LlamaAttention_QJL(nn.Module):
 
         # Применяем аппроксимацию, если задана
         attn_output = attn_output.reshape(bsz, q_len, self.hidden_size)
+        if self.quant_approx is not None and use_cache:
+            raise RuntimeError(
+                "quant_approx is a training-only surrogate for the full-precision "
+                "cache path and cannot be used with cached generation. Remove it "
+                "before deployment evaluation."
+            )
         if self.quant_approx is not None:
             attn_output = self.quant_approx(attn_output)
             attn_output = attn_output.contiguous()

@@ -152,7 +152,7 @@ class LSQPlusQuantizer(nn.Module):
         x_clamped = x_scaled.clamp(self.Qn, self.Qp)
         x_rounded = torch.round(x_clamped)
 
-        x_q = x_scaled + (x_rounded - x_scaled).detach()
+        x_q = x_clamped + (x_rounded - x_clamped).detach()
 
         x_hat = (x_q - zp) * scale
 
@@ -168,13 +168,14 @@ class AttnOutputApproxLSQ(nn.Module):
         self.out_proj = nn.Linear(hidden_dim, dim, bias=True)
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
+        self.lsq = self.lsq.float()
         x_norm = F.normalize(x, dim=-1)
         h = self.in_proj(x_norm)
         h = self.act(h)
-        h_q = self.lsq(x_norm).to(h.dtype)
+        h_q = self.lsq(h.float()).to(h.dtype)
         out = self.out_proj(h_q)
 
-        return x + h_q
+        return x + out
 
 
 if __name__ == "__main__":

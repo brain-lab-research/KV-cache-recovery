@@ -1,0 +1,9 @@
+Configuration,Bits,N,Method,Collection s,Fit s,Calibration h,Collection policy,Evidence
+Llama3+KIVI,4,4,MLP,901.0989558324218,3359.3384789992124,1.1834548430087872,Separate collection per method,NB06 lifecycle
+Llama3+KIVI,4,4,LSQ,854.8134900406003,1302.3124862127006,0.5992016600703614,Separate collection per method,NB06 lifecycle
+Llama3+QJL,4,4,MLP,872.9383981395513,3279.9179294463247,1.1535712021071878,Shared once across MLP/LSQ,Package 61: calibration only
+Llama3+QJL,4,4,LSQ,872.9383981395513,1311.9124658685178,0.6069030177800192,Shared once across MLP/LSQ,Package 61: calibration only
+Qwen3+KIVI,4,4,MLP,753.2109421733767,12032.420798912644,3.551564372523895,Shared once across MLP/LSQ,Package 61: calibration only
+Qwen3+KIVI,4,4,LSQ,753.2109421733767,1133.8516924344003,0.524184065168827,Shared once across MLP/LSQ,Package 61: calibration only
+Qwen3+QJL,4,4,MLP,674.750618217513,10784.27379988879,3.183062338362862,Shared once across MLP/LSQ,Package 61: calibration only
+Qwen3+QJL,4,4,LSQ,674.750618217513,1023.6668011061847,0.47178261647880493,Shared once across MLP/LSQ,Package 61: calibration only

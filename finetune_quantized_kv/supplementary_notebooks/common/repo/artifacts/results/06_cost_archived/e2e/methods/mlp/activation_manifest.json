@@ -1,0 +1,36 @@
+{
+  "identity_sha256": "d3bef405d5d2328976dbe7990136daf9c0ece6aa9d0017ab5d0a720b54b66c2f",
+  "method": "mlp",
+  "expected_prompts": 50,
+  "layers": [
+    {
+      "layer": 28,
+      "prompt_trajectories": 50,
+      "activation_pairs": 14397,
+      "original_activation_bytes": 117940224,
+      "quantized_activation_bytes": 117940224
+    },
+    {
+      "layer": 29,
+      "prompt_trajectories": 50,
+      "activation_pairs": 14397,
+      "original_activation_bytes": 117940224,
+      "quantized_activation_bytes": 117940224
+    },
+    {
+      "layer": 30,
+      "prompt_trajectories": 50,
+      "activation_pairs": 14397,
+      "original_activation_bytes": 117940224,
+      "quantized_activation_bytes": 117940224
+    },
+    {
+      "layer": 31,
+      "prompt_trajectories": 50,
+      "activation_pairs": 14397,
+      "original_activation_bytes": 117940224,
+      "quantized_activation_bytes": 117940224
+    }
+  ],
+  "total_activation_bytes": 943521792
+}

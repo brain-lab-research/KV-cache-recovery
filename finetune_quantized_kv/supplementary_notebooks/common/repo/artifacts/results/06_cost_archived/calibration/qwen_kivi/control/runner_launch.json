@@ -1,0 +1,51 @@
+{
+  "authority_token_sha256": "529e32588edd474f39165446c4d82b3e2cf9bf2524b8c5cf6023f1a4cbfe13b4",
+  "bindings_sha256": "71d6c9d88c7e1647dc44c0970cff2113aff1a13ec2d83bc0aeeb95f726b10f37",
+  "command": [
+    "/app/app_cp/app/llm-compression/.venv/bin/python",
+    "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_comments/61_n4_calibration_4bit_grid_v1/calibrate_4bit.py",
+    "--config",
+    "qwen_kivi",
+    "--profile",
+    "paper",
+    "--phase",
+    "calibrate",
+    "--gpu",
+    "1",
+    "--results-root",
+    "/app/app_cp/app/llm-compression/src/techniques/kv_cache/methods/KV-cache-recovery/reviewer_results/61_n4_calibration_4bit_grid_v1/paper/qwen_kivi/artifacts"
+  ],
+  "config": "qwen_kivi",
+  "controller_pid": 98628,
+  "gpu": {
+    "accepted_state": "clean",
+    "compute_apps": [],
+    "index": 1,
+    "name": "NVIDIA A100 80GB PCIe",
+    "pmon": "# gpu         pid   type     sm    mem    enc    dec    jpg    ofa    command \n# Idx           #    C/G      %      %      %      %      %      %    name \n    1          -     -      -      -      -      -      -      -    -              \n",
+    "pmon_addressed_rows": [
+      [
+        "1",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+      ]
+    ],
+    "pmon_all_dash": true,
+    "pmon_live_pids": [],
+    "total_memory_mib": 81920,
+    "used_memory_mib": 0,
+    "utilization_percent": 0,
+    "uuid": "GPU-2c8d4008-6550-3a05-50ff-be6e909057e4"
+  },
+  "package_manifest_sha256": "c81f0648a54737a8cccbba891cf01b69bd384663fae2dd1811a807867649d055",
+  "profile": "paper",
+  "started_unix": 1794133756.5894907,
+  "status": "LAUNCHED"
+}

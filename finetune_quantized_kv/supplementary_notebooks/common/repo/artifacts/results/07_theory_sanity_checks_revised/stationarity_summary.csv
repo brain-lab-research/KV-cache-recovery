@@ -1,0 +1,4 @@
+case,step_size,iterations,global_delta,final_w,final_true_gradient_norm,final_estimator_error
+zero_error_on_visited_region,1.0,80,1.0,0.0,0.0,0.0
+state_dependent_error_vanishes,0.25,80,1.0,9.868989644622766e-25,9.868989644622766e-25,9.868989644622766e-25
+persistent_additive_bias,0.25,80,1.0,-0.9999999997977302,0.9999999997977302,1.0

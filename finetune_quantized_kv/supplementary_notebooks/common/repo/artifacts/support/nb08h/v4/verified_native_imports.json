@@ -1,0 +1,519 @@
+{
+  "status": "PASS",
+  "scope": "Immutable native activation parts only; not a completed fit or experiment",
+  "cell": "llama_kivi",
+  "bits": 2,
+  "source_root": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac",
+  "source_package_manifest_sha256": "256856992eb267944e04b461668badbcb203e9576f4cb0ec1223f7f05300b431",
+  "selection_sha256": "57d7ebf2200686c4eff9ffb60d67aae1ddea42d49a08d38616aa9cc59bb68465",
+  "collector_ast_sha256": "53a7b874c56109b70f39b3115dc732208c85e5aff7f74d1aa79c263424d244e8",
+  "parts": [
+    {
+      "sequence_id": "gsm8k-1000-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1000-short_train.pt",
+      "sha256": "78ac45677a1aa7d7894ecdebac98efb24396560da1252bd1f1b32d528a27803b",
+      "prompt_sha256": "e39074b0857c811d50097f4607db89d2f5ad253a67328f6e18b750ef91083a3c",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1001-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1001-short_train.pt",
+      "sha256": "f9ff2bed0b12a311f6d5ba272f176d854c51d951ace24254fc9fc7a1b147eb1e",
+      "prompt_sha256": "1640a8ac5c4990f2087546e6b93b688b5739ad36b4d23bd28c95f4adc7813574",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1002-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1002-short_train.pt",
+      "sha256": "1b837c81705678737ac32466e6df2b7be84d62c345a7280b65d6b3eac9789e80",
+      "prompt_sha256": "885b2bbc67f0c179777cb7651091d5bcf75dcb05ac32597cd0425d825a648857",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1003-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1003-short_train.pt",
+      "sha256": "1fbba388ba5736fe8227e0f7e0e26f932f02a39c8eae67edd18bd24d107701ac",
+      "prompt_sha256": "b8c64fb60007147e561093022b9d5c20c3e48a87ccde237091a92798acdcc71c",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1004-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1004-short_train.pt",
+      "sha256": "b386f773b6afa54c352256dd3cebedceb248203f9c31b5e3e325de5e3ca10230",
+      "prompt_sha256": "1c45b3fdaabe449ab5240817885f06552dc0a7f9f7c144df449218fc1ab6d64e",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1006-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1006-short_train.pt",
+      "sha256": "7c51b92b7fcd1b828715264523be04ea1969793b6587ce6524f172ff8609e82a",
+      "prompt_sha256": "f74b57feaae03e95b421f28e095af9f5dfb16de1405987a260bb3a2e42275749",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1007-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1007-short_train.pt",
+      "sha256": "889cae00552915da0a66e159c721a6a6fe13fc8d4dfda128b208c7dd633dd5f5",
+      "prompt_sha256": "ac17260b4d4bbeb6217578e86e2113b7f1388d43f11ef0062a564339a018dfa6",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1008-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1008-short_train.pt",
+      "sha256": "5698ffab0d21aee04fd66c69aefeb41ba71ded090cfd9b0a5cff2493a2da878b",
+      "prompt_sha256": "c6c2c5947659ca77fb67a3d9ac80767808c7cb68ccec39fc65dbd18c470f7ca9",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1009-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1009-short_train.pt",
+      "sha256": "419c5b20f5655536bf9ade865e76947dadd779869cfe495dc543e8a230ea156d",
+      "prompt_sha256": "ab8708d9722f379db5add4978e549ff1ef95e7346368ae8ed20ca95873e5cdbe",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1010-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1010-short_train.pt",
+      "sha256": "87cdf3b4609c8124ab9a97aa450fc33cd94dd6da6fa64f3bcb22da61480c42fd",
+      "prompt_sha256": "bc1603283a909de05bb33f3cb0540c77b789eac5a2b6cc34665b874af96abe70",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1011-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1011-short_train.pt",
+      "sha256": "8e00b78c7c1b95aad80a7380adbeebf3abe90de9288338e2c7dcb9e56c7f0c40",
+      "prompt_sha256": "49eedcce837e532d47e6bbc72bcea3ab00d81345f032a4bfc98a7160d85eca0a",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1012-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1012-short_train.pt",
+      "sha256": "73f8aa58bd4b28c659619ce9c378843af80c5db702965e5e0343f5bf1388e524",
+      "prompt_sha256": "0de97e5b3412a86210d5429a6e40b2f37b600eee803ddea54398d26139b67862",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1013-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1013-short_train.pt",
+      "sha256": "74cd84dc9050b8130ab529ae7873d725d76f581dc1c60bb418aab6120e1fdfaa",
+      "prompt_sha256": "7c0c48d7c2e3ea13ee0db2c667266e818b4ff50ebac685a7d728d0a3f50047d4",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1014-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1014-short_train.pt",
+      "sha256": "7c6639c33b18b9e01ac7dbf14fa064a4745fb229343a36d43a628f67dc6bb83a",
+      "prompt_sha256": "5349771fba614144d65260539735f462233ca5b26531f90c977113a4229add0f",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1015-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1015-short_train.pt",
+      "sha256": "0ab80163af758e3ffe457dfbbd3a42cd4015b3b868b0afeddc1eb0121803372b",
+      "prompt_sha256": "fef08bc3a25770ea8d681846f71c61c5b36549b197b3218dfff5e854a0c5a8eb",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1016-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1016-short_train.pt",
+      "sha256": "7d4270b958c5bb9f606c5ab55344bd9ca5a2d514dee5f3817a1eb48daf5d1dfe",
+      "prompt_sha256": "d245bab6c0a0b42b87c94a9662f4d26d7016efeb17153fa8f72d85f35b80fd83",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1017-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1017-short_train.pt",
+      "sha256": "2297e8b89899ee3111cf551d01fd9921726a7b1725dee9002a694836b1d2f51d",
+      "prompt_sha256": "a2b835002e6acdd079fb67dc710f4e3ddeda400923693806703506e244b5d999",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1018-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1018-short_train.pt",
+      "sha256": "580288b685db43105343027d3839f6aafd431532d00c14cea4e05a6e07b785bc",
+      "prompt_sha256": "2fb6571af29aa6957bb69b47d90e8fcfc3287a3508184bf5ca54676ed2099ea2",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1019-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1019-short_train.pt",
+      "sha256": "b4c149dff329b8baa2becb69a363c42e4967d5da2e33c2d6493a473251593f01",
+      "prompt_sha256": "5c5560cf6d2edc3a55c9e683595a2f141e039e9ac3da04838877be45f7db555e",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1020-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1020-short_train.pt",
+      "sha256": "ad94d20fed8fe1270e2ababe239ab3b868c2e8d4c8e26a8fdd72fd224724a6e7",
+      "prompt_sha256": "9aa3f88a0d22879f9ba8102dbab97b1bec486ce3aa4561ebe4ecb1ffd32cdfa9",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1021-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1021-short_train.pt",
+      "sha256": "fada40d90360dcf277a1e3639fe5d7f1d99a7dc7e3e39fd228e33794d84750d0",
+      "prompt_sha256": "f7fc441f06362683b31dafb22da530c8af478ce039c4223ebac886d1daaba79c",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1024-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1024-short_train.pt",
+      "sha256": "452700f04190860f0e1d192ccd64cbbb42e60aa8e91a4feffbbe36d86456dfd1",
+      "prompt_sha256": "e07224ea70ef6cb2b85509a6afc69d6621c3e20518807ad753de0b61349dd84a",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1026-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1026-short_train.pt",
+      "sha256": "2ac8f0e8c721062cb6af1a43791b2c2fe5fb687277b633dab49ea29f1dd4f6bc",
+      "prompt_sha256": "8910b615a5d1a10421236d7f29083e90b96c51acbc23a4a8b6b2b87e60f23c62",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1027-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1027-short_train.pt",
+      "sha256": "9e4507976c05b77f95476ebaabee683ae20b68f8734229fe8c4f1510fcd28a97",
+      "prompt_sha256": "39ef95efe1982b50c154f294c7adefea939c91ad26488f7e6cb6fbb04c6f62c9",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1028-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1028-short_train.pt",
+      "sha256": "cc57ec01a18ebd7b214dc5d0ea1ea3b681a12bd2627c3429a9d80a4da2368d7a",
+      "prompt_sha256": "0b5a09283dc9bd6c6ffda1e32bbbfde6cc160d8455e90b57d994cb83b264afde",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1029-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1029-short_train.pt",
+      "sha256": "1ca1dbe33eee6faff35bb45958e048ba73bd4f6dbc610adb8127393171ee01e2",
+      "prompt_sha256": "f34cbfe58ebc6e87bcade905246b9b82d7142dda1fd09ddfbe3000a377018d24",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1030-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1030-short_train.pt",
+      "sha256": "ad7d2fa4950f3f68adbaee61fcdd49c123589c24a13960406fec71ba6757d556",
+      "prompt_sha256": "4aaa8eb0dbc007bfcc75e7e5637e3c573e73b28e886330f67111291cd2a101df",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1031-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1031-short_train.pt",
+      "sha256": "72d4dd20c83853d1a45dbb7a3dd0122c9a15f473c5acf740f08b81431cb5bd38",
+      "prompt_sha256": "164ddbb4bb42291ea26eb95373f90ae2d81dfe6a17226701e30338eb91928602",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1032-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1032-short_train.pt",
+      "sha256": "dff6895baaa6622cf043e285a4faa63ba33d6811980f509bb5cd5b3e51e7dfce",
+      "prompt_sha256": "ef3b1429063ca2d1a1bf184a24a2bfec901dcca8430431217483bf3b255fff83",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1033-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1033-short_train.pt",
+      "sha256": "35da8ba7ebc972fc24cf1d5376f83ff85e7021af70d2241ff30b8718ad6339d2",
+      "prompt_sha256": "175c9734eb48acb8367787bbd9adbb2d20fce903de8b4c7876ba638e12541e10",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1034-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1034-short_train.pt",
+      "sha256": "0e5697643d0422b016b788af0dcb4c31fcec531fba6d82a51ff241a020fe704d",
+      "prompt_sha256": "ed8afc582d1a9919b54f2428975f889b60b69018d9cf38bcfd918a78253f2bda",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1035-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1035-short_train.pt",
+      "sha256": "f449e874ebc4bcdbc96f17bbcf8a27354d09fb99171dc4fa60385a40451553bc",
+      "prompt_sha256": "ea3e7458e90232c19eec5479aad952e39419291f93e3b302f1a094d0a842d567",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1038-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1038-short_train.pt",
+      "sha256": "a2608562976d559cd31a806df0fca0541a9ec7c532e01bd139b326fa3b6cf999",
+      "prompt_sha256": "643a10edf1d17d43a13ab2b737658677ce84bfca4141dae1357115c164846b05",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "gsm8k-1039-short_train",
+      "role": "short_train",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/gsm8k-1039-short_train.pt",
+      "sha256": "5e0be2355b51842cd7931a2141e51e462526fd0927c226667a818a19d876714c",
+      "prompt_sha256": "9cba20f703efe5db130f1d9f7e8bb1f509d889f972c138c19b51484d54002f2c",
+      "decode_steps": 300
+    },
+    {
+      "sequence_id": "lcc_e-206-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/lcc_e-206-heldout32.pt",
+      "sha256": "076626f434513b11de45ad2f25e796218e78c14cbec92c7a603063b36fb8012b",
+      "prompt_sha256": "750e09cdc52102e41f3b8e616e5a0d0adfad0e91a7f3931c0bfdec37046bf006",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "lcc_e-224-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/lcc_e-224-heldout32.pt",
+      "sha256": "3fc22a0e77ad41a7d150dba0ed4ff65b84de68811fbdebb4416cb81eac2989ea",
+      "prompt_sha256": "913619ddd8b37b8a764b5f0c760c7b81e21e5b8d9a0b197538600280b100e5f6",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "lcc_e-233-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/lcc_e-233-heldout32.pt",
+      "sha256": "71403504fe7b6a5c8cb12b9ae7fdccc19558c460d03549dfe7e7a7277ee896b6",
+      "prompt_sha256": "e3132026cc69e67ce493368b06da52e6bab4fa0601c1f86227036a2bbdda414f",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "lcc_e-241-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/lcc_e-241-heldout32.pt",
+      "sha256": "c5862f7d81819d52f84cbbf0da3b11812ed904d65517182ffe4fc8fecbe2e503",
+      "prompt_sha256": "03d2b5d2015c29b688ef474651904af28bb295595591cea6088832004849ef17",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "lcc_e-254-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/lcc_e-254-heldout32.pt",
+      "sha256": "cc372c99f8d26aa89582a0c6760c1ef982cd545941a9e3bb36eadb1f03900458",
+      "prompt_sha256": "aecfb422e81ceb1a2023b127d703cb17891e5f3722dba935724c1665b9c788b2",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "lcc_e-261-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/lcc_e-261-heldout32.pt",
+      "sha256": "385515984627d63832ac7b48a61afbd3d088fdbdf58e1c0fd773a62db5c46389",
+      "prompt_sha256": "e742834db6eae5966b802416d8295d9d8735a417036cbcd9589b5a828caebda3",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "lcc_e-266-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/lcc_e-266-heldout32.pt",
+      "sha256": "57fdcd2f75e6bb98985ec90a9c892ad8110f54391a9a023e5b69dcc7ec99c389",
+      "prompt_sha256": "853ae9d78358871ed87d3a6af53626311a54c500317c9f3bc2a510ddad97ac96",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "narrativeqa-109-exploratory65",
+      "role": "exploratory65",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/narrativeqa-109-exploratory65.pt",
+      "sha256": "9aaca66e6c18df3590736f1bfb9fc94c8f66a57532acb9593c6e6791da7f6cae",
+      "prompt_sha256": "343b4709b37a669a8ff9fb0640a72a94355cff2df2309e668524e95505248aab",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "narrativeqa-123-exploratory65",
+      "role": "exploratory65",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/narrativeqa-123-exploratory65.pt",
+      "sha256": "c7a905779b8ac0ec712ee133a9010c6bc99d230f0f94ac266fb500d337936d66",
+      "prompt_sha256": "eedd32e9ac338dd8e66832c0b502758038dcd097a0ec4ba7e8e6f66803b946fb",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "narrativeqa-124-exploratory65",
+      "role": "exploratory65",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/narrativeqa-124-exploratory65.pt",
+      "sha256": "e1c1ff9f9e7ebc1ea7e3b4119bdd0276f233a072747ef45525b82ee84956e6db",
+      "prompt_sha256": "a824c1b47d2368174fd03adb89ed57c058366e9f6f0317215cb2c32949ebfa4f",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "narrativeqa-146-exploratory65",
+      "role": "exploratory65",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/narrativeqa-146-exploratory65.pt",
+      "sha256": "dbb93962202401464ea61b9f12f802900539414e0fc40c15a1972f3872bc798d",
+      "prompt_sha256": "26424b9d6e7779f7046efba1121c9cc51f89609cec96ef478238b48eb6a6d8bf",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "narrativeqa-168-exploratory65",
+      "role": "exploratory65",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/narrativeqa-168-exploratory65.pt",
+      "sha256": "cc65678692e796bf27ab8f6d4759bb212482472b85d4958f28e82b2b59527661",
+      "prompt_sha256": "9be46b483b0ab2ec069a523c99a2a461e80c7b07b5994413e223c2de9e3ff6f5",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "narrativeqa-179-exploratory65",
+      "role": "exploratory65",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/narrativeqa-179-exploratory65.pt",
+      "sha256": "6757ccbb44419a07bef478e421e179c97452873449969e497cf91c35caaa6ead",
+      "prompt_sha256": "20ee77049a9d09409e0245ae12e7972db254f6b0f3cfeeb2934897313822ec03",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "narrativeqa-182-exploratory65",
+      "role": "exploratory65",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/narrativeqa-182-exploratory65.pt",
+      "sha256": "5bae2bca6175fc6929fa5be0385d71bf7181a74e86c6ef96b00c35410bc02ee0",
+      "prompt_sha256": "f7ce320414229dc3114587774d4ab76c04156afd3ce762eab273160d77a1d44a",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "narrativeqa-62-exploratory65",
+      "role": "exploratory65",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/narrativeqa-62-exploratory65.pt",
+      "sha256": "f5a637d82491ab6d24583b8ee26365bc4a09a429a31a4df7d0a3d3cef807d5ce",
+      "prompt_sha256": "271aeeb298781b71f224da17d7548e3a9dbb89f83b33b1f1dec4a2cce3eb00d5",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "narrativeqa-65-exploratory65",
+      "role": "exploratory65",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/narrativeqa-65-exploratory65.pt",
+      "sha256": "cde4829652b728aa023906aed3bf38a7ef3356cd0a967c40a43d9b5676034746",
+      "prompt_sha256": "b59aabdec6d66fe632bf6a6a77e78a83cbc502ca04c191d0c47458eb8b6d7ab4",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p-224-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p-224-heldout32.pt",
+      "sha256": "94241ad0f1bfafafc8c18b158de578fcf3843117b1a8d8f362cb82afdd8d3457",
+      "prompt_sha256": "45189f218b38c61442e30a7d78ccfad5f66dc7968d10fbb91509839c6936e6d1",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p-236-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p-236-heldout32.pt",
+      "sha256": "7ca2bc2e6f40f593ea30a83138d7b5e480e64a7bf7124be7561b112395ea4fd2",
+      "prompt_sha256": "e4d522248fbf51efa5bd2821e4998417ddc55367d75729e4d91773f4c15c7fcb",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p-257-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p-257-heldout32.pt",
+      "sha256": "fe4a94ef66ec77873aa789e2f956e505b652b32fb6bcd18e5d0ea9315b5fa398",
+      "prompt_sha256": "3f966c7cff752dd94af44583cfc1a8fdd90db725ca822cdb3375fbcc2c23334f",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p-289-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p-289-heldout32.pt",
+      "sha256": "465d6a2583cf0ec091c64b68f307872c61a442cb6f7b09ae8f823816850734bc",
+      "prompt_sha256": "a3e0b840d2bd52297e0558bd98ae1a7eec118beb61fc661f2c7c50f0bf8b9e58",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p-374-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p-374-heldout32.pt",
+      "sha256": "bc42f5e06700fdc93604ce3c8dcc4078bffba23fd98d537d18dd0d7a732ae31a",
+      "prompt_sha256": "91565e0a599438f0b6e76af3b28aa1a2608b1c4b22b2043f76f9b4f9471eb03b",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p-474-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p-474-heldout32.pt",
+      "sha256": "f5474846213b15de71389839ec6277dd55c9e9cb231251e6f26fec973dbc9099",
+      "prompt_sha256": "85b3c625c8a3781d016693f7c7728b312dcf31d43d98eb03872adc752e8aedbc",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p_e-208-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p_e-208-heldout32.pt",
+      "sha256": "bea623ebba640382ce2e111b67da39e74c19585c95b136d9b6699338b7a208f2",
+      "prompt_sha256": "c3a2993d90595f718c8cd7562d31d409af9f171302a07ac393f8f1619a7cae74",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p_e-210-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p_e-210-heldout32.pt",
+      "sha256": "00eede8f87646d2ab2ccf5b8460b9cef42c9084a7abdf68ee5dbf14712f8092d",
+      "prompt_sha256": "f8dd191580aab1416ccded113a2629dee2994ccb760dec95288681e8667bfe7d",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p_e-216-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p_e-216-heldout32.pt",
+      "sha256": "579ec34ea06a5a257fed6513d24413662c586d18411a948caebdc4dd08fcc8ab",
+      "prompt_sha256": "80862dfad9d236ee1661210e2aa08a5b9f63f4feb839f573920555e4f8f25375",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p_e-218-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p_e-218-heldout32.pt",
+      "sha256": "699d58bb0658699798b7a7c58a8e3ca956ede29732dd3cf2fee14ba063878ab9",
+      "prompt_sha256": "5d1ab594daf1cfbd0377a665eaee8e0c22ce0d3caf0a2091188420346986b028",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p_e-222-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p_e-222-heldout32.pt",
+      "sha256": "395e5c6686bdee0e3a326fad55143d56547d3dd96605f21520b7945a4467576c",
+      "prompt_sha256": "398b9747ace5c8159b77be402fc28c98dfc6471e77157d5c5c86dc8560af7928",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p_e-227-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p_e-227-heldout32.pt",
+      "sha256": "a2945afd0ce47c0df97c9ba43572a583e045f7db6bcc795dc7c081ad138205f9",
+      "prompt_sha256": "c2d913f39266b6609e5c1d5ce79e4196adc306f8ab1b3b4067a8c5836e942313",
+      "decode_steps": 64
+    },
+    {
+      "sequence_id": "repobench-p_e-232-heldout32",
+      "role": "heldout32",
+      "path": "reviewer_results/08h_remaining_full_grid/20261121T153022Z-ece8c1ac/paper/llama_kivi/bits2/activation_parts/repobench-p_e-232-heldout32.pt",
+      "sha256": "e6e8bcdc18b22cc96de4915ad500ea1104c7fd4ebecd0f9bd31ba5c77ab1a61d",
+      "prompt_sha256": "7c0ef3b8409fcb3d550850130430659049551bd19c66f51c9986cbc222bd0a9e",
+      "decode_steps": 64
+    }
+  ],
+  "all_finite": true,
+  "cardinality_pass": true,
+  "provenance_pass": true
+}
